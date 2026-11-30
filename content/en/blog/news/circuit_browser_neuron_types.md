@@ -43,7 +43,7 @@ A broad type, such as Kenyon cell, stands for all the specific types beneath it.
 
 ### Every connectome in one search
 
-The class-level graphs are built for each connectome at every VFB data release. A search runs in all of them and the results stay separate, one connectome at a time, so synapse counts from different datasets are never mixed. The key says how many neurons in that connectome have no type yet; those neurons are left out of paths between types.
+The class-level graphs are built for each connectome at every VFB data release. A search between neuron types runs in all of them except hemibrain and FAFB (CATMAID), which are left out by default, and the results stay separate, one connectome at a time, so synapse counts from different datasets are never mixed. The key says how many neurons in that connectome have no type yet; those neurons are left out of paths between types.
 
 ### Example neurons
 
@@ -69,7 +69,7 @@ A link's strength is its share of the receiving neuron's or type's input. A path
 
 The same search is available without the website:
 
-- **API:** `https://api.virtualflybrain.org/circuit_paths?source=FBbt_00111763&target=FBbt_00004020&k=3` returns the paths above as JSON, for every connectome.
+- **API:** `https://api.virtualflybrain.org/circuit_paths?source=FBbt_00111763&target=FBbt_00004020&k=3` returns the paths above as JSON, for each connectome searched.
 - **AI assistants:** the `find_circuit_paths` tool in the [VFB MCP server](https://mcp.virtualflybrain.org) gives the same results to any assistant connected to it, including [VFB chat](https://chat.virtualflybrain.org).
 
 ## Try it
