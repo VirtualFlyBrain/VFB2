@@ -1,0 +1,243 @@
+[
+ {
+  "id": "VFBseq_00001758",
+  "label": "scRNAseq data from Özel (2021)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00001758",
+  "kind": "scRNAseq",
+  "stages": [
+   "pupa",
+   "adult"
+  ],
+  "stage": "Pupa, adult",
+  "regions": "",
+  "title": "Neuronal diversity and convergence in a visual system developmental atlas",
+  "clusters": 528,
+  "genes": 8138
+ },
+ {
+  "id": "VFBseq_00000538",
+  "label": "scRNAseq data from Li (2022), 10x",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00000538",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "Fly Cell Atlas: A single-nucleus transcriptomic atlas of the adult fruit fly",
+  "clusters": 335,
+  "genes": 12747
+ },
+ {
+  "id": "VFBseq_00000001",
+  "label": "scRNAseq data from Kurmangaliyev (2020)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00000001",
+  "kind": "scRNAseq",
+  "stages": [
+   "pupa"
+  ],
+  "stage": "Pupa",
+  "regions": "",
+  "title": "Transcriptional Programs of Circuit Assembly in the Drosophila Visual System",
+  "clusters": 232,
+  "genes": 7473
+ },
+ {
+  "id": "VFBseq_00002863",
+  "label": "scRNAseq data from Calderon (2022)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002863",
+  "kind": "scRNAseq",
+  "stages": [
+   "embryo"
+  ],
+  "stage": "Embryo",
+  "regions": "",
+  "title": "The continuum of Drosophila embryonic development at single-cell resolution",
+  "clusters": 223,
+  "genes": 4539
+ },
+ {
+  "id": "VFBseq_00000777",
+  "label": "scRNAseq data from Li (2022), Smart-seq2",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00000777",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "Fly Cell Atlas: A single-nucleus transcriptomic atlas of the adult fruit fly",
+  "clusters": 211,
+  "genes": 15011
+ },
+ {
+  "id": "VFBseq_00001468",
+  "label": "scRNAseq data from Lu (2023)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00001468",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "Aging Fly Cell Atlas identifies exhaustive aging features at cellular resolution",
+  "clusters": 143,
+  "genes": 5399
+ },
+ {
+  "id": "VFBseq_00002728",
+  "label": "scRNAseq data from Allen (2020)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002728",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "A single-cell transcriptomic atlas of the adult Drosophila ventral nerve cord",
+  "clusters": 106,
+  "genes": 6264
+ },
+ {
+  "id": "VFBseq_00002581",
+  "label": "scRNAseq data from Xie (2021)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002581",
+  "kind": "scRNAseq",
+  "stages": [
+   "pupa",
+   "adult"
+  ],
+  "stage": "Pupa, adult",
+  "regions": "",
+  "title": "Temporal evolution of single-cell transcriptomes of Drosophila olfactory projection neurons",
+  "clusters": 94,
+  "genes": 8317
+ },
+ {
+  "id": "VFBseq_00000243",
+  "label": "scRNAseq data from Davie (2018)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00000243",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "A Single-Cell Transcriptome Atlas of the Aging Drosophila Brain",
+  "clusters": 82,
+  "genes": 6704
+ },
+ {
+  "id": "VFBseq_00002364",
+  "label": "scRNAseq data from Konstantinides (2022)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002364",
+  "kind": "scRNAseq",
+  "stages": [
+   "L3"
+  ],
+  "stage": "L3 larva",
+  "regions": "",
+  "title": "A complete temporal transcription factor series in the fly visual system",
+  "clusters": 75,
+  "genes": 7154
+ },
+ {
+  "id": "VFBseq_00002461",
+  "label": "scRNAseq data from Hörmann (2020)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002461",
+  "kind": "scRNAseq",
+  "stages": [
+   "pupa"
+  ],
+  "stage": "Pupa",
+  "regions": "",
+  "title": "A combinatorial code of transcription factors specifies subtypes of visual motion-sensing neurons in Drosophila",
+  "clusters": 40,
+  "genes": 3874
+ },
+ {
+  "id": "VFBseq_00003150",
+  "label": "scRNAseq data from Brunet Avalos (2019)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003150",
+  "kind": "scRNAseq",
+  "stages": [
+   "L1"
+  ],
+  "stage": "L1 larva",
+  "regions": "",
+  "title": "Single cell transcriptome atlas of the Drosophila larval brain",
+  "clusters": 28,
+  "genes": 6772
+ },
+ {
+  "id": "VFBseq_00003188",
+  "label": "scRNAseq data from Mokashi (2021)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003188",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "Developmental Alcohol Exposure in Drosophila: Effects on Adult Phenotypes and Gene Expression in the Brain",
+  "clusters": 26,
+  "genes": 3664
+ },
+ {
+  "id": "VFBseq_00003265",
+  "label": "scRNAseq data from Baker (2021)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003265",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "The Drosophila brain on cocaine at single-cell resolution",
+  "clusters": 22,
+  "genes": 3634
+ },
+ {
+  "id": "VFBseq_00002527",
+  "label": "scRNAseq data from Li (2017)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002527",
+  "kind": "scRNAseq",
+  "stages": [
+   "pupa",
+   "adult"
+  ],
+  "stage": "Pupa, adult",
+  "regions": "",
+  "title": "Classifying Drosophila Olfactory Projection Neuron Subtypes by Single-Cell RNA Sequencing",
+  "clusters": 22,
+  "genes": 7562
+ },
+ {
+  "id": "VFBseq_00003198",
+  "label": "scRNAseq data from Saavedra (2023)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003198",
+  "kind": "scRNAseq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "REPTOR and CREBRF encode key regulators of muscle energy metabolism",
+  "clusters": 14,
+  "genes": 1402
+ },
+ {
+  "id": "VFBseq_00002844",
+  "label": "scRNAseq data from Ing-Simmons (2021)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00002844",
+  "kind": "scRNAseq",
+  "stages": [
+   "embryo"
+  ],
+  "stage": "Embryo",
+  "regions": "",
+  "title": "Independence of chromatin conformation and gene regulation during Drosophila dorsoventral patterning",
+  "clusters": 13,
+  "genes": 6763
+ }
+]

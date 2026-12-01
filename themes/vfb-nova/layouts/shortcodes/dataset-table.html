@@ -1,0 +1,78 @@
+{{- /* ---------------------------------------------------------------------------
+     dataset-table: a table of VFB datasets from data/datasets/*.json, which
+     scripts/dataset_tables.py writes from pdb at the start of each site build
+     (run by vfbterms.py). The tables follow the knowledge base, so no counts or
+     dataset lists need editing by hand.
+
+         {{< dataset-table set="stage-summary" >}}      stage | datasets, with a total
+         {{< dataset-table set="stage" stage="L1" >}}   datasets at one stage
+         {{< dataset-table set="scrnaseq" >}}           scRNAseq datasets
+         {{< dataset-table set="bulk_rnaseq" >}}        bulk RNA-seq datasets
+
+     Stage keys: embryo, L1, L2, L3, larva (instar not stated), pupa, adult.
+     --------------------------------------------------------------------------- */ -}}
+{{- $set := .Get "set" -}}
+{{- $d := site.Data.datasets -}}
+{{- $link := `<a href="%s">%s</a>` -}}
+
+{{- if eq $set "stage-summary" -}}
+<table>
+<thead><tr><th>Stage</th><th>Datasets</th></tr></thead>
+<tbody>
+{{- range $d.stages.summary }}
+<tr><td>{{ .label }}</td><td>{{ lang.FormatNumberCustom 0 .count }}</td></tr>
+{{- end }}
+<tr><td><strong>All datasets</strong></td><td><strong>{{ lang.FormatNumberCustom 0 $d.stages.total }}</strong></td></tr>
+</tbody>
+</table>
+<p><em>A dataset at several stages is counted at each, so the stage rows can add up to more than the total.</em></p>
+
+{{- else if eq $set "stage" -}}
+{{- $rows := index $d.stages.by_stage (.Get "stage") -}}
+{{- if $rows }}
+<table>
+<thead><tr><th>Dataset</th><th>Type</th><th style="white-space:nowrap">Also at</th><th>Region</th><th style="white-space:nowrap">Short form</th></tr></thead>
+<tbody>
+{{- $stage := .Get "stage" -}}
+{{- range $rows }}
+{{- $other := slice -}}
+{{- range .stages }}{{ if ne . $stage }}{{ $other = $other | append (index $d.stages.names .) }}{{ end }}{{ end }}
+<tr><td>{{ printf $link .url .label | safeHTML }}</td><td>{{ .kind }}</td><td>{{ delimit $other ", " }}</td><td>{{ .regions }}</td><td><code style="white-space:nowrap">{{ .id }}</code></td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- else }}
+<p><em>None at present.</em></p>
+{{- end }}
+
+{{- else if eq $set "scrnaseq" -}}
+{{- if $d.scrnaseq }}
+<table>
+<thead><tr><th>Dataset</th><th>Stage</th><th>Study</th><th>Clusters</th><th>Genes</th></tr></thead>
+<tbody>
+{{- range $d.scrnaseq }}
+<tr><td>{{ printf $link .url .label | safeHTML }}</td><td>{{ .stage }}</td><td>{{ .title }}</td><td>{{ lang.FormatNumberCustom 0 .clusters }}</td><td>{{ with .genes }}{{ lang.FormatNumberCustom 0 . }}{{ end }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- else }}
+<p><em>None at present.</em></p>
+{{- end }}
+
+{{- else if eq $set "bulk_rnaseq" -}}
+{{- if $d.bulk_rnaseq }}
+<table>
+<thead><tr><th>Dataset</th><th>Stage</th><th>Study</th><th>Samples</th><th>Genes</th><th>Unit</th></tr></thead>
+<tbody>
+{{- range $d.bulk_rnaseq }}
+<tr><td>{{ printf $link .url .label | safeHTML }}</td><td>{{ .stage }}</td><td>{{ .title }}</td><td>{{ lang.FormatNumberCustom 0 .samples }}</td><td>{{ lang.FormatNumberCustom 0 .genes }}</td><td>{{ .unit }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- else }}
+<p><em>None at present.</em></p>
+{{- end }}
+
+{{- else -}}
+{{- errorf "dataset-table: unknown set %q in %s" $set .Page.File.Path -}}
+{{- end -}}

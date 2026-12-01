@@ -1,0 +1,2582 @@
+{
+ "total": 206,
+ "summary": [
+  {
+   "key": "embryo",
+   "label": "Embryo",
+   "count": 2
+  },
+  {
+   "key": "L1",
+   "label": "Larva — L1 (first instar)",
+   "count": 29
+  },
+  {
+   "key": "L3",
+   "label": "Larva — L3 (third instar)",
+   "count": 6
+  },
+  {
+   "key": "pupa",
+   "label": "Pupa",
+   "count": 5
+  },
+  {
+   "key": "adult",
+   "label": "Adult",
+   "count": 168
+  }
+ ],
+ "names": {
+  "embryo": "Embryo",
+  "L1": "L1 larva",
+  "L2": "L2 larva",
+  "L3": "L3 larva",
+  "larva": "Larva",
+  "pupa": "Pupa",
+  "adult": "Adult"
+ },
+ "unstaged": [],
+ "by_stage": {
+  "embryo": [
+   {
+    "id": "VFBseq_00002863",
+    "label": "scRNAseq data from Calderon (2022)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002863",
+    "kind": "scRNAseq",
+    "stages": [
+     "embryo"
+    ],
+    "stage": "Embryo",
+    "regions": "",
+    "title": "The continuum of Drosophila embryonic development at single-cell resolution"
+   },
+   {
+    "id": "VFBseq_00002844",
+    "label": "scRNAseq data from Ing-Simmons (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002844",
+    "kind": "scRNAseq",
+    "stages": [
+     "embryo"
+    ],
+    "stage": "Embryo",
+    "regions": "",
+    "title": "Independence of chromatin conformation and gene regulation during Drosophila dorsoventral patterning"
+   }
+  ],
+  "L1": [
+   {
+    "id": "Valdes_Aleman2021",
+    "label": "Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila (Valdes-Aleman et al. 2021)",
+    "url": "https://virtualflybrain.org/reports/Valdes_Aleman2021",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila"
+   },
+   {
+    "id": "Andrade2019",
+    "label": "EM L1 Andrade et al. 2019",
+    "url": "https://virtualflybrain.org/reports/Andrade2019",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Developmentally Arrested Precursors of Pontine Neurons Establish an Embryonic Blueprint of the Drosophila Central Complex"
+   },
+   {
+    "id": "Barnes2022",
+    "label": "EM L1 Barnes et al., 2022",
+    "url": "https://virtualflybrain.org/reports/Barnes2022",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Synaptic counts approximate synaptic contact area in Drosophila"
+   },
+   {
+    "id": "CarreiraRosario2018",
+    "label": "EM L1 Carreira-Rosario, Arzan Zarin, Clark et al. 2018",
+    "url": "https://virtualflybrain.org/reports/CarreiraRosario2018",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "MDN brain descending neurons coordinately activate backward and inhibit forward locomotion"
+   },
+   {
+    "id": "Eschbach2020",
+    "label": "EM L1 Eschbach et al 2020",
+    "url": "https://virtualflybrain.org/reports/Eschbach2020",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Recurrent architecture for adaptive regulation of learning in the insect brain"
+   },
+   {
+    "id": "Eschbach2020b",
+    "label": "EM L1 Eschbach et al 2020b",
+    "url": "https://virtualflybrain.org/reports/Eschbach2020b",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Circuits for integrating learned and innate valences in the insect brain"
+   },
+   {
+    "id": "Imambocus2022",
+    "label": "EM L1 Imambocus et al., 2022",
+    "url": "https://virtualflybrain.org/reports/Imambocus2022",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "A neuropeptidergic circuit gates selective escape behavior of Drosophila larvae"
+   },
+   {
+    "id": "Jovanic2019",
+    "label": "EM L1 Jovanic et al. 2019",
+    "url": "https://virtualflybrain.org/reports/Jovanic2019",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Neural Substrates of Drosophila Larval Anemotaxis"
+   },
+   {
+    "id": "Mark2019",
+    "label": "EM L1 Mark et al. 2019",
+    "url": "https://virtualflybrain.org/reports/Mark2019",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "A developmental framework linking neurogenesis and circuit formation in the Drosophila CNS"
+   },
+   {
+    "id": "Miroschnikow2018",
+    "label": "EM L1 Miroschnikow et al. 2018",
+    "url": "https://virtualflybrain.org/reports/Miroschnikow2018",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Convergence of monosynaptic and polysynaptic sensory paths onto common motor outputs in a Drosophila feeding connectome"
+   },
+   {
+    "id": "Randel2026",
+    "label": "EM L1 Randel et al., 2026 (Larva1099)",
+    "url": "https://virtualflybrain.org/reports/Randel2026",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Combining brain-wide activity imaging with electron microscopy reveals a distributed nociceptive network in the brain"
+   },
+   {
+    "id": "Tastekin2018",
+    "label": "EM L1 Tastekin et al 2018",
+    "url": "https://virtualflybrain.org/reports/Tastekin2018",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Sensorimotor pathway controlling stopping behavior during chemotaxis in the Drosophila melanogaster larva"
+   },
+   {
+    "id": "WindingPedigo2023",
+    "label": "EM L1 Winding, Pedigo et al., 2023",
+    "url": "https://virtualflybrain.org/reports/WindingPedigo2023",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "The connectome of an insect brain"
+   },
+   {
+    "id": "Zarin2019",
+    "label": "EM L1 Zarin, Mark et al. 2019",
+    "url": "https://virtualflybrain.org/reports/Zarin2019",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "A multilayer circuit architecture for the generation of distinct locomotor behaviors in Drosophila"
+   },
+   {
+    "id": "Heckscher2015",
+    "label": "Eve+ neurons, sensorimotor circuit - EM (Heckscher2015)",
+    "url": "https://virtualflybrain.org/reports/Heckscher2015",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Even-Skipped(+) Interneurons Are Core Components of a Sensorimotor Circuit that Maintains Left-Right Symmetric Muscle Contraction Amplitude"
+   },
+   {
+    "id": "Ohyama2015roi",
+    "label": "L1 larval CNS painted domains",
+    "url": "https://virtualflybrain.org/reports/Ohyama2015roi",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "A multilevel multimodal circuit enhances action selection in Drosophila"
+   },
+   {
+    "id": "Schlegel2016",
+    "label": "larval hugin neurons - EM (Schlegel2016)",
+    "url": "https://virtualflybrain.org/reports/Schlegel2016",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Synaptic transmission parallels neuromodulation in a central food-intake circuit"
+   },
+   {
+    "id": "Eichler2017",
+    "label": "Larval MB neurons - EM (Eichler2017)",
+    "url": "https://virtualflybrain.org/reports/Eichler2017",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "The complete connectome of a learning and memory centre in an insect brain"
+   },
+   {
+    "id": "Zwart2016",
+    "label": "Larval motor circuit neurons (Zwart2016)",
+    "url": "https://virtualflybrain.org/reports/Zwart2016",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Selective Inhibition Mediates the Sequential Recruitment of Motor Pools"
+   },
+   {
+    "id": "Berck2016",
+    "label": "Larval olfactory system neurons - EM (Berk2016)",
+    "url": "https://virtualflybrain.org/reports/Berck2016",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "The wiring diagram of a glomerular olfactory system"
+   },
+   {
+    "id": "Fushiki2016",
+    "label": "Larval peristaltic locomotor system neurons - EM (Fushiki2016)",
+    "url": "https://virtualflybrain.org/reports/Fushiki2016",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "A circuit mechanism for the propagation of waves of muscle contraction in Drosophila"
+   },
+   {
+    "id": "Jovanic2016",
+    "label": "larval sensorimotor decision pathways (Jovanic2016)",
+    "url": "https://virtualflybrain.org/reports/Jovanic2016",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Competitive Disinhibition Mediates Behavioral Choice and Sequences in Drosophila"
+   },
+   {
+    "id": "Larderet2017",
+    "label": "larval visual circuit neurons (Larderet2017)",
+    "url": "https://virtualflybrain.org/reports/Larderet2017",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Organization of the Drosophila larval visual circuit"
+   },
+   {
+    "id": "Takagi2017",
+    "label": "Larval wave neurons and circuit partners - EM  (Takagi2017)",
+    "url": "https://virtualflybrain.org/reports/Takagi2017",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Divergent Connectivity of Homologous Command-like Neurons Mediates Segment-Specific Touch Responses in Drosophila"
+   },
+   {
+    "id": "Ohyama2015",
+    "label": "Neurons involved in larval fast escape response - EM (Ohyama2016)",
+    "url": "https://virtualflybrain.org/reports/Ohyama2015",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "A multilevel multimodal circuit enhances action selection in Drosophila"
+   },
+   {
+    "id": "Gerhard2017",
+    "label": "Nociceptive circuit neurons - EM (Gerhard2017)",
+    "url": "https://virtualflybrain.org/reports/Gerhard2017",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Conserved neural circuit structure across Drosophila larval development revealed by comparative connectomics"
+   },
+   {
+    "id": "Burgos2018",
+    "label": "Nociceptive system neurons - EM (Burgos2017)",
+    "url": "https://virtualflybrain.org/reports/Burgos2018",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Nociceptive interneurons control modular motor pathways to promote escape behavior in Drosophila"
+   },
+   {
+    "id": "VFBseq_00003150",
+    "label": "scRNAseq data from Brunet Avalos (2019)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003150",
+    "kind": "scRNAseq",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "",
+    "title": "Single cell transcriptome atlas of the Drosophila larval brain"
+   },
+   {
+    "id": "Hueckesfeld2020",
+    "label": "Unveiling the sensory and interneuronal pathways of the neuroendocrine connectome in Drosophila (Hueckesfeld et al. 2020)",
+    "url": "https://virtualflybrain.org/reports/Hueckesfeld2020",
+    "kind": "Imaging",
+    "stages": [
+     "L1"
+    ],
+    "stage": "L1 larva",
+    "regions": "CNS",
+    "title": "Unveiling the sensory and interneuronal pathways of the neuroendocrine connectome in Drosophila"
+   }
+  ],
+  "L2": [],
+  "L3": [
+   {
+    "id": "Truman2016",
+    "label": "L3 Larval CNS Template (Truman2016)",
+    "url": "https://virtualflybrain.org/reports/Truman2016",
+    "kind": "Imaging",
+    "stages": [
+     "L3"
+    ],
+    "stage": "L3 larva",
+    "regions": "CNS",
+    "title": ""
+   },
+   {
+    "id": "WoodHartenstein2018",
+    "label": "L3 neuropils (WoodHartenstein2018)",
+    "url": "https://virtualflybrain.org/reports/WoodHartenstein2018",
+    "kind": "Imaging",
+    "stages": [
+     "L3"
+    ],
+    "stage": "L3 larva",
+    "regions": "CNS",
+    "title": ""
+   },
+   {
+    "id": "VFBseq_00002364",
+    "label": "scRNAseq data from Konstantinides (2022)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002364",
+    "kind": "scRNAseq",
+    "stages": [
+     "L3"
+    ],
+    "stage": "L3 larva",
+    "regions": "",
+    "title": "A complete temporal transcription factor series in the fly visual system"
+   },
+   {
+    "id": "SplitMeissner2024",
+    "label": "Split-GAL4 lines from Meissner et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitMeissner2024",
+    "kind": "Imaging",
+    "stages": [
+     "L3",
+     "adult"
+    ],
+    "stage": "L3 larva, adult",
+    "regions": "CNS, Brain, VNC",
+    "title": "A split-GAL4 driver line resource for Drosophila neuron types"
+   },
+   {
+    "id": "TrumanWood2018",
+    "label": "Truman Larval Flip-Out Collection",
+    "url": "https://virtualflybrain.org/reports/TrumanWood2018",
+    "kind": "Imaging",
+    "stages": [
+     "L3"
+    ],
+    "stage": "L3 larva",
+    "regions": "CNS",
+    "title": "A GAL4 Driver Resource for Developmental and Behavioral Studies on the Larval CNS of Drosophila"
+   },
+   {
+    "id": "TrumanWood2018public",
+    "label": "Truman Larval Flip-Out Collection",
+    "url": "https://virtualflybrain.org/reports/TrumanWood2018public",
+    "kind": "Imaging",
+    "stages": [
+     "L3"
+    ],
+    "stage": "L3 larva",
+    "regions": "CNS",
+    "title": "A GAL4 Driver Resource for Developmental and Behavioral Studies on the Larval CNS of Drosophila"
+   }
+  ],
+  "larva": [],
+  "pupa": [
+   {
+    "id": "VFBseq_00002461",
+    "label": "scRNAseq data from Hörmann (2020)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002461",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa"
+    ],
+    "stage": "Pupa",
+    "regions": "",
+    "title": "A combinatorial code of transcription factors specifies subtypes of visual motion-sensing neurons in Drosophila"
+   },
+   {
+    "id": "VFBseq_00000001",
+    "label": "scRNAseq data from Kurmangaliyev (2020)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00000001",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa"
+    ],
+    "stage": "Pupa",
+    "regions": "",
+    "title": "Transcriptional Programs of Circuit Assembly in the Drosophila Visual System"
+   },
+   {
+    "id": "VFBseq_00002527",
+    "label": "scRNAseq data from Li (2017)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002527",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa",
+     "adult"
+    ],
+    "stage": "Pupa, adult",
+    "regions": "",
+    "title": "Classifying Drosophila Olfactory Projection Neuron Subtypes by Single-Cell RNA Sequencing"
+   },
+   {
+    "id": "VFBseq_00002581",
+    "label": "scRNAseq data from Xie (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002581",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa",
+     "adult"
+    ],
+    "stage": "Pupa, adult",
+    "regions": "",
+    "title": "Temporal evolution of single-cell transcriptomes of Drosophila olfactory projection neurons"
+   },
+   {
+    "id": "VFBseq_00001758",
+    "label": "scRNAseq data from Özel (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00001758",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa",
+     "adult"
+    ],
+    "stage": "Pupa, adult",
+    "regions": "",
+    "title": "Neuronal diversity and convergence in a visual system developmental atlas"
+   }
+  ],
+  "adult": [
+   {
+    "id": "Cachero2010",
+    "label": "Adult Brain fru clones (Cachero2010)",
+    "url": "https://virtualflybrain.org/reports/Cachero2010",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Sexual dimorphism in the fly brain"
+   },
+   {
+    "id": "Court2020",
+    "label": "Adult VNC neuropils (Court2020)",
+    "url": "https://virtualflybrain.org/reports/Court2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": "A Systematic Nomenclature for the Drosophila Ventral Nerve Cord"
+   },
+   {
+    "id": "Court2017",
+    "label": "Adult VNS neuropils (Court2017)",
+    "url": "https://virtualflybrain.org/reports/Court2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": "A Systematic Nomenclature for the Drosophila Ventral Nerve Cord"
+   },
+   {
+    "id": "Matsuo2016",
+    "label": "AMMC local and projection neurons (Matsuo2016)",
+    "url": "https://virtualflybrain.org/reports/Matsuo2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Organization of projection neurons and local neurons of the primary auditory center in the fruit fly Drosophila melanogaster"
+   },
+   {
+    "id": "Bates2026roi",
+    "label": "BANC neuropil, tract and nerve ROIs",
+    "url": "https://virtualflybrain.org/reports/Bates2026roi",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "Mamiya2022",
+    "label": "Biomechanical origins of proprioceptive maps in the Drosophila leg",
+    "url": "https://virtualflybrain.org/reports/Mamiya2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Leg",
+    "title": "Biomechanical origins of proprioceptor feature selectivity and topographic maps in the Drosophila leg"
+   },
+   {
+    "id": "Bates2026",
+    "label": "Brain and Nerve Cord (BANC) version 888 connectome neurons from Bates et al. (2026).",
+    "url": "https://virtualflybrain.org/reports/Bates2026",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "BrainName_Ito_half_brain",
+    "label": "BrainName neuropils and tracts - Ito half-brain",
+    "url": "https://virtualflybrain.org/reports/BrainName_Ito_half_brain",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A systematic nomenclature for the insect brain"
+   },
+   {
+    "id": "JenettShinomya_BrainName",
+    "label": "BrainName neuropils on adult brain JFRC2 (Jenett, Shinomya)",
+    "url": "https://virtualflybrain.org/reports/JenettShinomya_BrainName",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A systematic nomenclature for the insect brain"
+   },
+   {
+    "id": "Knowles_Barley2010",
+    "label": "BrainTrap lines (Knowles-Barley2010)",
+    "url": "https://virtualflybrain.org/reports/Knowles_Barley2010",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "BrainTrap: a database of 3D protein expression patterns in the Drosophila brain"
+   },
+   {
+    "id": "Lee_Lineage2020",
+    "label": "central brain neurons by lineage, Lee2020",
+    "url": "https://virtualflybrain.org/reports/Lee_Lineage2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Conservation and divergence of related neuronal lineages in the Drosophila central brain"
+   },
+   {
+    "id": "Dickson_VT",
+    "label": "Dickson lab VT line collection - VDRC images",
+    "url": "https://virtualflybrain.org/reports/Dickson_VT",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "The VT GAL4, LexA, and split-GAL4 driver line collections for targeted expression in the Drosophila nervous system"
+   },
+   {
+    "id": "Dickson2017",
+    "label": "Dickson lab VT lines - FlyLight/Janelia images (2017)",
+    "url": "https://virtualflybrain.org/reports/Dickson2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The VT GAL4, LexA, and split-GAL4 driver line collections for targeted expression in the Drosophila nervous system"
+   },
+   {
+    "id": "Baltruschat2021",
+    "label": "EM FAFB Baltruschat et al 2021",
+    "url": "https://virtualflybrain.org/reports/Baltruschat2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Circuit reorganization in the Drosophila mushroom body calyx accompanies memory consolidation"
+   },
+   {
+    "id": "BatesSchlegel2020",
+    "label": "EM FAFB Bates and Schlegel et al 2020",
+    "url": "https://virtualflybrain.org/reports/BatesSchlegel2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Complete Connectomic Reconstruction of Olfactory Projection Neurons in the Fly Brain"
+   },
+   {
+    "id": "Coates2020",
+    "label": "EM FAFB Coates et al 2020",
+    "url": "https://virtualflybrain.org/reports/Coates2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "The Wiring Logic of an Identified Serotonergic Neuron That Spans Sensory Networks"
+   },
+   {
+    "id": "Dolan2018",
+    "label": "EM FAFB Dolan and Belliart-Guerin et al. 2018",
+    "url": "https://virtualflybrain.org/reports/Dolan2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Communication from Learned to Innate Olfactory Processing Centers Is Required for Memory Retrieval in Drosophila"
+   },
+   {
+    "id": "FafbDolan2019",
+    "label": "EM FAFB Dolan et al. 2019",
+    "url": "https://virtualflybrain.org/reports/FafbDolan2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Neurogenetic dissection of the Drosophila lateral horn reveals major outputs, diverse behavioural functions, and interactions with the mushroom body"
+   },
+   {
+    "id": "Dombrovski2023",
+    "label": "EM FAFB Dombrovski et al 2023",
+    "url": "https://virtualflybrain.org/reports/Dombrovski2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Synaptic gradients transform object location to action"
+   },
+   {
+    "id": "Engert2022",
+    "label": "EM FAFB Engert et al. 2022",
+    "url": "https://virtualflybrain.org/reports/Engert2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Drosophila gustatory projections are segregated by taste modality and connectivity"
+   },
+   {
+    "id": "Erginkaya2025",
+    "label": "EM FAFB Erginkaya et al 2025",
+    "url": "https://virtualflybrain.org/reports/Erginkaya2025",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A competitive disinhibitory network for robust optic flow processing in Drosophila"
+   },
+   {
+    "id": "Felsenberg2018",
+    "label": "EM FAFB Felsenberg et al. 2018",
+    "url": "https://virtualflybrain.org/reports/Felsenberg2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Integration of Parallel Opposing Memories Underlies Memory Extinction"
+   },
+   {
+    "id": "Gorko2024",
+    "label": "EM FAFB Gorko et al 2024",
+    "url": "https://virtualflybrain.org/reports/Gorko2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Motor neurons generate pose-targeted movements via proprioceptive sculpting"
+   },
+   {
+    "id": "HampelEichler2020",
+    "label": "EM FAFB Hampel and Eichler et al 2020",
+    "url": "https://virtualflybrain.org/reports/HampelEichler2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Distinct subpopulations of mechanosensory chordotonal organ neurons elicit grooming of the fruit fly antennae"
+   },
+   {
+    "id": "Kim2020",
+    "label": "EM FAFB Kim et al 2020",
+    "url": "https://virtualflybrain.org/reports/Kim2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Wiring patterns from auditory sensory neurons to the escape and song-relay pathways in fruit flies"
+   },
+   {
+    "id": "Kind2021",
+    "label": "EM FAFB Kind et al. 2021",
+    "url": "https://virtualflybrain.org/reports/Kind2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Synaptic targets of photoreceptors specialized to detect color and skylight polarization in Drosophila"
+   },
+   {
+    "id": "Marin2020",
+    "label": "EM FAFB Marin et al 2020",
+    "url": "https://virtualflybrain.org/reports/Marin2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Connectomics Analysis Reveals First-, Second-, and Third-Order Thermosensory and Hygrosensory Neurons in the Adult Drosophila Brain"
+   },
+   {
+    "id": "Morimoto2020",
+    "label": "EM FAFB Morimoto et al 2020",
+    "url": "https://virtualflybrain.org/reports/Morimoto2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Spatial readout of visual looming in the central brain of Drosophila"
+   },
+   {
+    "id": "Otto2020",
+    "label": "EM FAFB Otto et al 2020",
+    "url": "https://virtualflybrain.org/reports/Otto2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Input Connectivity Reveals Additional Heterogeneity of Dopaminergic Reinforcement in Drosophila"
+   },
+   {
+    "id": "Sayin2019",
+    "label": "EM FAFB Sayin et al 2019",
+    "url": "https://virtualflybrain.org/reports/Sayin2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A Neural Circuit Arbitrates between Persistence and Withdrawal in Hungry Drosophila"
+   },
+   {
+    "id": "Shiu2022",
+    "label": "EM FAFB Shiu et al. 2022",
+    "url": "https://virtualflybrain.org/reports/Shiu2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Taste quality and hunger interactions in a feeding sensorimotor circuit"
+   },
+   {
+    "id": "TaiszGalili2022",
+    "label": "EM FAFB Taisz and Galili et al., 2022",
+    "url": "https://virtualflybrain.org/reports/TaiszGalili2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Generating parallel representations of position and identity in the olfactory system"
+   },
+   {
+    "id": "Turner_Evans2020",
+    "label": "EM FAFB Turner-Evans et al 2020",
+    "url": "https://virtualflybrain.org/reports/Turner_Evans2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "The Neuroanatomical Ultrastructure and Function of a Biological Ring Attractor"
+   },
+   {
+    "id": "Wang2020a",
+    "label": "EM FAFB Wang et al 2020a",
+    "url": "https://virtualflybrain.org/reports/Wang2020a",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Neural circuitry linking mating and egg laying in Drosophila females"
+   },
+   {
+    "id": "Wang2020b",
+    "label": "EM FAFB Wang et al 2020b",
+    "url": "https://virtualflybrain.org/reports/Wang2020b",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Circuit and Behavioral Mechanisms of Sexual Rejection by Drosophila Females"
+   },
+   {
+    "id": "Wang2020c",
+    "label": "EM FAFB Wang et al 2020c",
+    "url": "https://virtualflybrain.org/reports/Wang2020c",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Neural circuit mechanisms of sexual receptivity in Drosophila females"
+   },
+   {
+    "id": "Zhao2023",
+    "label": "EM FAFB Zhao et al., 2023",
+    "url": "https://virtualflybrain.org/reports/Zhao2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Eye structure shapes neuron function in Drosophila motion vision"
+   },
+   {
+    "id": "Zheng2018",
+    "label": "EM FAFB Zheng et al 2018",
+    "url": "https://virtualflybrain.org/reports/Zheng2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A Complete Electron Microscopy Volume of the Brain of Adult Drosophila melanogaster"
+   },
+   {
+    "id": "Zheng2020",
+    "label": "EM FAFB Zheng et al 2020 (published 2022)",
+    "url": "https://virtualflybrain.org/reports/Zheng2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Structured sampling of olfactory input by the fly mushroom body"
+   },
+   {
+    "id": "Maniates_Selvin2020",
+    "label": "EM FANC Phelps et al 2020",
+    "url": "https://virtualflybrain.org/reports/Maniates_Selvin2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": "Reconstruction of motor control circuits in adult Drosophila using automated transmission electron microscopy"
+   },
+   {
+    "id": "Chiang2010",
+    "label": "FlyCircuit 1.0 - single neurons (Chiang2010)",
+    "url": "https://virtualflybrain.org/reports/Chiang2010",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Three-Dimensional Reconstruction of Brain-wide Wiring Networks in Drosophila at Single-Cell Resolution"
+   },
+   {
+    "id": "Shih2020",
+    "label": "FlyCircuit 1.2 neurons",
+    "url": "https://virtualflybrain.org/reports/Shih2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Diverse Community Structures in the Neuronal-Level Connectome of the Drosophila Brain"
+   },
+   {
+    "id": "FlyLightGen1Set2019",
+    "label": "FlyLight - Gen1 GAL4/LexA collection (exported 2019)",
+    "url": "https://virtualflybrain.org/reports/FlyLightGen1Set2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A GAL4-Driver Line Resource for Drosophila Neurobiology"
+   },
+   {
+    "id": "Jenett2012",
+    "label": "FlyLight - GMR GAL4 collection (Jenett2012)",
+    "url": "https://virtualflybrain.org/reports/Jenett2012",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A GAL4-Driver Line Resource for Drosophila Neurobiology"
+   },
+   {
+    "id": "FlyLight2019LateralHorn2019",
+    "label": "FlyLight split-GAL4 lines for Lateral Horn",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019LateralHorn2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neurogenetic dissection of the Drosophila lateral horn reveals major outputs, diverse behavioural functions, and interactions with the mushroom body"
+   },
+   {
+    "id": "Dorkenwald2023",
+    "label": "FlyWire connectome neurons",
+    "url": "https://virtualflybrain.org/reports/Dorkenwald2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Neuronal wiring diagram of an adult brain"
+   },
+   {
+    "id": "Dorkenwald2023roi",
+    "label": "FlyWire FAFB neuropil ROIs",
+    "url": "https://virtualflybrain.org/reports/Dorkenwald2023roi",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Neuronal wiring diagram of an adult brain"
+   },
+   {
+    "id": "McKellar2020",
+    "label": "GAL4 lines from McKellar et al., 2020",
+    "url": "https://virtualflybrain.org/reports/McKellar2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, Head",
+    "title": "Controlling motor neurons of every muscle for fly proboscis reaching"
+   },
+   {
+    "id": "Dolan2019",
+    "label": "GAL4 Split expression patterns from Dolan et al. 2019",
+    "url": "https://virtualflybrain.org/reports/Dolan2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neurogenetic dissection of the Drosophila lateral horn reveals major outputs, diverse behavioural functions, and interactions with the mushroom body"
+   },
+   {
+    "id": "Hampel2015",
+    "label": "Grooming neurons and drivers (Hampel 2015)",
+    "url": "https://virtualflybrain.org/reports/Hampel2015",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A neural command circuit for grooming movement control"
+   },
+   {
+    "id": "HeadMusclesMcKellar2020",
+    "label": "Images of proboscis muscles from McKellar et al., 2020",
+    "url": "https://virtualflybrain.org/reports/HeadMusclesMcKellar2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Head",
+    "title": "Controlling motor neurons of every muscle for fly proboscis reaching"
+   },
+   {
+    "id": "Ito2013",
+    "label": "Ito lab adult brain lineage clone image set",
+    "url": "https://virtualflybrain.org/reports/Ito2013",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Systematic analysis of neural projections reveals clonal composition of the Drosophila brain"
+   },
+   {
+    "id": "JRC2018",
+    "label": "JRC 2018 templates & ROIs",
+    "url": "https://virtualflybrain.org/reports/JRC2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "An unbiased template of the Drosophila brain and ventral nerve cord"
+   },
+   {
+    "id": "Xu2020NeuronsV1point2point1",
+    "label": "JRC_FlyEM_Hemibrain neurons Version 1.2.1",
+    "url": "https://virtualflybrain.org/reports/Xu2020NeuronsV1point2point1",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A connectome and analysis of the adult Drosophila central brain"
+   },
+   {
+    "id": "Xu2020roi",
+    "label": "JRC_FlyEM_Hemibrain painted domains",
+    "url": "https://virtualflybrain.org/reports/Xu2020roi",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A connectome and analysis of the adult Drosophila central brain"
+   },
+   {
+    "id": "Yu2013",
+    "label": "Lee lab adult brain lineage clone image set",
+    "url": "https://virtualflybrain.org/reports/Yu2013",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Clonal development and organization of the adult Drosophila central brain"
+   },
+   {
+    "id": "Hampel2017",
+    "label": "LexA driver targetting mechanosensory eye bristles (Hampel2017)",
+    "url": "https://virtualflybrain.org/reports/Hampel2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Simultaneous activation of parallel sensory pathways promotes a grooming sequence in Drosophila"
+   },
+   {
+    "id": "Takemura2023a",
+    "label": "Male Adult Nerve Cord (MANC) version 1.2.3 connectome neurons",
+    "url": "https://virtualflybrain.org/reports/Takemura2023a",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": ""
+   },
+   {
+    "id": "Berg2025aroi",
+    "label": "Male CNS neuropil ROIs",
+    "url": "https://virtualflybrain.org/reports/Berg2025aroi",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "Berg2025a",
+    "label": "Male CNS version 1.0 connectome neurons from Berg et al. (2025).",
+    "url": "https://virtualflybrain.org/reports/Berg2025a",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "Takemura2023roi",
+    "label": "MANC neuropil and tract ROIs",
+    "url": "https://virtualflybrain.org/reports/Takemura2023roi",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": ""
+   },
+   {
+    "id": "Aso2014",
+    "label": "MBONs and split-GAL4 lines that target them (Aso2014)",
+    "url": "https://virtualflybrain.org/reports/Aso2014",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The neuronal architecture of the mushroom body provides a logic for associative learning"
+   },
+   {
+    "id": "Gen1MCFODionne2018",
+    "label": "MCFO images of GMR-GAL4 lines from Dionne et al., 2018",
+    "url": "https://virtualflybrain.org/reports/Gen1MCFODionne2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Genetic Reagents for Making Split-GAL4 Lines in Drosophila"
+   },
+   {
+    "id": "Gen1MCFOJenett2012",
+    "label": "MCFO images of GMR-GAL4 lines from Jenett et al., 2012",
+    "url": "https://virtualflybrain.org/reports/Gen1MCFOJenett2012",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A GAL4-Driver Line Resource for Drosophila Neurobiology"
+   },
+   {
+    "id": "Gen1MCFOJovanic2019",
+    "label": "MCFO images of GMR-GAL4 lines from Jovanic et al., 2019",
+    "url": "https://virtualflybrain.org/reports/Gen1MCFOJovanic2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Neural Substrates of Drosophila Larval Anemotaxis"
+   },
+   {
+    "id": "Gen1MCFOPfeiffer2010",
+    "label": "MCFO images of GMR-GAL4 lines from Pfeiffer et al., 2010",
+    "url": "https://virtualflybrain.org/reports/Gen1MCFOPfeiffer2010",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Refinement of tools for targeted gene expression in Drosophila"
+   },
+   {
+    "id": "Gen1MCFOTirian2017",
+    "label": "MCFO images of VT-GAL4 lines from Tirian et al., 2017",
+    "url": "https://virtualflybrain.org/reports/Gen1MCFOTirian2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The VT GAL4, LexA, and split-GAL4 driver line collections for targeted expression in the Drosophila nervous system"
+   },
+   {
+    "id": "Kuan2020",
+    "label": "Millimeter-scale imaging of a Drosophila leg at single-neuron resolution",
+    "url": "https://virtualflybrain.org/reports/Kuan2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Leg",
+    "title": "Dense neuronal reconstruction through X-ray holographic nano-tomography"
+   },
+   {
+    "id": "Lillvis2018",
+    "label": "Neurons involved in courtship and song (Lillvis2018)",
+    "url": "https://virtualflybrain.org/reports/Lillvis2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neural Evolution of Context-Dependent Fly Song"
+   },
+   {
+    "id": "Nern2024",
+    "label": "Optic Lobe connectome neurons from optic_lobe:v1.0.1, Nern et al., 2024",
+    "url": "https://virtualflybrain.org/reports/Nern2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Connectome-driven neural inventory of a complete visual system"
+   },
+   {
+    "id": "Nern2024roi",
+    "label": "Optic lobe neuropil ROIs",
+    "url": "https://virtualflybrain.org/reports/Nern2024roi",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "Connectome-driven neural inventory of a complete visual system"
+   },
+   {
+    "id": "PRJNA480794",
+    "label": "RNAseq_2020_Davis",
+    "url": "https://virtualflybrain.org/reports/PRJNA480794",
+    "kind": "",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "A genetic, genomic, and computational resource for exploring neural circuit function"
+   },
+   {
+    "id": "VFBseq_00002728",
+    "label": "scRNAseq data from Allen (2020)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002728",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "A single-cell transcriptomic atlas of the adult Drosophila ventral nerve cord"
+   },
+   {
+    "id": "VFBseq_00003265",
+    "label": "scRNAseq data from Baker (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003265",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "The Drosophila brain on cocaine at single-cell resolution"
+   },
+   {
+    "id": "VFBseq_00000243",
+    "label": "scRNAseq data from Davie (2018)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00000243",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "A Single-Cell Transcriptome Atlas of the Aging Drosophila Brain"
+   },
+   {
+    "id": "VFBseq_00002527",
+    "label": "scRNAseq data from Li (2017)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002527",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa",
+     "adult"
+    ],
+    "stage": "Pupa, adult",
+    "regions": "",
+    "title": "Classifying Drosophila Olfactory Projection Neuron Subtypes by Single-Cell RNA Sequencing"
+   },
+   {
+    "id": "VFBseq_00000538",
+    "label": "scRNAseq data from Li (2022), 10x",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00000538",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "Fly Cell Atlas: A single-nucleus transcriptomic atlas of the adult fruit fly"
+   },
+   {
+    "id": "VFBseq_00000777",
+    "label": "scRNAseq data from Li (2022), Smart-seq2",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00000777",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "Fly Cell Atlas: A single-nucleus transcriptomic atlas of the adult fruit fly"
+   },
+   {
+    "id": "VFBseq_00001468",
+    "label": "scRNAseq data from Lu (2023)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00001468",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "Aging Fly Cell Atlas identifies exhaustive aging features at cellular resolution"
+   },
+   {
+    "id": "VFBseq_00003188",
+    "label": "scRNAseq data from Mokashi (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003188",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "Developmental Alcohol Exposure in Drosophila: Effects on Adult Phenotypes and Gene Expression in the Brain"
+   },
+   {
+    "id": "VFBseq_00003198",
+    "label": "scRNAseq data from Saavedra (2023)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003198",
+    "kind": "scRNAseq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "REPTOR and CREBRF encode key regulators of muscle energy metabolism"
+   },
+   {
+    "id": "VFBseq_00002581",
+    "label": "scRNAseq data from Xie (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00002581",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa",
+     "adult"
+    ],
+    "stage": "Pupa, adult",
+    "regions": "",
+    "title": "Temporal evolution of single-cell transcriptomes of Drosophila olfactory projection neurons"
+   },
+   {
+    "id": "VFBseq_00001758",
+    "label": "scRNAseq data from Özel (2021)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00001758",
+    "kind": "scRNAseq",
+    "stages": [
+     "pupa",
+     "adult"
+    ],
+    "stage": "Pupa, adult",
+    "regions": "",
+    "title": "Neuronal diversity and convergence in a visual system developmental atlas"
+   },
+   {
+    "id": "Xie2018",
+    "label": "Split GAL4 lines for dopaminergic neurons, Xie2018",
+    "url": "https://virtualflybrain.org/reports/Xie2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A Genetic Toolkit for Dissecting Dopamine Circuit Function in Drosophila"
+   },
+   {
+    "id": "Robie2017",
+    "label": "split-GAL4 lines for  EB neurons (Robie2017)",
+    "url": "https://virtualflybrain.org/reports/Robie2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Mapping the Neural Substrates of Behavior"
+   },
+   {
+    "id": "Namiki2018",
+    "label": "split-GAL4 lines for descending neurons (Namiki2018)",
+    "url": "https://virtualflybrain.org/reports/Namiki2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The functional organization of descending sensory-motor pathways in Drosophila"
+   },
+   {
+    "id": "FlyLight2019Namiki2018",
+    "label": "split-GAL4 lines for descending neurons (Namiki2018)",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019Namiki2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The functional organization of descending sensory-motor pathways in Drosophila"
+   },
+   {
+    "id": "FlyLight2019AsoRubin2016",
+    "label": "split-GAL4 lines for dopaminergic neurons (AsoRubin2016)",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019AsoRubin2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": "Dopaminergic neurons write and update memories with cell-type-specific rules"
+   },
+   {
+    "id": "AsoRubin2016",
+    "label": "split-GAL4 lines for dopaminergic neurons (AsoRubin2016)",
+    "url": "https://virtualflybrain.org/reports/AsoRubin2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Dopaminergic neurons write and update memories with cell-type-specific rules"
+   },
+   {
+    "id": "FlyLight2019Robie2017",
+    "label": "split-GAL4 lines for EB neurons (Robie2017)",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019Robie2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": "Mapping the Neural Substrates of Behavior"
+   },
+   {
+    "id": "FlyLight2019Wu2016",
+    "label": "split-GAL4 lines for LC VPNs (Wu2016)",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019Wu2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Visual projection neurons in the Drosophila lobula link feature detection to distinct behavioral programs"
+   },
+   {
+    "id": "Wu2016",
+    "label": "split-GAL4 lines for LC VPNs (Wu2016)",
+    "url": "https://virtualflybrain.org/reports/Wu2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Visual projection neurons in the Drosophila lobula link feature detection to distinct behavioral programs"
+   },
+   {
+    "id": "SplitAso2014b",
+    "label": "Split-GAL4 lines from Aso et al., 2014b",
+    "url": "https://virtualflybrain.org/reports/SplitAso2014b",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Mushroom body output neurons encode valence and guide memory-based action selection in Drosophila"
+   },
+   {
+    "id": "SplitBaker2022",
+    "label": "Split-GAL4 lines from Baker et al., 2022",
+    "url": "https://virtualflybrain.org/reports/SplitBaker2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neural network organization for courtship-song feature detection in Drosophila"
+   },
+   {
+    "id": "SplitBidaye2014",
+    "label": "Split-GAL4 lines from Bidaye et al., 2014",
+    "url": "https://virtualflybrain.org/reports/SplitBidaye2014",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuronal control of Drosophila walking direction"
+   },
+   {
+    "id": "SplitBidaye2020",
+    "label": "Split-GAL4 lines from Bidaye et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitBidaye2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitBogovic2020",
+    "label": "Split-GAL4 lines from Bogovic et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitBogovic2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "An unbiased template of the Drosophila brain and ventral nerve cord"
+   },
+   {
+    "id": "SplitCheong2023",
+    "label": "Split-GAL4 lines from Cheong et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitCheong2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitCheong2024",
+    "label": "Split-GAL4 lines from Cheong et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitCheong2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Organization of an ascending circuit that conveys flight motor state in Drosophila"
+   },
+   {
+    "id": "SplitDag2019",
+    "label": "Split-GAL4 lines from Dag et al., 2019",
+    "url": "https://virtualflybrain.org/reports/SplitDag2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuronal reactivation during post-learning sleep consolidates long-term memory in Drosophila"
+   },
+   {
+    "id": "SplitDavis2020",
+    "label": "Split-GAL4 lines from Davis et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitDavis2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A genetic, genomic, and computational resource for exploring neural circuit function"
+   },
+   {
+    "id": "SplitEhrhardt2023",
+    "label": "Split-GAL4 lines from Ehrhardt et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitEhrhardt2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitFeng2014",
+    "label": "Split-GAL4 lines from Feng et al., 2014",
+    "url": "https://virtualflybrain.org/reports/SplitFeng2014",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Ascending SAG Neurons Control Sexual Receptivity of Drosophila Females"
+   },
+   {
+    "id": "SplitFeng2020",
+    "label": "Split-GAL4 lines from Feng et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitFeng2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Distributed control of motor circuits for backward walking in Drosophila"
+   },
+   {
+    "id": "SplitGao2019",
+    "label": "Split-GAL4 lines from Gao et al., 2019",
+    "url": "https://virtualflybrain.org/reports/SplitGao2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Cortical column and whole-brain imaging with molecular contrast and nanoscale resolution"
+   },
+   {
+    "id": "SplitGarner2023",
+    "label": "Split-GAL4 lines from Garner et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitGarner2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Connectomic reconstruction predicts visual features used for navigation"
+   },
+   {
+    "id": "SplitGiraldo2018",
+    "label": "Split-GAL4 lines from Giraldo et al., 2018",
+    "url": "https://virtualflybrain.org/reports/SplitGiraldo2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Sun Navigation Requires Compass Neurons in Drosophila"
+   },
+   {
+    "id": "SplitGorko2024",
+    "label": "Split-GAL4 lines from Gorko et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitGorko2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Motor neurons generate pose-targeted movements via proprioceptive sculpting"
+   },
+   {
+    "id": "SplitHattori2017",
+    "label": "Split-GAL4 lines from Hattori et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitHattori2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Representations of Novelty and Familiarity in a Mushroom Body Compartment"
+   },
+   {
+    "id": "SplitHulse2021",
+    "label": "Split-GAL4 lines from Hulse et al., 2021",
+    "url": "https://virtualflybrain.org/reports/SplitHulse2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A connectome of the Drosophila central complex reveals network motifs suitable for flexible navigation and context-dependent action selection"
+   },
+   {
+    "id": "SplitIsaacson2023",
+    "label": "Split-GAL4 lines from Isaacson et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitIsaacson2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitJovanic2019",
+    "label": "Split-GAL4 lines from Jovanic et al., 2019",
+    "url": "https://virtualflybrain.org/reports/SplitJovanic2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neural Substrates of Drosophila Larval Anemotaxis"
+   },
+   {
+    "id": "SplitKind2021",
+    "label": "Split-GAL4 lines from Kind et al., 2021",
+    "url": "https://virtualflybrain.org/reports/SplitKind2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Synaptic targets of photoreceptors specialized to detect color and skylight polarization in Drosophila"
+   },
+   {
+    "id": "FlyLight2019Klapoetke2017",
+    "label": "Split-GAL4 lines from Klapoetke et al. 2017",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019Klapoetke2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "VNC",
+    "title": "Ultra-selective looming detection from radial motion opponency"
+   },
+   {
+    "id": "Klapoetke2017",
+    "label": "Split-GAL4 lines from Klapoetke et al. 2017",
+    "url": "https://virtualflybrain.org/reports/Klapoetke2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Ultra-selective looming detection from radial motion opponency"
+   },
+   {
+    "id": "SplitKlapoetke2022",
+    "label": "Split-GAL4 lines from Klapoetke et al., 2022",
+    "url": "https://virtualflybrain.org/reports/SplitKlapoetke2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A functionally ordered visual feature map in the Drosophila brain"
+   },
+   {
+    "id": "SplitLiang2017",
+    "label": "Split-GAL4 lines from Liang et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitLiang2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A Series of Suppressive Signals within the Drosophila Circadian Neural Circuit Generates Sequential Daily Outputs"
+   },
+   {
+    "id": "SplitLillvis2022",
+    "label": "Split-GAL4 lines from Lillvis et al., 2022",
+    "url": "https://virtualflybrain.org/reports/SplitLillvis2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Rapid reconstruction of neural circuits using tissue expansion and light sheet microscopy"
+   },
+   {
+    "id": "SplitLillvis2024",
+    "label": "Split-GAL4 lines from Lillvis et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitLillvis2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Nested neural circuits generate distinct acoustic signals during Drosophila courtship"
+   },
+   {
+    "id": "SplitLiu2019",
+    "label": "Split-GAL4 lines from Liu et al., 2019",
+    "url": "https://virtualflybrain.org/reports/SplitLiu2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuropeptide F regulates courtship in Drosophila through a male-specific neuronal circuit"
+   },
+   {
+    "id": "SplitLongden2023",
+    "label": "Split-GAL4 lines from Longden et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitLongden2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Different spectral sensitivities of ON- and OFF-motion pathways enhance the detection of approaching color objects in Drosophila"
+   },
+   {
+    "id": "SplitMais2021",
+    "label": "Split-GAL4 lines from Mais et al., 2021",
+    "url": "https://virtualflybrain.org/reports/SplitMais2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitMasek2015",
+    "label": "Split-GAL4 lines from Masek et al., 2015",
+    "url": "https://virtualflybrain.org/reports/SplitMasek2015",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A dopamine-modulated neural circuit regulating aversive taste memory in Drosophila"
+   },
+   {
+    "id": "SplitMeissner2018",
+    "label": "Split-GAL4 lines from Meissner et al., 2018",
+    "url": "https://virtualflybrain.org/reports/SplitMeissner2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Optimization of fluorophores for chemical tagging and immunohistochemistry of Drosophila neurons"
+   },
+   {
+    "id": "SplitMeissner2024",
+    "label": "Split-GAL4 lines from Meissner et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitMeissner2024",
+    "kind": "Imaging",
+    "stages": [
+     "L3",
+     "adult"
+    ],
+    "stage": "L3 larva, adult",
+    "regions": "CNS, Brain, VNC",
+    "title": "A split-GAL4 driver line resource for Drosophila neuron types"
+   },
+   {
+    "id": "SplitMinegishi2023",
+    "label": "Split-GAL4 lines from Minegishi et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitMinegishi2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitMontague2019",
+    "label": "Split-GAL4 lines from Montague et al., 2019",
+    "url": "https://virtualflybrain.org/reports/SplitMontague2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Memory Elicited by Courtship Conditioning Requires Mushroom Body Neuronal Subsets Similar to Those Utilized in Appetitive Memory"
+   },
+   {
+    "id": "SplitMorimoto2020",
+    "label": "Split-GAL4 lines from Morimoto et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitMorimoto2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Spatial readout of visual looming in the central brain of Drosophila"
+   },
+   {
+    "id": "SplitNallasivan2025",
+    "label": "Split-GAL4 lines from Nallasivan et al 2025",
+    "url": "https://virtualflybrain.org/reports/SplitNallasivan2025",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Sex peptide targets distinct higher order processing neurons in the brain to induce the female post-mating response"
+   },
+   {
+    "id": "SplitNamiki2022",
+    "label": "Split-GAL4 lines from Namiki et al., 2022",
+    "url": "https://virtualflybrain.org/reports/SplitNamiki2022",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A population of descending neurons that regulates the flight motor of Drosophila"
+   },
+   {
+    "id": "SplitNern2025",
+    "label": "Split-GAL4 lines from Nern et al., 2025",
+    "url": "https://virtualflybrain.org/reports/SplitNern2025",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Connectome-driven neural inventory of a complete visual system"
+   },
+   {
+    "id": "Nojima2021",
+    "label": "Split-GAL4 lines from Nojima et al., 2021",
+    "url": "https://virtualflybrain.org/reports/Nojima2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A sex-specific switch between visual and olfactory inputs underlies adaptive sex differences in behavior"
+   },
+   {
+    "id": "SplitReyn2017",
+    "label": "Split-GAL4 lines from Reyn et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitReyn2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Feature Integration Drives Probabilistic Behavior in the Drosophila Escape Response"
+   },
+   {
+    "id": "SplitRibeiro2018",
+    "label": "Split-GAL4 lines from Ribeiro et al., 2018",
+    "url": "https://virtualflybrain.org/reports/SplitRibeiro2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Visual Projection Neurons Mediating Directed Courtship in Drosophila"
+   },
+   {
+    "id": "SplitRubin2024",
+    "label": "Split-GAL4 lines from Rubin et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitRubin2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "New genetic tools for mushroom body output neurons in Drosophila"
+   },
+   {
+    "id": "SplitSchlichting2019",
+    "label": "Split-GAL4 lines from Schlichting et al., 2019",
+    "url": "https://virtualflybrain.org/reports/SplitSchlichting2019",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuron-specific knockouts indicate the importance of network communication to Drosophila rhythmicity"
+   },
+   {
+    "id": "SplitSchretter2020",
+    "label": "Split-GAL4 lines from Schretter et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitSchretter2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Cell types and neuronal circuitry underlying female aggression in Drosophila"
+   },
+   {
+    "id": "SplitSchretter2024",
+    "label": "Split-GAL4 lines from Schretter et al., 2024",
+    "url": "https://virtualflybrain.org/reports/SplitSchretter2024",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Social state alters vision using three circuit mechanisms in Drosophila"
+   },
+   {
+    "id": "SplitShao2017",
+    "label": "Split-GAL4 lines from Shao et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitShao2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Dissection of the Drosophila neuropeptide F circuit using a high-throughput two-choice assay"
+   },
+   {
+    "id": "SplitShuai2023",
+    "label": "Split-GAL4 lines from Shuai et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitShuai2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Driver lines for studying associative learning in Drosophila"
+   },
+   {
+    "id": "SplitSitaraman2015",
+    "label": "Split-GAL4 lines from Sitaraman et al., 2015",
+    "url": "https://virtualflybrain.org/reports/SplitSitaraman2015",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Propagation of Homeostatic Sleep Signals by Segregated Synaptic Microcircuits of the Drosophila Mushroom Body"
+   },
+   {
+    "id": "SplitSterne2021",
+    "label": "Split-GAL4 lines from Sterne et al., 2021",
+    "url": "https://virtualflybrain.org/reports/SplitSterne2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Classification and genetic targeting of cell types in the primary taste and premotor center of the adult Drosophila brain"
+   },
+   {
+    "id": "SplitSun2017",
+    "label": "Split-GAL4 lines from Sun et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitSun2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neural signatures of dynamic stimulus selection in Drosophila"
+   },
+   {
+    "id": "SplitTakagi2017",
+    "label": "Split-GAL4 lines from Takagi et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitTakagi2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Divergent Connectivity of Homologous Command-like Neurons Mediates Segment-Specific Touch Responses in Drosophila"
+   },
+   {
+    "id": "SplitTakemura2017",
+    "label": "Split-GAL4 lines from Takemura et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitTakemura2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The comprehensive connectome of a neural substrate for 'ON' motion detection in Drosophila"
+   },
+   {
+    "id": "SplitTanaka2008",
+    "label": "Split-GAL4 lines from Tanaka et al., 2008",
+    "url": "https://virtualflybrain.org/reports/SplitTanaka2008",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuronal assemblies of the Drosophila mushroom body"
+   },
+   {
+    "id": "SplitTriphan2016",
+    "label": "Split-GAL4 lines from Triphan et al., 2016",
+    "url": "https://virtualflybrain.org/reports/SplitTriphan2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A screen for constituents of motor control and decision making in Drosophila reveals visual distance-estimation neurons"
+   },
+   {
+    "id": "SplitTurner_Evans2017",
+    "label": "Split-GAL4 lines from Turner-Evans et al., 2017",
+    "url": "https://virtualflybrain.org/reports/SplitTurner_Evans2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Angular velocity integration in a fly heading circuit"
+   },
+   {
+    "id": "SplitTurner_Evans2020",
+    "label": "Split-GAL4 lines from Turner-Evans et al., 2020",
+    "url": "https://virtualflybrain.org/reports/SplitTurner_Evans2020",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The Neuroanatomical Ultrastructure and Function of a Biological Ring Attractor"
+   },
+   {
+    "id": "SplitTuthill2013",
+    "label": "Split-GAL4 lines from Tuthill et al., 2013",
+    "url": "https://virtualflybrain.org/reports/SplitTuthill2013",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Contributions of the 12 neuron classes in the fly lamina to motion vision"
+   },
+   {
+    "id": "SplitVijayan2023",
+    "label": "Split-GAL4 lines from Vijayan et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitVijayan2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "A rise-to-threshold process for a relative-value decision"
+   },
+   {
+    "id": "SplitVogt2014",
+    "label": "Split-GAL4 lines from Vogt et al., 2014",
+    "url": "https://virtualflybrain.org/reports/SplitVogt2014",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Shared mushroom body circuits underlie visual and olfactory memories in Drosophila"
+   },
+   {
+    "id": "SplitVogt2016",
+    "label": "Split-GAL4 lines from Vogt et al., 2016",
+    "url": "https://virtualflybrain.org/reports/SplitVogt2016",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Direct neural pathways convey distinct visual information to Drosophila mushroom bodies"
+   },
+   {
+    "id": "SplitWang2020a",
+    "label": "Split-GAL4 lines from Wang et al., 2020a",
+    "url": "https://virtualflybrain.org/reports/SplitWang2020a",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neural circuitry linking mating and egg laying in Drosophila females"
+   },
+   {
+    "id": "SplitWang2020b",
+    "label": "Split-GAL4 lines from Wang et al., 2020b",
+    "url": "https://virtualflybrain.org/reports/SplitWang2020b",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Circuit and Behavioral Mechanisms of Sexual Rejection by Drosophila Females"
+   },
+   {
+    "id": "SplitWang2020c",
+    "label": "Split-GAL4 lines from Wang et al., 2020c",
+    "url": "https://virtualflybrain.org/reports/SplitWang2020c",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neural circuit mechanisms of sexual receptivity in Drosophila females"
+   },
+   {
+    "id": "SplitWolff2025",
+    "label": "Split-GAL4 lines from Wolff et al., 2025",
+    "url": "https://virtualflybrain.org/reports/SplitWolff2025",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Cell type-specific driver lines targeting the Drosophila central complex and their use to investigate neuropeptide expression and sleep regulation"
+   },
+   {
+    "id": "SplitXie2021",
+    "label": "Split-GAL4 lines from Xie et al., 2021",
+    "url": "https://virtualflybrain.org/reports/SplitXie2021",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Temporal evolution of single-cell transcriptomes of Drosophila olfactory projection neurons"
+   },
+   {
+    "id": "SplitYamagata2015",
+    "label": "Split-GAL4 lines from Yamagata et al., 2015",
+    "url": "https://virtualflybrain.org/reports/SplitYamagata2015",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Distinct dopamine neurons mediate reward signals for short- and long-term memories"
+   },
+   {
+    "id": "SplitYoo2023",
+    "label": "Split-GAL4 lines from Yoo et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitYoo2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Brain wiring determinants uncovered by integrating connectomes and transcriptomes"
+   },
+   {
+    "id": "SplitZhao2023",
+    "label": "Split-GAL4 lines from Zhao et al., 2023",
+    "url": "https://virtualflybrain.org/reports/SplitZhao2023",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "SplitZhao2025",
+    "label": "Split-GAL4 lines from Zhao et al., 2025",
+    "url": "https://virtualflybrain.org/reports/SplitZhao2025",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Eye structure shapes neuron function in Drosophila motion vision"
+   },
+   {
+    "id": "SplitZung2025",
+    "label": "Split-GAL4 lines from Zung et al., 2025",
+    "url": "https://virtualflybrain.org/reports/SplitZung2025",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": ""
+   },
+   {
+    "id": "Wolff2018",
+    "label": "Splits targetting CX neurons, Wolff2018",
+    "url": "https://virtualflybrain.org/reports/Wolff2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuroarchitecture of the Drosophila central complex: A catalog of nodulus and asymmetrical body neurons and a revision of the protocerebral bridge catalog"
+   },
+   {
+    "id": "FlyLight2019Wolff2018",
+    "label": "Splits targetting CX neurons, Wolff2018",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019Wolff2018",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "Neuroarchitecture of the Drosophila central complex: A catalog of nodulus and asymmetrical body neurons and a revision of the protocerebral bridge catalog"
+   },
+   {
+    "id": "FlyLight2019Strother2017",
+    "label": "Splits targetting the visual motion pathway, Strother2017",
+    "url": "https://virtualflybrain.org/reports/FlyLight2019Strother2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The Emergence of Directional Selectivity in the Visual Motion Pathway of Drosophila"
+   },
+   {
+    "id": "Strother2017",
+    "label": "Splits targetting the visual motion pathway, Strother2017",
+    "url": "https://virtualflybrain.org/reports/Strother2017",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain, VNC",
+    "title": "The Emergence of Directional Selectivity in the Visual Motion Pathway of Drosophila"
+   },
+   {
+    "id": "Kohl2013",
+    "label": "Third order olfactory neurons involved in pheromone response - backfills (Kohl2013)",
+    "url": "https://virtualflybrain.org/reports/Kohl2013",
+    "kind": "Imaging",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "Brain",
+    "title": "A bidirectional circuit switch reroutes pheromone signals in male and female brains"
+   }
+  ]
+ }
+}
