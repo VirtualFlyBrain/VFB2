@@ -68,30 +68,13 @@ those flies. See the [Queries Reference](/docs/website-features/queries/#how-a-s
 
 Gene counts are after the extent filter above, so they are lower than the gene count
 reported by the original study. Ordered by cluster count. Datasets that span several
-stages are listed once on [Datasets by stage](/docs/data/stages/), at their earliest.
+stages are listed under each on [Datasets by stage](/docs/data/stages/).
 
-| Dataset | Stage | Study | Clusters | Genes |
-|---|---|---|---|---|
-| [scRNAseq data from Özel (2021)](https://virtualflybrain.org/reports/VFBseq_00001758) | Pupa, adult | Neuronal diversity and convergence in a visual system developmental atlas | 522 | 8,138 |
-| [scRNAseq data from Li (2022), 10x](https://virtualflybrain.org/reports/VFBseq_00000538) | Adult | Fly Cell Atlas: A single-nucleus transcriptomic atlas of the adult fruit fly | 335 | 12,747 |
-| [scRNAseq data from Kurmangaliyev (2020)](https://virtualflybrain.org/reports/VFBseq_00000001) | Pupa | Transcriptional Programs of Circuit Assembly in the Drosophila Visual System | 232 | 7,473 |
-| [scRNAseq data from Calderon (2022)](https://virtualflybrain.org/reports/VFBseq_00002863) | Embryo | The continuum of Drosophila embryonic development at single-cell resolution | 223 | 4,539 |
-| [scRNAseq data from Li (2022), Smart-seq2](https://virtualflybrain.org/reports/VFBseq_00000777) | Adult | Fly Cell Atlas: A single-nucleus transcriptomic atlas of the adult fruit fly | 211 | 15,011 |
-| [scRNAseq data from Lu (2023)](https://virtualflybrain.org/reports/VFBseq_00001468) | Adult | Aging Fly Cell Atlas identifies exhaustive aging features at cellular resolution | 143 | 5,399 |
-| [scRNAseq data from Allen (2020)](https://virtualflybrain.org/reports/VFBseq_00002728) | Adult | A single-cell transcriptomic atlas of the adult Drosophila ventral nerve cord | 106 | 6,264 |
-| [scRNAseq data from Xie (2021)](https://virtualflybrain.org/reports/VFBseq_00002581) | Prepupa, pupa, adult | Temporal evolution of single-cell transcriptomes of Drosophila olfactory projection neurons | 92 | 8,317 |
-| [scRNAseq data from Davie (2018)](https://virtualflybrain.org/reports/VFBseq_00000243) | Adult | A Single-Cell Transcriptome Atlas of the Aging Drosophila Brain | 82 | 6,704 |
-| [scRNAseq data from Konstantinides (2022)](https://virtualflybrain.org/reports/VFBseq_00002364) | L3 larva | A complete temporal transcription factor series in the fly visual system | 75 | 7,154 |
-| [scRNAseq data from Hörmann (2020)](https://virtualflybrain.org/reports/VFBseq_00002461) | Pupa | A combinatorial code of transcription factors specifies subtypes of visual motion-sensing neurons in Drosophila | 40 | 3,874 |
-| [scRNAseq data from Brunet Avalos (2019)](https://virtualflybrain.org/reports/VFBseq_00003150) | L1 larva | Single cell transcriptome atlas of the Drosophila larval brain | 28 | 6,772 |
-| [scRNAseq data from Mokashi (2021)](https://virtualflybrain.org/reports/VFBseq_00003188) | Adult | Developmental Alcohol Exposure in Drosophila: Effects on Adult Phenotypes and Gene Expression in the Brain | 26 | 3,664 |
-| [scRNAseq data from Baker (2021)](https://virtualflybrain.org/reports/VFBseq_00003265) | Adult | The Drosophila brain on cocaine at single-cell resolution | 22 | 3,634 |
-| [scRNAseq data from Li (2017)](https://virtualflybrain.org/reports/VFBseq_00002527) | Pupa, adult | Classifying Drosophila Olfactory Projection Neuron Subtypes by Single-Cell RNA Sequencing | 22 | 7,562 |
-| [scRNAseq data from Saavedra (2023)](https://virtualflybrain.org/reports/VFBseq_00003198) | Adult | REPTOR and CREBRF encode key regulators of muscle energy metabolism | 14 | 1,402 |
-| [scRNAseq data from Ing-Simmons (2021)](https://virtualflybrain.org/reports/VFBseq_00002844) | Embryo | Independence of chromatin conformation and gene regulation during Drosophila dorsoventral patterning | 13 | 6,763 |
+{{< dataset-table set="scrnaseq" >}}
 
 Clusters a study left untyped, or typed only as a generic cell or neuron, are not
-loaded, so these counts can be lower than the study's own. Counts here are of what VFB
-holds, and are regenerated with the [content report](/blog/2022/01/01/vfb-content-report/)
-after each data release; the machine-readable version is
+loaded, so these counts can be lower than the study's own. The table is generated from
+the VFB knowledge base each time the site is built, so it shows what VFB currently
+holds; the machine-readable version, from the
+[content report](/blog/2022/01/01/vfb-content-report/) run after each data release, is
 [scRNAseq_DataSets.tsv](https://github.com/VirtualFlyBrain/VFB_reporting_results/blob/master/scRNAseq_DataSets.tsv).

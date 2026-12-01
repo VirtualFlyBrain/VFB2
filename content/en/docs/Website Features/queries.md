@@ -268,6 +268,7 @@ Anatomical classes in which an expression pattern (or fragment) is expressed.
 Expression patterns also offer the reverse similarity queries
 [Neurons with similar morphology to part of](#SimilarMorphologyToPartOfexp)
 [NBLAST] and [Neurons matching](#SimilarMorphologyToNBexp) [NeuronBridge].
+Those with bulk RNA-seq data offer [Bulk RNA-seq samples of [term]](#BulkRNAseqSamplesOfDriver).
 
 ---
 
@@ -277,6 +278,8 @@ Expression patterns also offer the reverse similarity queries
 Single-cell transcriptomics clusters that express the gene.
 **Shown on:** gene classes with scRNAseq data.
 **Columns:** Cluster, Cell type, Cluster stage (from expression), Stages of samples, Tissues of samples, Expression Level, Expression Extent, Tags.
+
+Genes with bulk RNA-seq data also offer [Bulk RNA-seq samples expressing [term]](#BulkRNAseqSamplesExpressing).
 
 Genes (and other FlyBase features) also offer [Find fly stocks](#FindStocks).
 
@@ -342,6 +345,41 @@ names its own dataset).
 The Assays of those Samples.
 **Shown on:** scRNAseq datasets.
 **Columns:** Assay, Method, Sample, Dataset.
+
+---
+
+## Bulk RNA-seq of driver-sorted cells
+
+A bulk RNA-seq **Sample** is one population of cells sorted by a driver line's
+expression. It is an instance of the driver's expression pattern and is composed
+primarily of the cell type the driver labels, where the authors name one. Its genes have
+an expression level (TPM, or CPM where the authors give counts; see **Unit**) but no
+extent. See [Bulk RNA-seq data](/docs/data/bulk-rnaseq/).
+
+### Genes expressed in *[term]* {#BulkRNAseqSampleExpression}
+The genes a bulk RNA-seq Sample expresses, highest level first.
+**Shown on:** bulk RNA-seq samples.
+**Columns:** Gene, Expression level, Unit, Function, Tags.
+
+### Bulk RNA-seq samples expressing *[term]* {#BulkRNAseqSamplesExpressing}
+The bulk RNA-seq Samples that express a gene, highest level first.
+**Shown on:** genes.
+**Columns:** Sample, Expression level, Unit, Driver, Cell type, Tissue, Stage, Sex, Dataset, Tags.
+
+### Bulk RNA-seq samples of *[term]* (driver) {#BulkRNAseqSamplesOfDriver}
+The Samples sorted by a driver: instances of its expression pattern.
+**Shown on:** expression patterns (drivers and split combinations).
+**Columns:** Sample, Driver, Cell type, Tissue, Stage, Sex, Dataset, Tags.
+
+### Bulk RNA-seq samples of *[term]* (cell type) {#anatBulkRNAseqQuery}
+The Samples composed primarily of a cell type or any of its subtypes.
+**Shown on:** cell types with bulk RNA-seq samples.
+**Columns:** Sample, Driver, Cell type, Tissue, Stage, Sex, Dataset, Tags.
+
+### Samples in *[term]* (bulk RNA-seq) {#BulkRNAseqSamplesInDataset}
+A bulk RNA-seq dataset's Samples.
+**Shown on:** bulk RNA-seq datasets.
+**Columns:** Sample, Driver, Cell type, Tissue, Stage, Sex, Dataset, Tags.
 
 ---
 
@@ -516,11 +554,12 @@ class* pair, rolled up over the ontology's subclass hierarchy:
 | Header | Meaning |
 |---|---|
 | **Expressed_in** | The anatomical structure(s) where a reported transgene is expressed. |
-| **Expression Level** | Relative/mean expression magnitude of a gene in a cluster (scale is dataset-defined). |
+| **Expression Level** | For a scRNAseq cluster, the gene's mean counts per million over the cluster's cells that express it. For a bulk RNA-seq Sample, the level in the **Unit** given. |
+| **Unit** | Unit of a bulk RNA-seq expression level: TPM (the authors' transcripts per million) or CPM (counts per million, from the authors' counts). Compare levels within a dataset only. |
 | **Expression Extent** | Proportion of cells in a cluster that express the gene. |
 | **Function** | Functional category labels for a gene (e.g. neurotransmitter/receptor roles). |
-| **Cell type** | The anatomy / cell type a cluster is "composed primarily of". |
-
+| **Cell type** | The anatomy / cell type a cluster or bulk RNA-seq Sample is "composed primarily of". |
+| **Driver** | The expression pattern a bulk RNA-seq Sample's cells were sorted by. |
 | **Cells** | Number of cells in a cluster. |
 | **Genes** | Number of genes expressed in more than 20% of a cluster's cells (the genes VFB loads for it). |
 | **Tissue** / **Stage** / **Sex** (Samples) | What was dissected, the developmental stage and the sex of the animals a Sample came from. |
