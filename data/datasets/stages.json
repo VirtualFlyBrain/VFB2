@@ -1,5 +1,5 @@
 {
- "total": 206,
+ "total": 210,
  "summary": [
   {
    "key": "embryo",
@@ -24,7 +24,7 @@
   {
    "key": "adult",
    "label": "Adult",
-   "count": 168
+   "count": 172
   }
  ],
  "names": {
@@ -676,6 +676,66 @@
     "stage": "Adult",
     "regions": "Brain",
     "title": "BrainTrap: a database of 3D protein expression patterns in the Drosophila brain"
+   },
+   {
+    "id": "VFBseq_00003522",
+    "label": "Bulk RNA-seq data from Aso (2019)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003522",
+    "kind": "Bulk RNA-seq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": ""
+   },
+   {
+    "id": "VFBseq_00003283",
+    "label": "Bulk RNA-seq data from Davis (2020)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003283",
+    "kind": "Bulk RNA-seq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "A genetic, genomic, and computational resource for exploring neural circuit function"
+   },
+   {
+    "id": "VFBseq_00003629",
+    "label": "Bulk RNA-seq data from Konstantinides (2018)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003629",
+    "kind": "Bulk RNA-seq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": ""
+   },
+   {
+    "id": "VFBseq_00003594",
+    "label": "Bulk RNA-seq data from Sapiro (2019)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003594",
+    "kind": "Bulk RNA-seq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": ""
+   },
+   {
+    "id": "VFBseq_00003573",
+    "label": "Bulk RNA-seq data from Schretter (2020)",
+    "url": "https://virtualflybrain.org/reports/VFBseq_00003573",
+    "kind": "Bulk RNA-seq",
+    "stages": [
+     "adult"
+    ],
+    "stage": "Adult",
+    "regions": "",
+    "title": "Cell types and neuronal circuitry underlying female aggression in Drosophila"
    },
    {
     "id": "Lee_Lineage2020",
@@ -1408,18 +1468,6 @@
     "stage": "Adult",
     "regions": "Brain",
     "title": "Connectome-driven neural inventory of a complete visual system"
-   },
-   {
-    "id": "PRJNA480794",
-    "label": "RNAseq_2020_Davis",
-    "url": "https://virtualflybrain.org/reports/PRJNA480794",
-    "kind": "",
-    "stages": [
-     "adult"
-    ],
-    "stage": "Adult",
-    "regions": "",
-    "title": "A genetic, genomic, and computational resource for exploring neural circuit function"
    },
    {
     "id": "VFBseq_00002728",
