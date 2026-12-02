@@ -50,12 +50,18 @@ For example, when BANC v626 (the *old* version) is replaced by v888 (the *new* v
 - **Old Sites that no longer exist, i.e. links will not resolve** — **deprecated**.
 - **Neurons with accessions that persist in the new data** — _not_ deprecated. They keep their `database_cross_reference` edge to the
   old Site **and** gain an edge to the new Site.
-- **Neurons with accessions that are not present in the new data** — **deprecated**. They have no `database_cross_reference` edge to the new 
- Site; their only cross-reference is to the old, deprecated Site.
+- **Neurons with accessions that are not present in the new data** — **deprecated**. They have no `database_cross_reference` edge to the new
+  Site; their only cross-reference is to the old Site (which may or may not itself be deprecated, see above).
 - **Connectivity edges** are replaced with edges from the new data for Neurons that are not deprecated.
 - **Old images** are removed. Images from the new data are loaded for Neurons that are not deprecated.
 - **Cell type / FBbt links** are replaced with annotations based on the new data for Neurons that are not deprecated. These may be removed from deprecated Neurons if they are incorrect based on the new data, or retained if they are still valid.
 - **Channel** nodes are always retained (_not_ deprecated). Deprecation is not necessary, as all queries are keyed off of the Neuron node.
+
+Here "the new data" means the neurons VFB loads from the new release, not every body
+or segment the source still contains. If VFB's load of the new release leaves a neuron
+out, for example because it has lost all its annotations (an unproofread fragment
+with no class or type), that neuron is **deprecated** like one that has disappeared,
+even though its accession still exists upstream.
 
 ## What happens when a dataset/site is retired with no replacement
 
