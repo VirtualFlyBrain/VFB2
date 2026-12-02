@@ -32,6 +32,7 @@ which is regenerated against the production knowledge base after every data rele
 | Connectivity | Neuron-to-neuron and neuron-to-region synaptic connections derived from the EM datasets | [Connectivity data](/docs/data/connectivity/) |
 | Light microscopy | Driver line expression patterns, split-GAL4 combinations, single-neuron and clonal images from confocal microscopy | [LM data](/docs/data/lm/) |
 | Single-cell transcriptomics | Cell clusters and their gene expression from scRNAseq and snRNAseq studies | [scRNAseq data](/docs/data/scrnaseq/) |
+| Bulk transcriptomics | Gene expression of cells sorted by a driver line, linked to the driver and the cell type it labels | [Bulk RNA-seq data](/docs/data/bulk-rnaseq/) |
 | Templates and regions | The reference brains and VNCs everything is registered to, and the painted neuropil domains in each | [Templates](/docs/data/templates/) |
 | Datasets by stage | Every dataset grouped by developmental stage (embryo, larva, pupa, adult), with a description of what each stage covers | [Datasets by stage](/docs/data/stages/) |
 

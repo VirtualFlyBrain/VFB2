@@ -1,0 +1,77 @@
+[
+ {
+  "id": "VFBseq_00003283",
+  "label": "Bulk RNA-seq data from Davis (2020)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003283",
+  "kind": "Bulk RNA-seq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "A genetic, genomic, and computational resource for exploring neural circuit function",
+  "samples": 242,
+  "genes": 16632,
+  "unit": "TPM"
+ },
+ {
+  "id": "VFBseq_00003629",
+  "label": "Bulk RNA-seq data from Konstantinides (2018)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003629",
+  "kind": "Bulk RNA-seq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "",
+  "samples": 54,
+  "genes": 16310,
+  "unit": "CPM"
+ },
+ {
+  "id": "VFBseq_00003522",
+  "label": "Bulk RNA-seq data from Aso (2019)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003522",
+  "kind": "Bulk RNA-seq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "",
+  "samples": 50,
+  "genes": 15221,
+  "unit": "TPM"
+ },
+ {
+  "id": "VFBseq_00003594",
+  "label": "Bulk RNA-seq data from Sapiro (2019)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003594",
+  "kind": "Bulk RNA-seq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "",
+  "samples": 30,
+  "genes": 16363,
+  "unit": "CPM"
+ },
+ {
+  "id": "VFBseq_00003573",
+  "label": "Bulk RNA-seq data from Schretter (2020)",
+  "url": "https://virtualflybrain.org/reports/VFBseq_00003573",
+  "kind": "Bulk RNA-seq",
+  "stages": [
+   "adult"
+  ],
+  "stage": "Adult",
+  "regions": "",
+  "title": "Cell types and neuronal circuitry underlying female aggression in Drosophila",
+  "samples": 20,
+  "genes": 13717,
+  "unit": "CPM"
+ }
+]

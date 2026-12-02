@@ -1334,6 +1334,15 @@ if __name__ == "__main__":
         # advertises /sitemap-terms.xml, so dropping the files there is all
         # that is needed for them to take effect.
         sitemap_dir = sys.argv[2] if len(sys.argv) > 2 else None
+        # Dataset tables for the docs (data/datasets/*.json), from pdb; on any
+        # failure the committed tables are kept and the build carries on.
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts"))
+            from dataset_tables import main as write_dataset_tables
+            write_dataset_tables()
+        except Exception as e:
+            print(f"dataset tables not updated: {e}")
+
         print("Updating all files in " + mypath)
         groups = [
             ('fbbt/', 'FBbt classes', "MATCH (n:Class) WHERE n.short_form starts with 'FBbt' WITH n.short_form as id ORDER BY id ASC RETURN collect(distinct id) as ids"),
