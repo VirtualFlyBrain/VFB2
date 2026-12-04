@@ -3,10 +3,12 @@ title: "FANC: the Female Adult Nerve Cord"
 linkTitle: "FANC"
 categories: ["overview","help"]
 tags: ["EM","Connectomics","DataSet","FANC","VNC","Ventral nerve cord","CATMAID"]
-weight: 5
+weight: 18
 date: 2026-12-04
 description: >
   The Female Adult Nerve Cord (FANC) on Virtual Fly Brain: the automated reconstruction (CAVE snapshot v1816) with its cell types, images, connectivity and regions, and how it relates to the earlier manual CATMAID tracing of the same nerve cord.
+images: ["/images/connectomes/fanc-v1816.jpg"]
+hosted_videos: ["fanc-v1816", "fanc-catmaid"]
 ---
 
 FANC is a serial-section electron microscopy volume of the ventral nerve cord (VNC) of one
@@ -29,6 +31,8 @@ the record behind the 2021 paper and stays available as it was. VFB does not yet
 CATMAID skeleton to its v1816 segment.
 
 ## FANC v1816
+
+{{< vfb-video id="fanc-v1816" main="true" >}}
 
 The version is a CAVE materialisation: snapshot 1816 of the proofread segmentation, published
 by the Lee lab in the public bucket `gs://lee-lab_female-adult-nerve-cord` under
@@ -54,6 +58,23 @@ hemilineage, ascending or descending, or its broad class.
   on its cell type.
 - **Glia.** The 1,969 glia are each identified from a nucleus. Their processes are not
   proofread, so they have no connectivity and are shown by the nucleus alone.
+
+### Neuron classes
+
+The film above shows the neurons one broad class at a time. These are the classes and how many neurons VFB holds
+in each:
+
+| Class | Neurons in VFB | What it is |
+|---|---|---|
+| Sensory neurons | 3,829 | Bring signals in from the body and the sense organs |
+| Ascending neurons | 1,810 | Carry signals from the nerve cord up to the brain |
+| Descending neurons | 1,338 | Carry commands from the brain down to the nerve cord |
+| Motor neurons | 532 | Drive the muscles |
+| Intrinsic neurons | 12,527 | Local circuits, and any neuron not in the classes above |
+
+For FANC the classes follow its own annotations: the primary class for motor and sensory neurons, then the
+ascending or descending projection pattern. The film draws a sample, not every neuron: up to 360 from each class
+that has a v1816 mesh, 1,652 of 20,036 in all, picked at random.
 
 ### Images
 
@@ -91,6 +112,8 @@ whole cord with that neuron selected, and the same view centred on the cell.
 
 ## FANC (CATMAID)
 
+{{< vfb-video id="fanc-catmaid" >}}
+
 The manual tracing behind Phelps et al. (2021): 2,029 neurons, of which 1,279 are motor
 neurons and 699 sensory neurons, as skeletons on the JRC2018 Unisex VNC template. VFB hosts the
 CATMAID project itself, with the original EM stack and the tracings, at
@@ -104,7 +127,8 @@ tells them apart from the `(FANC1816:<root id>)` cells above.
 One adult female, 1–2 days after eclosion, genotype
 *y,w/w<sup>1118</sup>; +; P{VT025718-Gal4}attP2/P{pBI-UASC–3×MYC–sbAPEX2–dlg-S97}18*
 ([Phelps et al., 2021](https://doi.org/10.1016/j.cell.2020.12.013)). FANC is a different
-animal from the male nerve cord (MANC) and from the female brain and nerve cord (BANC).
+animal from the male nerve cord ([MANC](/docs/data/em/manc/)) and from the female brain and nerve cord
+([BANC](/docs/data/em/banc/)).
 
 ## How to cite
 

@@ -21,16 +21,19 @@ The table below summarises EM datasets that have been integrated into VFB, inclu
 
 | Dataset | VFB symbol | Version in VFB | Stage | Anatomy | Reconstruction | Resource(s) | Original Publication |
 |---|---|---|---|---|---|---|---|
-| BANC | `BANC` | v888 | Adult | Full CNS (adult female) | Dense | [Codex](https://codex.flywire.ai/?dataset=banc&data_version=888) | [Bates et al. (2025)](https://doi.org/10.1101/2025.07.31.667571), published as [Bates et al. (2026)](https://doi.org/10.1038/s41586-026-10735-w) |
-| male-CNS | `mc` | v1.0 | Adult | Full CNS (adult male) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=male-cns%3Av1.0&qt=findneurons); [Codex](https://codex.flywire.ai/) | [Berg et al. (2025)](https://doi.org/10.1101/2025.10.09.680999), published as [Berg et al. (2026)](https://doi.org/10.1016/j.cell.2026.08.015) |
-| Optic-lobe | `ol` | v1.0.1 | Adult | Optic lobe (adult male) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=optic-lobe%3Av1.0.1&qt=findneurons); [Codex](https://codex.flywire.ai/) | [Nern et al. (2025)](https://doi.org/10.1038/s41586-025-08746-0) |
-| FAFB (FlyWire) | `fw` | v783 | Adult | Full brain (adult female) | Dense | [Codex](https://codex.flywire.ai/?data_version=783) | [Dorkenwald et al. (2024)](https://doi.org/10.1038/s41586-024-07558-y); [Schlegel et al. (2024)](https://doi.org/10.1038/s41586-024-07686-5) |
-| MANC | `mv` | v1.2.1 | Adult | Full VNC (adult male) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=manc%3Av1.2.1&qt=findneurons); [Codex](https://codex.flywire.ai/) | [Takemura et al. (2024)](https://doi.org/10.7554/eLife.97769.1) |
-| Hemibrain | `hb` | v1.2.1 | Adult | Partial brain (adult female) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=hemibrain%3Av1.2.1&qt=findneurons) | [Scheffer et al. (2020)](https://doi.org/10.7554/eLife.57443) |
-| FAFB (CATMAID) | `fafb` | — | Adult | Full brain (adult female) | Sparse | [CATMAID (VFB)](/hosted/fafb-catmaid/) | [Zheng et al. (2018)](https://doi.org/10.1016/j.cell.2018.06.019) |
-| L1 CNS (CATMAID) | `l1em` | — | L1 larva | Full CNS (female larva) | Sparse | [CATMAID (VFB)](/hosted/l1em-catmaid/) | [Ohyama et al. (2015)](https://doi.org/10.1038/nature14297) |
+| [BANC](/docs/data/em/banc/) | `BANC` | v888 | Adult | Full CNS (adult female) | Dense | [Codex](https://codex.flywire.ai/?dataset=banc&data_version=888) | [Bates et al. (2025)](https://doi.org/10.1101/2025.07.31.667571), published as [Bates et al. (2026)](https://doi.org/10.1038/s41586-026-10735-w) |
+| [male-CNS](/docs/data/em/male-cns/) | `mc` | v1.0 | Adult | Full CNS (adult male) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=male-cns%3Av1.0&qt=findneurons); [Codex](https://codex.flywire.ai/) | [Berg et al. (2025)](https://doi.org/10.1101/2025.10.09.680999), published as [Berg et al. (2026)](https://doi.org/10.1016/j.cell.2026.08.015) |
+| [Optic-lobe](/docs/data/em/optic-lobe/) | `ol` | v1.0.1 | Adult | Optic lobe (adult male) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=optic-lobe%3Av1.0.1&qt=findneurons); [Codex](https://codex.flywire.ai/) | [Nern et al. (2025)](https://doi.org/10.1038/s41586-025-08746-0) |
+| [FAFB (FlyWire)](/docs/data/em/flywire/) | `fw` | v783 | Adult | Full brain (adult female) | Dense | [Codex](https://codex.flywire.ai/?data_version=783) | [Dorkenwald et al. (2024)](https://doi.org/10.1038/s41586-024-07558-y); [Schlegel et al. (2024)](https://doi.org/10.1038/s41586-024-07686-5) |
+| [MANC](/docs/data/em/manc/) | `mv` | v1.2.3 | Adult | Full VNC (adult male) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=manc%3Av1.2.3&qt=findneurons); [Codex](https://codex.flywire.ai/) | [Takemura et al. (2024)](https://doi.org/10.7554/eLife.97769.1) |
+| [Hemibrain](/docs/data/em/hemibrain/) | `hb` | v1.2.1 | Adult | Partial brain (adult female) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=hemibrain%3Av1.2.1&qt=findneurons) | [Scheffer et al. (2020)](https://doi.org/10.7554/eLife.57443) |
+| [FAFB (CATMAID)](/docs/data/em/fafb/) | `fafb` | — | Adult | Full brain (adult female) | Sparse | [CATMAID (VFB)](/hosted/fafb-catmaid/) | [Zheng et al. (2018)](https://doi.org/10.1016/j.cell.2018.06.019) |
+| [L1 CNS (CATMAID)](/docs/data/em/l1em/) | `l1em` | — | L1 larva | Full CNS (female larva) | Sparse | [CATMAID (VFB)](/hosted/l1em-catmaid/) | [Ohyama et al. (2015)](https://doi.org/10.1038/nature14297) |
 | [FANC](/docs/data/em/fanc/) | `FANC` | v1816 | Adult | Full VNC (adult female) | Dense | [NeuroGlass](https://vfb.neuroglass.io/); [FANC community](https://fanc.community/) | [Azevedo et al. (2024)](https://doi.org/10.1038/s41586-024-07389-x); [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013) |
 | [FANC (CATMAID)](/docs/data/em/fanc/#fanc-catmaid) | — | — | Adult | Full VNC (adult female) | Sparse | [CATMAID (VFB)](/hosted/fanc-catmaid/) | [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013) |
+
+Each dataset name above links to its own page, which opens with a 90-second film of the data: the neurons one broad
+class at a time on the template, then the connectivity and regions VFB holds.
 
 A neuron count, and often a neuron's identifier, is a property of a **release** rather than of a
 dataset. The versions above are what VFB currently holds; see
