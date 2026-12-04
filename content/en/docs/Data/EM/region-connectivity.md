@@ -76,6 +76,7 @@ output-synapse count for FlyWire), and likewise a postsynaptic edge requires an 
 | male-CNS | mc | neuprint `male-cns:v1.0` `roiInfo` | brain + VNC neuropils |
 | Optic-lobe | ol | neuprint `optic-lobe:v1.0.1` `roiInfo` | optic-lobe neuropils and layers |
 | FAFB (FlyWire) | fw | FlyWire [Codex](https://codex.flywire.ai/) neuropil synapse table (materialization 783) | lateralised brain neuropils |
+| FANC | FANC | FANC v1816 per-neuropil connection counts (public FANC bucket) | left and right VNC neuropils and tracts |
 
 The neuprint dataset version is taken from the VFB **Site** node for each dataset (the
 `dataset=` in its `link_base`), so the regional counts always come from the same release

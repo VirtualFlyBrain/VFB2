@@ -29,7 +29,8 @@ The table below summarises EM datasets that have been integrated into VFB, inclu
 | Hemibrain | `hb` | v1.2.1 | Adult | Partial brain (adult female) | Dense | [NeuPrint](https://neuprint.janelia.org/?dataset=hemibrain%3Av1.2.1&qt=findneurons) | [Scheffer et al. (2020)](https://doi.org/10.7554/eLife.57443) |
 | FAFB (CATMAID) | `fafb` | — | Adult | Full brain (adult female) | Sparse | [CATMAID (VFB)](/hosted/fafb-catmaid/) | [Zheng et al. (2018)](https://doi.org/10.1016/j.cell.2018.06.019) |
 | L1 CNS (CATMAID) | `l1em` | — | L1 larva | Full CNS (female larva) | Sparse | [CATMAID (VFB)](/hosted/l1em-catmaid/) | [Ohyama et al. (2015)](https://doi.org/10.1038/nature14297) |
-| FANC | — | — | Adult | Full VNS (adult female) | Sparse | [CATMAID (VFB)](/hosted/fanc-catmaid/) | [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013) |
+| [FANC](/docs/data/em/fanc/) | `FANC` | v1816 | Adult | Full VNC (adult female) | Dense | [NeuroGlass](https://vfb.neuroglass.io/); [FANC community](https://fanc.community/) | [Azevedo et al. (2024)](https://doi.org/10.1038/s41586-024-07389-x); [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013) |
+| [FANC (CATMAID)](/docs/data/em/fanc/#fanc-catmaid) | — | — | Adult | Full VNC (adult female) | Sparse | [CATMAID (VFB)](/hosted/fanc-catmaid/) | [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013) |
 
 A neuron count, and often a neuron's identifier, is a property of a **release** rather than of a
 dataset. The versions above are what VFB currently holds; see
@@ -39,7 +40,8 @@ a dataset from a query, is on the [Connectivity data](/docs/data/connectivity/) 
 
 FlyWire, hemibrain and FAFB (CATMAID) are reconstructions of the same tissue. Counting across them
 double-counts neurons; [Connectivity data](/docs/data/connectivity/) explains how VFB handles that
-and which datasets to exclude.
+and which datasets to exclude. FANC v1816 and FANC (CATMAID) are likewise two reconstructions of
+one nerve cord: see [FANC](/docs/data/em/fanc/).
 
 ## Datasets Hosted by VFB
 
@@ -56,7 +58,7 @@ for the rest, the CATMAID instance is the way in.
 |---|---|---|---|---|
 | [FAFB CATMAID](/hosted/fafb-catmaid/) | Adult | Full brain (adult female) | Neurons and connectivity (`fafb`) | [Zheng et al. (2018)](https://doi.org/10.1016/j.cell.2018.06.019); [FAFB project](https://flyconnecto.me/) |
 | [L1EM CATMAID](/hosted/l1em-catmaid/) | L1 larva | Full CNS (first instar larva) | Neurons and connectivity (`l1em`) | [Ohyama et al. (2015)](https://doi.org/10.1038/nature14297); [Winding et al. (2023)](https://doi.org/10.1126/science.add9330) |
-| [FANC CATMAID](/hosted/fanc-catmaid/) | Adult | Full VNS (adult female) | Neurons only — no connectivity | [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013); [Lee lab resources](https://www.lee.hms.harvard.edu/resources) |
+| [FANC CATMAID](/hosted/fanc-catmaid/) | Adult | Full VNC (adult female) | Neurons only — no connectivity. The automated reconstruction of the same cord, [FANC v1816](/docs/data/em/fanc/), has both | [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013); [Lee lab resources](https://www.lee.hms.harvard.edu/resources) |
 | [ABD1.5 CATMAID](/hosted/abd1-5-catmaid/) | L1 larva | Abdominal segments A2–A3 (first instar larva), wild type | No | [Ohyama et al. (2015)](https://doi.org/10.1038/nature14297); [Schneider-Mizell et al. (2016)](https://doi.org/10.7554/eLife.12059); [Valdes-Aleman et al. (2021)](https://doi.org/10.1016/j.neuron.2020.10.004) |
 | [IAV-ROBO CATMAID](/hosted/iav-robo-catmaid/) | L1 larva | Abdominal segments A1–A2 (first instar larva), altered genotype | No — see note below | [Valdes-Aleman et al. (2021)](https://doi.org/10.1016/j.neuron.2020.10.004) |
 | [IAV-TNT CATMAID](/hosted/iav-tnt-catmaid/) | L1 larva | Full CNS (first instar larva), altered genotype | No — see note below | [Valdes-Aleman et al. (2021)](https://doi.org/10.1016/j.neuron.2020.10.004) |

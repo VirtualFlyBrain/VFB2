@@ -46,6 +46,7 @@ from curation, so they carry no synapse counts and cover far fewer entities. The
 | FlyWire v783 (FAFB) | `fw` | Full brain, adult female |
 | male-CNS v1.0 | `mc` | Full CNS, adult male |
 | MANC v1.2.1 | `mv` | Full VNC, adult male |
+| FANC v1816 | `FANC` | Full VNC, adult female |
 | Optic-lobe v1.0.1 | `ol` | Optic lobe, adult male |
 | hemibrain v1.2.1 | `hb` | Partial brain, adult female |
 | FAFB (CATMAID) | `fafb` | Full brain, adult female — sparse reconstruction |

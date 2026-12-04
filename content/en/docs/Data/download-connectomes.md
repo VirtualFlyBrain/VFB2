@@ -26,7 +26,7 @@ You cannot download a living "digital fly", a recording of a fly's thoughts, or 
 | Central brain, classic dataset | Hemibrain v1.2.1 | [Hemibrain release page](https://dvid.io/blog/release-v1.2) |
 | Nerve cord ("ventral nerve cord", VNC), male | MANC v1.2.1 | [Janelia MANC page](https://www.janelia.org/manc-connectome) |
 | Optic lobe (the fly's visual system), male | Male optic lobe v1.1 | [Janelia optic lobe page](https://www.janelia.org/project-team/flyem/optic-lobe) |
-| Nerve cord, female | FANC | [FANC_auto_recon wiki](https://github.com/htem/FANC_auto_recon/wiki/) |
+| Nerve cord, female | FANC v1816 | Public bucket `gs://lee-lab_female-adult-nerve-cord` ([FANC_auto_recon wiki](https://github.com/htem/FANC_auto_recon/wiki/)) |
 | Larval fly brain | L1EM (first-instar larva) | [L1EM CATMAID](https://l1em.catmaid.virtualflybrain.org/) |
 
 In the table, "male CNS" is the Janelia and Google "flylab malecns" connectome, which covers the whole central nervous system of one male fly (about 166,700 neurons). FlyWire's Codex portal lists it as MCNS.
@@ -102,7 +102,7 @@ A full DVID replica is not a simple download; the release page asks you to conta
 
 - **MANC (male nerve cord).** The [MANC page](https://www.janelia.org/manc-connectome) states that the complete connectome is available as flat files in the public bucket `flyem-manc-exports` ([browse it](https://console.cloud.google.com/storage/browser/flyem-manc-exports)). The page does not say which version the flat files hold; check the bucket's file names. Query it as `manc:v1.2.1` in neuPrint, or use the [malevnc](https://natverse.org/malevnc/) R package. CC BY 4.0.
 - **Male optic lobe.** The [optic lobe page](https://www.janelia.org/project-team/flyem/optic-lobe) gives v1.1 (March 2025) as flat files in the public bucket `flyem-optic-lobe` ([browse it](https://console.cloud.google.com/storage/browser/flyem-optic-lobe)), with EM and segmentation as precomputed volumes readable by TensorStore or CloudVolume. CC BY 4.0.
-- **FANC (female nerve cord).** Automated reconstructions are mostly in the bucket `gs://lee-lab_female-adult-nerve-cord`; the wiki does not say which files hold synapses or neuron tables and does not state a licence. Manual skeletons are in [CATMAID on VFB](https://catmaid.virtualflybrain.org/). Tools: [fanc-fly](https://pypi.org/project/fanc-fly) and the [FANC_auto_recon](https://github.com/htem/FANC_auto_recon) repository.
+- **FANC (female nerve cord).** The automated reconstruction is in the public bucket `gs://lee-lab_female-adult-nerve-cord`, under CC BY 4.0 (`LICENSE.txt` in the bucket root). The folder `CAVE/v1816/` holds the snapshot's tables as parquet files: neuron annotations (`neuron_information`), cell ids, nuclei, proofreading status, the per-synapse table and connection counts per neuron pair and neuropil. Neuron meshes are under `meshes/`. Manual skeletons are in [FANC CATMAID on VFB](/hosted/fanc-catmaid/). Tools: [fanc-fly](https://pypi.org/project/fanc-fly) and the [FANC_auto_recon](https://github.com/htem/FANC_auto_recon) repository. What VFB holds is described on the [FANC](/docs/data/em/fanc/) page.
 - **Larva (L1EM).** The first-instar larval brain from [Winding et al. 2023](https://doi.org/10.1126/science.add9330) is served by VFB's [L1EM CATMAID](https://l1em.catmaid.virtualflybrain.org/). Export neurons and connectivity through the [CATMAID API](https://catmaid.readthedocs.io/en/stable/api.html) at `https://l1em.catmaid.virtualflybrain.org/apis/` (for example with `pymaid`).
 
 ## Use VFB IDs as a stable reference for neurons
@@ -135,7 +135,7 @@ A connectome is not a simulator, but the following run on the files above:
 
 ## Tips
 
-- Check the licence. All sources above that state one use CC BY 4.0, and you must cite the paper and dataset version. FANC's wiki states none.
+- Check the licence. All sources above that state one use CC BY 4.0, and you must cite the paper and dataset version.
 - State the version you used (for example "FlyWire v783" or "male-cns:v1.0"). Source neuron IDs and connections change between versions.
 - Record the VFB ID alongside the source ID. Source IDs belong to one dataset version; the VFB ID is the reference to keep (see the next section).
 - Budget disk: the flat connection tables are about 1 GB each, synapse tables 10 GB or more, and EM volumes are terabytes.
