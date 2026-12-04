@@ -48,6 +48,13 @@ The database includes neurons traced and published in numerous studies. Each neu
 
 Full references for specific neurons can be found on Virtual Fly Brain by searching for their skeleton ID (skid).
 
+## These neurons in VFB
+
+The published tracings from this instance are in the VFB knowledge base, each attributed to the
+paper that traced it, with the connectivity between them.
+[L1 larva (CATMAID)](/docs/data/em/l1em/) describes what VFB holds and opens with a short film
+of the data.
+
 ## Dataset Contents
 
 The viewer provides access to:

@@ -23,4 +23,8 @@ exclude = [
   '^https?://([a-z]+\.)?linkedin\.com',
   # MCP endpoint only accepts POST, so GET/HEAD return 405
   '^https://vfb3-mcp\.virtualflybrain\.org',
+  # bioRxiv answers automated requests with 503 or 520, DOI links included, so a
+  # preprint link fails whether or not it is valid (every weekly report lists some)
+  '^https://doi\.org/10\.1101/',
+  '^https?://(www\.)?biorxiv\.org',
 ]

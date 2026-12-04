@@ -1,0 +1,100 @@
+{{- /*
+  A video VFB hosts itself (an MP4 on the VFB data server), as opposed to a
+  YouTube embed -- see youtube.html for those.
+
+  Usage: {{< vfb-video id="fanc-v1816" >}}
+  Optional: main="true"
+
+  Everything about the video lives in data/hosted_videos.json, keyed by id:
+  name, description, contentUrl, thumbnailUrl, uploadDate, duration, width,
+  height, bytes and transcript. The shortcode only places it. An id missing
+  from the data file fails the build: there is nothing sensible to render
+  without the file's address, and a silent gap on a page is worse than a
+  build error.
+
+  What it renders, and why
+  ---------------------------------------------------------------------
+  <video preload="none" poster=...>
+      A 27 MB file must not start downloading because a page was opened.
+      The poster is the first paint; bytes move when the visitor presses
+      play. Width and height are set so the box holds its shape before
+      anything loads.
+
+  aria-label on the <video>
+      <video> has no alt attribute. The label is what a screen reader
+      announces for the player.
+
+  <figcaption> with the name, description, length and a download link
+      Indexable text beside the player, and a way to get the file for
+      a talk without a browser extension.
+
+  <details> transcript
+      These films are silent: every message is on screen. The transcript is
+      that on-screen text, in order, so it can be read without playing the
+      film and so a search engine has words to index. Collapsed by default;
+      crawlers read the contents either way.
+
+  VideoObject markup
+      Same reasoning as youtube.html: without name, description,
+      thumbnailUrl and uploadDate a search engine guesses what the player
+      is. contentUrl points at the file, which is what lets it be fetched
+      and indexed as a video in its own right.
+
+  main="true"
+      Declares that this video is the point of the page (a connectome's own
+      page, where the film is the summary of everything below it). Adds
+      mainEntityOfPage. Leave it off where the video is one of several, as
+      in a news post that shows ten.
+
+  Pages that use this shortcode should also list the ids in front matter
+  as `hosted_videos: [...]` -- sitemap.xml reads that to add the video
+  entries -- and set `images:` to the poster for the link preview.
+*/ -}}
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- $isMain := in (slice "true" "1" true) (.Get "main") -}}
+{{- $v := index (site.Data.hosted_videos | default dict) $id -}}
+{{- if not $v -}}
+  {{- errorf "vfb-video: no entry %q in data/hosted_videos.json (%s)" $id .Position -}}
+{{- else -}}
+{{- $anchor := printf "video-%s" (anchorize $id) -}}
+{{- $mb := div (float $v.bytes) 1048576.0 -}}
+<figure class="video-embed video-hosted" id="{{ $anchor }}">
+  <video controls playsinline preload="none" poster="{{ $v.thumbnailUrl }}" width="{{ $v.width }}" height="{{ $v.height }}" aria-label="{{ $v.name }}">
+    <source src="{{ $v.contentUrl }}" type="video/mp4">
+    <p>This browser cannot play the video. <a href="{{ $v.contentUrl }}">Download it as an MP4</a>.</p>
+  </video>
+  <figcaption>
+    <strong>{{ $v.name }}.</strong> {{ $v.description }}
+    <span class="video-meta">{{ $v.length }}, silent · <a href="{{ $v.contentUrl }}" download>Download MP4 ({{ printf "%.0f" $mb }} MB)</a></span>
+  </figcaption>
+  {{- with $v.transcript }}
+  <details class="video-transcript">
+    <summary>What the film shows (text version)</summary>
+    <ol>
+      {{- range . }}
+      <li>{{ . }}</li>
+      {{- end }}
+    </ol>
+  </details>
+  {{- end }}
+</figure>
+{{- $ld := dict
+      "@context" "https://schema.org"
+      "@type" "VideoObject"
+      "name" $v.name
+      "description" $v.description
+      "thumbnailUrl" (slice $v.thumbnailUrl)
+      "uploadDate" $v.uploadDate
+      "duration" $v.duration
+      "contentUrl" $v.contentUrl
+      "encodingFormat" "video/mp4"
+      "width" $v.width
+      "height" $v.height
+      "inLanguage" "en"
+      "isFamilyFriendly" true
+      "publisher" (dict "@type" "Organization" "name" "Virtual Fly Brain" "url" site.BaseURL)
+-}}
+{{- with $v.transcript }}{{ $ld = merge $ld (dict "transcript" (delimit . " ")) }}{{ end -}}
+{{- if $isMain }}{{ $ld = merge $ld (dict "mainEntityOfPage" (dict "@type" "WebPage" "@id" $.Page.Permalink)) }}{{ end }}
+<script type="application/ld+json">{{ $ld | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- end -}}

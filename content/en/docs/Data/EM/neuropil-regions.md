@@ -32,11 +32,12 @@ nomenclature at the ontology level.
 | Dataset | VFB symbol | ROI content | Region source | Alignment template(s) | Reference |
 |---------|-----------|-------------|---------------|-----------------------|-----------|
 | Hemibrain | hb | ~230 painted domains: brain neuropils incl. individual antennal-lobe glomeruli, protocerebral-bridge glomeruli, mushroom-body lobe slices, fan-shaped-body layers and ellipsoid-body domains (adult female) | neuprint `hemibrain:v1.2.1` painted domains | [JRC_FlyEM_Hemibrain](/docs/data/templates/) | [Scheffer et al. (2020)](https://doi.org/10.7554/eLife.57443) |
-| MANC | mv | 59 VNC neuropils, tracts and nerves (adult male) | neuprint `manc:v1.2.1` `roiInfo` | [JRC2018 Unisex VNC](/docs/data/templates/) | [Takemura et al. (2024)](https://doi.org/10.7554/eLife.97769.1) |
+| MANC | mv | 59 VNC neuropils, tracts and nerves (adult male) | neuprint `manc:v1.2.3` `roiInfo` | [JRC2018 Unisex VNC](/docs/data/templates/) | [Takemura et al. (2024)](https://doi.org/10.7554/eLife.97769.1) |
 | male-CNS | mc | ~400 brain + VNC neuropils incl. antennal-lobe & protocerebral-bridge glomeruli, mushroom-body slices, fan-shaped-body layers, ellipsoid-body domains and optic-lobe layers (adult male) | neuprint `male-cns:v1.0` `roiInfo` | [JRC2018 Unisex](/docs/data/templates/) (brain) + [JRC2018 Unisex VNC](/docs/data/templates/) (VNC) | [Berg et al. (2025)](https://doi.org/10.1101/2025.10.09.680999) |
 | Optic-lobe | ol | ~106 optic-lobe neuropils and their layers (ME, LO, LOP layers) (adult male) | neuprint `optic-lobe:v1.0.1` `roiInfo` | [JRC2018 Unisex](/docs/data/templates/) | [Nern et al. (2025)](https://doi.org/10.1038/s41586-025-08746-0) |
 | FAFB (FlyWire) | fw | 78 lateralised brain neuropils (adult female) | FlyWire [Codex](https://codex.flywire.ai/) neuropil synapse table (materialization 783) | [JRC2018 Unisex](/docs/data/templates/) | [Dorkenwald et al. (2024)](https://doi.org/10.1038/s41586-024-07558-y); [Schlegel et al. (2024)](https://doi.org/10.1038/s41586-024-07686-5) |
 | BANC | BANC | ~305 regions: brain neuropils (Ito) and antennal-lobe glomeruli (Schlegel) plus VNC neuropils, tracts and nerves (Court and MANC atlases), warped into BANC space (adult female) | BANC `region_outlines` meshes (`v888`) | [JRC2018 Unisex](/docs/data/templates/) (brain) + [JRC2018 Unisex VNC](/docs/data/templates/) (VNC) | [Bates et al. (2026)](https://doi.org/10.1038/s41586-026-10735-w) |
+| FANC | FANC | 42 regions: the left and right halves of the 21 VNC neuropils and tracts FANC assigns synapses to (adult female) | FANC v1816 synapse region labels; outlines are the [Court et al. (2020)](https://doi.org/10.1016/j.neuron.2020.08.005) template domains cut at the midline | [JRC2018 Unisex VNC](/docs/data/templates/) | [Azevedo et al. (2024)](https://doi.org/10.1038/s41586-024-07389-x) |
 
 Region names are mapped to FBbt terms during curation. Abbreviations that are ambiguous
 between projects (for example `PB`, which can mean the protocerebral bridge or a
@@ -61,6 +62,14 @@ matched to their `antennal lobe glomerulus …` terms.
   antennal-lobe glomeruli) warped into BANC space. Because more than one atlas is included,
   a few VNC tracts appear in both the Court and MANC parcellations and are kept as distinct
   regions.
+
+- **FANC synapse regions** — FANC's own region outlines (`alignmentV4/volume_meshes` in the
+  public bucket `gs://lee-lab_female-adult-nerve-cord`) are the Court et al. (2020) VNC
+  template domains warped into FANC space, and are not split by side. Its synapse table,
+  however, assigns every synapse to a left or right region (`IntTct_L`, `MesoNm_R`, …). VFB
+  therefore shows each FANC region as the left or right half of the matching template domain,
+  cut at the template midline, a plane that reproduces FANC's side label for 99.8% of a sample
+  of 40,000 synapses. The halves are also listed with the template's own domains.
 
 ## Relationship to template painted domains
 

@@ -45,7 +45,7 @@ These are the datasets Virtual Fly Brain holds. Each row is one animal.
 | **Male CNS** v1.0 | **~166,700** | **Whole CNS** — central brain + optic lobes + VNC, intact neck connective | Adult **male**, eFIB-SEM | Berg et al. 2026, *Cell* 189(18):5504–5526.e15 · PMID 42691995 · doi:10.1016/j.cell.2026.08.015 |
 | **BANC** v888 | **155,916** | Brain + VNC in one animal. **Lamina and ocellar ganglion absent** (~9,390 lamina neurons missing) | Adult **female**, ssTEM (GridTape) | Bates et al. 2026, *Nature* · PMID 42259917 · doi:10.1038/s41586-026-10735-w |
 | **Optic lobe** v1.0.1 | **~53,000** (732 cell types) | **Right optic lobe only.** Lamina incomplete; central brain not proofread | Adult **male**, FIB-SEM | Nern et al. 2025, *Nature* 641:1225–1237 · PMID 40140576 |
-| **MANC** v1.2.1 | **~23,000** ("roughly 23 thousand") | **Ventral nerve cord only**, plus the neck connective | 5-day **male**, FIB-SEM | Takemura et al. 2024, *eLife* 13:RP97769 · **reviewed preprint, no version of record, no PMID** |
+| **MANC** v1.2.3 | **~23,000** ("roughly 23 thousand") | **Ventral nerve cord only**, plus the neck connective | 5-day **male**, FIB-SEM | Takemura et al. 2024, *eLife* 13:RP97769 · **reviewed preprint, no version of record, no PMID** |
 | **Hemibrain** v1.2.1 | **~25,000** | **A portion of the central brain** — see §2 | 5-day **female** Canton S, FIB-SEM | Scheffer et al. 2020, *eLife* 9:e57443 · PMID 32880371 |
 | **L1 CNS** | **3,016** | **Larval brain only**, inside a whole-CNS EM volume | 6-hour-old **female** first instar | Winding et al. 2023, *Science* 379:eadd9330 |
 | **FAFB** (CATMAID) | — | An EM *volume*, not a proofread census. FlyWire is the reconstruction of it | Adult female | Zheng et al. 2018, *Cell* 174:730 |

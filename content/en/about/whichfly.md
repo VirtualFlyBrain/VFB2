@@ -43,6 +43,7 @@ between papers.
 | Optic lobe | Adult male | 5 days post-eclosion | Canton-S G1 × *w<sup>1118</sup>* | [Nern et al. (2025)](https://doi.org/10.1038/s41586-025-08746-0) |
 | male-CNS | Adult male | 5 days post-eclosion | Canton-S G1 × *w<sup>1118</sup>* | [Berg et al. (2025)](https://doi.org/10.1101/2025.10.09.680999) |
 | BANC | Adult female | 5–6 days post-eclosion | F1 of *w<sup>1118</sup>* × Canton-S | [Bates et al. (2026)](https://doi.org/10.1038/s41586-026-10735-w) |
+| FANC | Adult female | 1–2 days post-eclosion | *y,w/w<sup>1118</sup>; +; P{VT025718-Gal4}attP2/P{pBI-UASC–3×MYC–sbAPEX2–dlg-S97}18* | [Phelps et al. (2021)](https://doi.org/10.1016/j.cell.2020.12.013) |
 | L1 larval CNS | First-instar female larva | 6 hours after hatching | Canton-S G1 [iso] × *w<sup>1118</sup>* [iso] 5905 | [Winding et al. (2023)](https://doi.org/10.1126/science.add9330), volume from [Ohyama et al. (2015)](https://doi.org/10.1038/nature14297) |
 
 Two rows of that table are the **same individual fly**. Both the optic lobe study and the
@@ -62,8 +63,8 @@ The [neuron counts](/docs/concepts/neuron-counts/) page works through what this 
 any number you might want to quote, including the fact that FlyWire and the hemibrain
 partly re-reconstruct the same tissue.
 
-**Sex and stage are properties of the dataset, not of "the fly".** FAFB, the hemibrain and
-BANC are female; MANC, the optic lobe and male-CNS are male; the larval connectome is a
+**Sex and stage are properties of the dataset, not of "the fly".** FAFB, the hemibrain,
+BANC and FANC are female; MANC, the optic lobe and male-CNS are male; the larval connectome is a
 six-hour-old first instar. A cell type present in one is not guaranteed to be present, or
 to have the same partners, in another — which is the point of the male-CNS study, which
 reports 7,205 isomorphic, 114 dimorphic, 262 male-specific and 69 female-specific types

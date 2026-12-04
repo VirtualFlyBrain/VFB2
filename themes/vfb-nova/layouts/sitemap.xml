@@ -1,5 +1,5 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?>" | safeHTML }}
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     {{- range $index, $element := .Data.Pages -}}{{ if and .Permalink (ne .Params.sitemap_exclude true) }}
     {{ if lt $index 45000 }}
     <url>
@@ -15,6 +15,19 @@
         {{ end }}
         <xhtml:link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
         {{ end }}
+        {{- /* Videos VFB hosts itself: a page lists their ids as `hosted_videos:` and the details
+               come from data/hosted_videos.json, the record the {{< vfb-video >}} markup uses. */ -}}
+        {{ range (.Params.hosted_videos | default slice) }}{{ with index (site.Data.hosted_videos | default dict) . }}
+        <video:video>
+            <video:thumbnail_loc>{{ .thumbnailUrl }}</video:thumbnail_loc>
+            <video:title>{{ .name }}</video:title>
+            <video:description>{{ .description }}</video:description>
+            <video:content_loc>{{ .contentUrl }}</video:content_loc>
+            <video:duration>{{ .seconds }}</video:duration>
+            <video:publication_date>{{ .uploadDate }}</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+        </video:video>
+        {{ end }}{{ end }}
     </url>
         {{ end }}
         {{ end }}

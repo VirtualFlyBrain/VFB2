@@ -17,6 +17,14 @@ The FANC CATMAID instance is hosted and maintained by Virtual Fly Brain (VFB) as
 
 This resource provides access to both the original FANC dataset and template-aligned reconstructions. Virtual Fly Brain ensures its long-term availability to the research community.
 
+## The automated reconstruction of the same nerve cord
+
+This instance holds the manual tracing. The same EM volume has since been segmented
+automatically and proofread by the FANC community, and that reconstruction is in VFB as
+**FANC v1816**, with cell types, neuron meshes and synaptic connectivity. The two cover one
+nerve cord, so their neuron counts should not be added together. See
+[FANC: the Female Adult Nerve Cord](/docs/data/em/fanc/) for how they relate and which to use.
+
 ## Source Publication
 
 The data is from the research published in:
