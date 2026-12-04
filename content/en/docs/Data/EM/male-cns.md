@@ -13,8 +13,7 @@ hosted_videos: ["male-cns-v1.0"]
 
 The male CNS is a FIB-SEM reconstruction of the whole central nervous system of one adult male fly:
 central brain, both optic lobes and the ventral nerve cord, with the neck connective intact
-([Berg et al., 2025](https://doi.org/10.1101/2025.10.09.680999), published as
-[Berg et al., 2026](https://doi.org/10.1016/j.cell.2026.08.015)). It is the largest connectome on VFB.
+([Berg et al., 2026](https://doi.org/10.1016/j.cell.2026.08.015)). It is the largest connectome on VFB.
 
 {{< vfb-video id="male-cns-v1.0" main="true" >}}
 

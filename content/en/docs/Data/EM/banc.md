@@ -13,8 +13,7 @@ hosted_videos: ["banc-v888"]
 
 BANC is a serial-section electron microscopy reconstruction of the brain and the ventral nerve cord
 (VNC) of one adult female fly, brain and cord in one piece
-([Bates et al., 2025](https://doi.org/10.1101/2025.07.31.667571), published as
-[Bates et al., 2026](https://doi.org/10.1038/s41586-026-10735-w)). With the [male CNS](/docs/data/em/male-cns/)
+([Bates et al., 2026](https://doi.org/10.1038/s41586-026-10735-w)). With the [male CNS](/docs/data/em/male-cns/)
 it is one of two adult connectomes on VFB that cover a whole central nervous system in a single animal.
 
 {{< vfb-video id="banc-v888" main="true" >}}
