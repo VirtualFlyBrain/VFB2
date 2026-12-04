@@ -2,7 +2,6 @@
 title: "A short film of every connectome on VFB"
 linkTitle: "A film of every connectome"
 date: 2026-12-04
-image: https://www.virtualflybrain.org/images/connectomes/male-cns-v1.0.jpg
 images: ["/images/connectomes/male-cns-v1.0.jpg"]
 description: >
     Ten electron microscopy datasets, from a larva traced by hand to two whole adult nervous systems, each shown the same way in 90 seconds: its neurons by broad class on the template, then its wiring.
