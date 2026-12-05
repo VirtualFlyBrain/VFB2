@@ -4,6 +4,7 @@ linkTitle: "BANC"
 categories: ["overview","help"]
 tags: ["EM", "Connectomics", "DataSet", "BANC", "Brain", "VNC", "Ventral nerve cord"]
 weight: 10
+keywords: ["BANC", "Brain And Nerve Cord", "ventral nerve cord", "VNC", "female CNS", "whole CNS", "Codex"]
 date: 2026-12-04
 description: >
   BANC (Brain And Nerve Cord) v888 on Virtual Fly Brain: a short film of the data, the neurons, connectivity and regions VFB holds, and how it relates to the other connectomes.

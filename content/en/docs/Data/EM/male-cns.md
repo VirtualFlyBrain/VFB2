@@ -4,6 +4,7 @@ linkTitle: "Male CNS"
 categories: ["overview","help"]
 tags: ["EM", "Connectomics", "DataSet", "male-CNS", "Brain", "VNC", "Ventral nerve cord"]
 weight: 11
+keywords: ["male CNS", "maleCNS", "MCNS", "male brain", "ventral nerve cord", "VNC", "whole CNS", "neuPrint"]
 date: 2026-12-04
 description: >
   The male CNS connectome (male-cns v1.0) on Virtual Fly Brain: a short film of the data, the neurons, connectivity and regions VFB holds, and how it relates to the other connectomes.

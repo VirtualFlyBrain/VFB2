@@ -4,6 +4,7 @@ linkTitle: "MANC"
 categories: ["overview","help"]
 tags: ["EM", "Connectomics", "DataSet", "MANC", "VNC", "Ventral nerve cord"]
 weight: 14
+keywords: ["MANC", "Male Adult Nerve Cord", "male nerve cord", "ventral nerve cord", "VNC", "neuPrint"]
 date: 2026-12-04
 description: >
   MANC (Male Adult Nerve Cord) v1.2.3 on Virtual Fly Brain: a short film of the data, the neurons, connectivity and regions VFB holds, and how it relates to the other nerve cord connectomes.

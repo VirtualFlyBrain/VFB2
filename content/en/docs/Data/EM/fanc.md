@@ -4,6 +4,7 @@ linkTitle: "FANC"
 categories: ["overview","help"]
 tags: ["EM","Connectomics","DataSet","FANC","VNC","Ventral nerve cord","CATMAID"]
 weight: 18
+keywords: ["FANC", "FANC v1816", "v1816", "Female Adult Nerve Cord", "female nerve cord", "ventral nerve cord", "VNC", "CAVE", "NeuroGlass", "CATMAID"]
 date: 2026-12-04
 description: >
   The Female Adult Nerve Cord (FANC) on Virtual Fly Brain: the automated reconstruction (CAVE snapshot v1816) with its cell types, images, connectivity and regions, and how it relates to the earlier manual CATMAID tracing of the same nerve cord.
