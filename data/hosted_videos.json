@@ -100,7 +100,7 @@
   "manc-v1.2.3": {
     "name": "MANC v1.2.3: neurons and wiring of the adult male fly nerve cord",
     "description": "A 90-second film of MANC v1.2.3 as held by Virtual Fly Brain: its 23,665 neurons shown class by class on the JRC2018 Unisex VNC template, then its 3,105,275 connections and 57 regions.",
-    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/connectomes/manc-v1.2.3.mp4",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/connectomes/manc-v1.2.3-r2.mp4",
     "thumbnailUrl": "https://www.virtualflybrain.org/images/connectomes/manc-v1.2.3.jpg",
     "uploadDate": "2026-12-04T14:18:00Z",
     "duration": "PT1M30S",
@@ -108,7 +108,7 @@
     "length": "1 min 30 s",
     "width": 1920,
     "height": 1080,
-    "bytes": 27079637,
+    "bytes": 27079127,
     "page": "/docs/data/em/manc/",
     "transcript": [
       "MANC v1.2.3. Male Adult Nerve Cord. The ventral nerve cord of one male fly.",
@@ -179,7 +179,7 @@
   "optic-lobe-v1.0.1": {
     "name": "Optic lobe v1.0.1: neurons and wiring of the adult male fly visual system",
     "description": "A 90-second film of Optic lobe v1.0.1 as held by Virtual Fly Brain: its 53,402 neurons shown class by class on the JRC2018 Unisex brain template, then its 3,957,844 connections and 103 regions.",
-    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/connectomes/optic-lobe-v1.0.1.mp4",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/connectomes/optic-lobe-v1.0.1-r2.mp4",
     "thumbnailUrl": "https://www.virtualflybrain.org/images/connectomes/optic-lobe-v1.0.1.jpg",
     "uploadDate": "2026-12-04T14:18:00Z",
     "duration": "PT1M30S",
@@ -187,7 +187,7 @@
     "length": "1 min 30 s",
     "width": 1920,
     "height": 1080,
-    "bytes": 27238954,
+    "bytes": 27241653,
     "page": "/docs/data/em/optic-lobe/",
     "transcript": [
       "Optic lobe v1.0.1. Male Adult Optic Lobe. A complete visual system: one optic lobe of a male fly.",
@@ -230,7 +230,7 @@
   "male-cns-v1.0": {
     "name": "Male CNS v1.0: neurons and wiring of the adult male fly brain and nerve cord",
     "description": "A 90-second film of Male CNS v1.0 as held by Virtual Fly Brain: its 166,678 neurons shown class by class on the JRC2018 Unisex brain and VNC templates, then its 15,282,961 connections and 396 regions.",
-    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/connectomes/male-cns-v1.0.mp4",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/connectomes/male-cns-v1.0-r2.mp4",
     "thumbnailUrl": "https://www.virtualflybrain.org/images/connectomes/male-cns-v1.0.jpg",
     "uploadDate": "2026-12-04T14:18:00Z",
     "duration": "PT1M30S",
@@ -238,7 +238,7 @@
     "length": "1 min 30 s",
     "width": 1920,
     "height": 1080,
-    "bytes": 27279609,
+    "bytes": 27277591,
     "page": "/docs/data/em/male-cns/",
     "transcript": [
       "Male CNS v1.0. Male Central Nervous System. The whole central nervous system of one male fly.",
