@@ -1,9 +1,12 @@
 ---
 title: FAFB CATMAID Data Viewer
+keywords: ["FAFB", "Full Adult Fly Brain", "CATMAID"]
 description: "This CATMAID (Collaborative Annotation Toolkit for Massive Amounts of Image Data) instance hosts neuroanatomical data from the Full Adult Fly Brain (FAFB) electron microscopy dataset, featuring manually traced neurons from numerous research publications."
 ---
 
 ![Neuron traced in Drosophila adult brain EM volume in early 2018](https://flyconnecto.me/wp-content/uploads/2017/12/cropped-2ndreducedwholefly.png)
+
+{{< alert title="Looking for the whole FAFB connectome?" >}}This instance holds the hand tracing: the neurons people chose to trace and publish. The complete reconstruction of the same brain, with every neuron and its connectivity, is [FAFB (FlyWire)](/docs/data/em/flywire/), in VFB and on [Codex](https://codex.flywire.ai/?data_version=783).{{< /alert >}}
 
 ## Access
 
