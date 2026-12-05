@@ -1,9 +1,10 @@
 ---
-title: "FlyWire: the whole brain of a female fly"
-linkTitle: "FlyWire"
+title: "FAFB (FlyWire): the whole brain of a female fly"
+linkTitle: "FAFB (FlyWire)"
 categories: ["overview","help"]
 tags: ["EM", "Connectomics", "DataSet", "FlyWire", "FAFB", "Brain"]
 weight: 13
+keywords: ["FAFB", "Full Adult Fly Brain", "FlyWire", "Codex", "female brain", "whole brain", "v783"]
 date: 2026-12-04
 description: >
   The FlyWire connectome of the FAFB brain (v783) on Virtual Fly Brain: a short film of the data, the neurons, connectivity and regions VFB holds, and how it relates to hemibrain and the FAFB CATMAID tracing.

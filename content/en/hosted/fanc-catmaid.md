@@ -1,9 +1,12 @@
 ---
 title: FANC CATMAID Data Viewer
+keywords: ["FANC", "Female Adult Nerve Cord", "CATMAID"]
 description: "This CATMAID (Collaborative Annotation Toolkit for Massive Amounts of Image Data) instance hosts neuroanatomical data from the Female Adult Nerve Cord (FANC) electron microscopy dataset, available in both the original EM space and aligned to the JRC2018 VNC female template."
 ---
 
 ![Figure showing FANC Motor and sensory neuron reconstructions](https://flyemdev.mrc-lmb.cam.ac.uk/vnc1/2199/small.jpg)
+
+{{< alert title="Looking for the whole FANC connectome?" >}}This instance holds the hand tracing behind Phelps et al. (2021): about 2,000 motor and sensory neurons. The automated reconstruction of the same nerve cord, with every neuron and its connectivity, is [FANC v1816](/docs/data/em/fanc/), in VFB and on [NeuroGlass](https://vfb.neuroglass.io/).{{< /alert >}}
 
 ## Access
 

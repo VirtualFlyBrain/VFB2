@@ -72,13 +72,13 @@ The same female nerve cord as the 2021 tracing, now segmented automatically and 
 
 More on the [FANC page](/docs/data/em/fanc/).
 
-### 2024: FlyWire
+### 2024: FAFB (FlyWire)
 
 The dense, proofread reconstruction of the FAFB brain ([Dorkenwald et al., 2024](https://doi.org/10.1038/s41586-024-07558-y); [Schlegel et al., 2024](https://doi.org/10.1038/s41586-024-07686-5)): 139,255 neurons and 7,595,967 connections, with synapse counts in 78 brain neuropils. Most of its neurons are visual, as the green optic lobes on either side of the film make plain.
 
 {{< vfb-video id="flywire-v783" >}}
 
-More on the [FlyWire page](/docs/data/em/flywire/).
+More on the [FAFB (FlyWire) page](/docs/data/em/flywire/).
 
 ### 2025: Optic lobe
 

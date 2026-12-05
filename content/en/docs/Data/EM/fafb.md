@@ -4,12 +4,15 @@ linkTitle: "FAFB (CATMAID)"
 categories: ["overview","help"]
 tags: ["EM", "Connectomics", "DataSet", "FAFB", "CATMAID", "Brain"]
 weight: 16
+keywords: ["FAFB", "Full Adult Fly Brain", "CATMAID", "manual tracing"]
 date: 2026-12-04
 description: >
   The manual CATMAID tracing of the FAFB brain on Virtual Fly Brain: a short film of the data, the neurons and connectivity VFB holds, and how it relates to FlyWire.
 images: ["/images/connectomes/fafb-catmaid.jpg"]
 hosted_videos: ["fafb-catmaid"]
 ---
+
+{{< alert title="Looking for the whole FAFB connectome?" >}}This page is the hand tracing in CATMAID: a few thousand chosen neurons. The complete reconstruction of the same brain, with every neuron and its connectivity, is [FAFB (FlyWire)](/docs/data/em/flywire/).{{< /alert >}}
 
 FAFB is the Full Adult Fly Brain: a serial-section electron microscopy volume of the whole brain of one
 adult female ([Zheng et al., 2018](https://doi.org/10.1016/j.cell.2018.06.019)). Before the volume was segmented
