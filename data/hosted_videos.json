@@ -253,5 +253,153 @@
       "Wiring. 15,282,961 connections of 2 or more synapses, between 166,343 neurons. 396 regions: brain and nerve cord neuropils, layers and glomeruli.",
       "Explore Male CNS at virtualflybrain.org. Search for MaleCNS. Berg et al. (2026) Cell. Data: CC BY 4.0."
     ]
+  },
+  "split-gal4-shuai-2025": {
+    "name": "Shuai et al. 2025: split-GAL4 lines for the learning circuits around the mushroom body",
+    "description": "A 14-second clip of the split-GAL4 images of Shuai et al. 2025 held by Virtual Fly Brain: 240 of its 9,659 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-shuai-2025.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-shuai-2025.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/shuai-2025/",
+    "transcript": [
+      "Split-GAL4, publication: Shuai et al. 2025. 9,659 images in Virtual Fly Brain. Mushroom body learning circuits.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-nern-2025": {
+    "name": "Nern et al. 2025: split-GAL4 lines for cell types of the optic lobes",
+    "description": "A 14-second clip of the split-GAL4 images of Nern et al. 2025 held by Virtual Fly Brain: 240 of its 7,317 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-nern-2025.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-nern-2025.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/nern-2025/",
+    "transcript": [
+      "Split-GAL4, publication: Nern et al. 2025. 7,317 images in Virtual Fly Brain. Cell types of the optic lobes.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-namiki-2018": {
+    "name": "Namiki et al. 2018: split-GAL4 lines for descending neurons",
+    "description": "A 14-second clip of the split-GAL4 images of Namiki et al. 2018 held by Virtual Fly Brain: 240 of its 6,034 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-namiki-2018.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-namiki-2018.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/namiki-2018/",
+    "transcript": [
+      "Split-GAL4, publication: Namiki et al. 2018. 6,034 images in Virtual Fly Brain. Descending neurons.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-wolff-2025": {
+    "name": "Wolff et al. 2025: split-GAL4 lines for cell types of the central complex",
+    "description": "A 14-second clip of the split-GAL4 images of Wolff et al. 2025 held by Virtual Fly Brain: 240 of its 5,471 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-wolff-2025.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-wolff-2025.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/wolff-2025/",
+    "transcript": [
+      "Split-GAL4, publication: Wolff et al. 2025. 5,471 images in Virtual Fly Brain. Cell types of the central complex.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-aso-2014": {
+    "name": "Aso et al. 2014: split-GAL4 lines for neurons of the mushroom body",
+    "description": "A 14-second clip of the split-GAL4 images of Aso et al. 2014 held by Virtual Fly Brain: 240 of its 5,247 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-aso-2014.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-aso-2014.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/aso-2014/",
+    "transcript": [
+      "Split-GAL4, publication: Aso et al. 2014. 5,247 images in Virtual Fly Brain. Neurons of the mushroom body.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-ehrhardt-2023": {
+    "name": "Ehrhardt et al. 2023: split-GAL4 lines for wing circuits of the ventral nerve cord",
+    "description": "A 14-second clip of the split-GAL4 images of Ehrhardt et al. 2023 held by Virtual Fly Brain: 240 of its 5,017 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-ehrhardt-2023.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-ehrhardt-2023.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/ehrhardt-2023/",
+    "transcript": [
+      "Split-GAL4, publication: Ehrhardt et al. 2023. 5,017 images in Virtual Fly Brain. Wing circuits of the nerve cord.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-dolan-2019": {
+    "name": "Dolan et al. 2019: split-GAL4 lines for neurons of the lateral horn",
+    "description": "A 14-second clip of the split-GAL4 images of Dolan et al. 2019 held by Virtual Fly Brain: 240 of its 4,604 images drawn on the JRC2018 Unisex brain and VNC templates.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-dolan-2019.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-dolan-2019.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT14S",
+    "seconds": 14,
+    "length": "14 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/dolan-2019/",
+    "transcript": [
+      "Split-GAL4, publication: Dolan et al. 2019. 4,604 images in Virtual Fly Brain. Neurons of the lateral horn.",
+      "Three images are shown one at a time, then 240 of the images together, each as points where the line's signal is."
+    ]
+  },
+  "split-gal4-by-publication": {
+    "name": "Split-GAL4 lines on Virtual Fly Brain, publication by publication",
+    "description": "A 90-second film of the 271,716 split-GAL4 images held by Virtual Fly Brain, shown one publication at a time: each study's lines go after one part of the nervous system.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/expression/split-gal4-by-publication.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/expression/split-gal4-by-publication.jpg",
+    "uploadDate": "2026-12-08T12:00:00Z",
+    "duration": "PT1M30S",
+    "seconds": 90,
+    "length": "1 min 30 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 0,
+    "page": "/docs/data/lm/split-gal4/",
+    "transcript": [
+      "Split-GAL4, by publication. Driver lines aimed at single cell types. Each study goes after one part of the nervous system.",
+      "The dataset. Lines: 38,732 driver lines. Shows: Lines aimed at one cell type. Imaged by: Confocal microscopy. Aligned to: JRC2018 Unisex brain and VNC. 271,716 images in Virtual Fly Brain.",
+      "Publications. Shuai et al. 2025: 9,659 images. Mushroom body learning circuits. Nern et al. 2025: 7,317 images. Cell types of the optic lobes. Namiki et al. 2018: 6,034 images. Descending neurons. Wolff et al. 2025: 5,471 images. Cell types of the central complex. Aso et al. 2014: 5,247 images. Neurons of the mushroom body. Ehrhardt et al. 2023: 5,017 images. Wing circuits of the nerve cord. Dolan et al. 2019: 4,604 images. Neurons of the lateral horn. All the other studies together: 228,367 images.",
+      "All together. 1,920 of 271,716 images shown. Up to 240 images from each publication. Each image is drawn as points where the line's signal is.",
+      "From image to neuron. 239,961 of these images are linked to neurons of matching shape, so a neuron leads to its driver lines.",
+      "Explore Split-GAL4 at virtualflybrain.org. Search for Split-GAL4. Meissner et al. (2025) eLife 86 datasets, each cited on its images. Data: CC BY 4.0."
+    ]
   }
 }
