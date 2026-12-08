@@ -7,18 +7,19 @@ weight: 510
 keywords: ["expression pattern", "driver line", "GAL4", "LexA", "split-GAL4", "MCFO", "lineage clone", "FlyLight", "VDRC", "BrainTrap"]
 date: 2026-12-08
 description: >
-  Every expression pattern dataset on Virtual Fly Brain, grouped by who produced the images and then by the kind of image: 102 datasets, 433,654 records.
+  Every expression pattern dataset on Virtual Fly Brain, grouped by who produced the images and then by the kind of image: 101 datasets, 433,653 records.
 ---
 
-Virtual Fly Brain holds 102 datasets of expression pattern images, 433,654 records in all. This page lists every
+Virtual Fly Brain holds 101 datasets of expression pattern images, 433,653 records in all. This page lists every
 one, grouped first by who produced the images and then by the kind of image.
 
 A dataset whose images carry a cross-reference to a provider's own site is listed under that provider. Almost all
 of the split-GAL4 sets are per-paper sets imaged through Janelia FlyLight, so they sit together there with the paper
-each belongs to. A dataset with no such cross-reference is listed under the laboratory named in its paper.
+each belongs to. A dataset with no such cross-reference was deposited by the laboratory that made it, and is listed
+with that laboratory under Contributing laboratories.
 
-Records are the individuals VFB holds from a dataset that are expression patterns, parts of one, or clones. The
-seven publications with most images each have a page of their own, linked in the last column:
+Records are the individuals VFB holds from a dataset that are expression patterns, parts of one, or clones. Seven
+of the split-GAL4 publications have a page of their own, linked from the split-GAL4 table:
 see [Split-GAL4 lines by publication](/docs/data/lm/split-gal4/).
 
 | Produced by | Datasets | Records |
@@ -26,11 +27,7 @@ see [Split-GAL4 lines by publication](/docs/data/lm/split-gal4/).
 | [Janelia FlyLight](#janelia-flylight) | 94 | 414,860 |
 | [VDRC](#vdrc) | 2 | 18,017 |
 | [BrainTrap](#braintrap) | 1 | 501 |
-| [Kei Ito lab, University of Tokyo](#kei-ito-lab-university-of-tokyo) | 1 | 96 |
-| [Tzumin Lee lab, Janelia Research Campus](#tzumin-lee-lab-janelia-research-campus) | 1 | 95 |
-| [Mark Wu lab, Johns Hopkins University](#mark-wu-lab-johns-hopkins-university) | 1 | 78 |
-| [Soller lab, University of Birmingham](#soller-lab-university-of-birmingham) | 1 | 6 |
-| [Jefferis lab, MRC Laboratory of Molecular Biology](#jefferis-lab-mrc-laboratory-of-molecular-biology) | 1 | 1 |
+| [Contributing laboratories](#contributing-laboratories) | 4 | 275 |
 
 ## Janelia FlyLight
 
@@ -130,31 +127,31 @@ see [Split-GAL4 lines by publication](/docs/data/lm/split-gal4/).
 
 3 datasets, 22,432 records.
 
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [FlyLightGen1Set2019](https://virtualflybrain.org/reports/FlyLightGen1Set2019) | [Jenett et al., 2012](https://doi.org/10.1016/j.celrep.2012.09.011) | 13,587 |  |
-| [Dickson2017](https://virtualflybrain.org/reports/Dickson2017) | [Tirian and Dickson, 2017](https://doi.org/10.1101/198648) | 5,377 |  |
-| [Jenett2012](https://virtualflybrain.org/reports/Jenett2012) | [Jenett et al., 2012](https://doi.org/10.1016/j.celrep.2012.09.011) | 3,468 |  |
+| Dataset | Paper | Records |
+|---|---|---|
+| [FlyLightGen1Set2019](https://virtualflybrain.org/reports/FlyLightGen1Set2019) | [Jenett et al., 2012](https://doi.org/10.1016/j.celrep.2012.09.011) | 13,587 |
+| [Dickson2017](https://virtualflybrain.org/reports/Dickson2017) | [Tirian and Dickson, 2017](https://doi.org/10.1101/198648) | 5,377 |
+| [Jenett2012](https://virtualflybrain.org/reports/Jenett2012) | [Jenett et al., 2012](https://doi.org/10.1016/j.celrep.2012.09.011) | 3,468 |
 
 ### MCFO images of driver lines
 
 5 datasets, 116,117 records.
 
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [Gen1MCFOTirian2017](https://virtualflybrain.org/reports/Gen1MCFOTirian2017) | [Tirian and Dickson, 2017](https://doi.org/10.1101/198648) | 65,528 |  |
-| [Gen1MCFOJenett2012](https://virtualflybrain.org/reports/Gen1MCFOJenett2012) | [Jenett et al., 2012](https://doi.org/10.1016/j.celrep.2012.09.011) | 50,254 |  |
-| [Gen1MCFODionne2018](https://virtualflybrain.org/reports/Gen1MCFODionne2018) | [Dionne et al., 2018](https://doi.org/10.1534/genetics.118.300682) | 311 |  |
-| [Gen1MCFOPfeiffer2010](https://virtualflybrain.org/reports/Gen1MCFOPfeiffer2010) | [Pfeiffer et al., 2010](https://doi.org/10.1534/genetics.110.119917) | 15 |  |
-| [Gen1MCFOJovanic2019](https://virtualflybrain.org/reports/Gen1MCFOJovanic2019) | [Jovanic et al., 2019](https://doi.org/10.1016/j.cub.2019.01.009) | 9 |  |
+| Dataset | Paper | Records |
+|---|---|---|
+| [Gen1MCFOTirian2017](https://virtualflybrain.org/reports/Gen1MCFOTirian2017) | [Tirian and Dickson, 2017](https://doi.org/10.1101/198648) | 65,528 |
+| [Gen1MCFOJenett2012](https://virtualflybrain.org/reports/Gen1MCFOJenett2012) | [Jenett et al., 2012](https://doi.org/10.1016/j.celrep.2012.09.011) | 50,254 |
+| [Gen1MCFODionne2018](https://virtualflybrain.org/reports/Gen1MCFODionne2018) | [Dionne et al., 2018](https://doi.org/10.1534/genetics.118.300682) | 311 |
+| [Gen1MCFOPfeiffer2010](https://virtualflybrain.org/reports/Gen1MCFOPfeiffer2010) | [Pfeiffer et al., 2010](https://doi.org/10.1534/genetics.110.119917) | 15 |
+| [Gen1MCFOJovanic2019](https://virtualflybrain.org/reports/Gen1MCFOJovanic2019) | [Jovanic et al., 2019](https://doi.org/10.1016/j.cub.2019.01.009) | 9 |
 
 ### Larval flip-outs
 
 1 dataset, 3,602 records.
 
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [TrumanWood2018](https://virtualflybrain.org/reports/TrumanWood2018) | [Li et al., 2014](https://doi.org/10.1016/j.celrep.2014.06.065) | 3,602 |  |
+| Dataset | Paper | Records |
+|---|---|---|
+| [TrumanWood2018](https://virtualflybrain.org/reports/TrumanWood2018) | [Li et al., 2014](https://doi.org/10.1016/j.celrep.2014.06.065) | 3,602 |
 
 ## VDRC
 
@@ -162,10 +159,10 @@ see [Split-GAL4 lines by publication](/docs/data/lm/split-gal4/).
 
 2 datasets, 18,017 records.
 
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [Dickson_VT](https://virtualflybrain.org/reports/Dickson_VT) | [Tirian and Dickson, 2017](https://doi.org/10.1101/198648) | 18,016 |  |
-| [Hampel2017](https://virtualflybrain.org/reports/Hampel2017) | [Hampel et al., 2017](https://doi.org/10.7554/eLife.28804) | 1 |  |
+| Dataset | Paper | Records |
+|---|---|---|
+| [Dickson_VT](https://virtualflybrain.org/reports/Dickson_VT) | [Tirian and Dickson, 2017](https://doi.org/10.1101/198648) | 18,016 |
+| [Hampel2017](https://virtualflybrain.org/reports/Hampel2017) | [Hampel et al., 2017](https://doi.org/10.7554/eLife.28804) | 1 |
 
 ## BrainTrap
 
@@ -173,59 +170,29 @@ see [Split-GAL4 lines by publication](/docs/data/lm/split-gal4/).
 
 1 dataset, 501 records.
 
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [Knowles_Barley2010](https://virtualflybrain.org/reports/Knowles_Barley2010) | [Knowles-Barley et al., 2010](https://doi.org/10.1093/database/baq005) | 501 |  |
+| Dataset | Paper | Records |
+|---|---|---|
+| [Knowles_Barley2010](https://virtualflybrain.org/reports/Knowles_Barley2010) | [Knowles-Barley et al., 2010](https://doi.org/10.1093/database/baq005) | 501 |
 
-## Kei Ito lab, University of Tokyo
-
-### Lineage clones
-
-1 dataset, 96 records.
-
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [Ito2013](https://virtualflybrain.org/reports/Ito2013) | [Ito et al., 2013](https://doi.org/10.1016/j.cub.2013.03.015) | 96 |  |
-
-## Tzumin Lee lab, Janelia Research Campus
-
-### Lineage clones
-
-1 dataset, 95 records.
-
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [Yu2013](https://virtualflybrain.org/reports/Yu2013) | [Yu et al., 2013](https://doi.org/10.1016/j.cub.2013.02.057) | 95 |  |
-
-## Mark Wu lab, Johns Hopkins University
+## Contributing laboratories
 
 ### Split-GAL4 lines
 
-1 dataset, 78 records.
+2 datasets, 84 records.
 
-| Dataset | Paper | Records | Page |
+| Dataset | Laboratory | Paper | Records |
 |---|---|---|---|
-| [Xie2018](https://virtualflybrain.org/reports/Xie2018) | [Xie et al., 2018](https://doi.org/10.1016/j.celrep.2018.03.068) | 78 |  |
-
-## Soller lab, University of Birmingham
-
-### Split-GAL4 lines
-
-1 dataset, 6 records.
-
-| Dataset | Paper | Records | Page |
-|---|---|---|---|
-| [SplitNallasivan2025](https://virtualflybrain.org/reports/SplitNallasivan2025) | [Nallasivan et al., 2026](https://doi.org/10.7554/eLife.98283) | 6 |  |
-
-## Jefferis lab, MRC Laboratory of Molecular Biology
+| [Xie2018](https://virtualflybrain.org/reports/Xie2018) | Mark Wu lab, Johns Hopkins University | [Xie et al., 2018](https://doi.org/10.1016/j.celrep.2018.03.068) | 78 |
+| [SplitNallasivan2025](https://virtualflybrain.org/reports/SplitNallasivan2025) | Soller lab, University of Birmingham | [Nallasivan et al., 2026](https://doi.org/10.7554/eLife.98283) | 6 |
 
 ### Lineage clones
 
-1 dataset, 1 records.
+2 datasets, 191 records.
 
-| Dataset | Paper | Records | Page |
+| Dataset | Laboratory | Paper | Records |
 |---|---|---|---|
-| [Cachero2010](https://virtualflybrain.org/reports/Cachero2010) | [Cachero et al., 2010](https://doi.org/10.1016/j.cub.2010.07.045) | 1 |  |
+| [Ito2013](https://virtualflybrain.org/reports/Ito2013) | Kei Ito lab, University of Tokyo | [Ito et al., 2013](https://doi.org/10.1016/j.cub.2013.03.015) | 96 |
+| [Yu2013](https://virtualflybrain.org/reports/Yu2013) | Tzumin Lee lab, Janelia Research Campus | [Yu et al., 2013](https://doi.org/10.1016/j.cub.2013.02.057) | 95 |
 
 ## How the groups are decided
 
