@@ -2,9 +2,9 @@
 title: "Dolan et al. 2019: split-GAL4 lines for neurons of the lateral horn"
 linkTitle: "Dolan et al. 2019"
 categories: ["overview","help"]
-tags: ["Split", "Expression_pattern", "transgene", "FlyLight", "Janelia", "lateral horn"]
+tags: ["Split", "Expression_pattern", "transgene", "FlyLight", "Janelia", "lateral horn", "superior lateral protocerebrum"]
 weight: 537
-keywords: ["Dolan et al. 2019", "split-GAL4", "driver lines", "lateral horn", "adult lateral horn AV1a1 neuron", "adult lateral horn PV4a2 neuron", "adult lateral horn PV4a3 neuron", "adult lateral horn PV4a4 neuron", "adult lateral horn PV4a5 neuron", "adult lateral horn PV4a1 neuron"]
+keywords: ["Dolan et al. 2019", "split-GAL4", "driver lines", "lateral horn", "superior lateral protocerebrum", "adult lateral horn AV1a1 neuron", "adult lateral horn PV4a2 neuron", "adult lateral horn PV4a3 neuron", "adult lateral horn PV4a4 neuron", "adult lateral horn PV4a5 neuron", "adult lateral horn PV4a1 neuron"]
 date: 2026-12-08
 description: >
   The 113 split-GAL4 driver lines of Dolan et al. 2019 on Virtual Fly Brain: 4,604 registered images, where their signal lies, and what curators have recorded about what they label.
@@ -36,7 +36,9 @@ neuron or region on the same template.
 | Datasets | [Dolan2019](https://virtualflybrain.org/reports/Dolan2019) (4,473), [FlyLight2019LateralHorn2019](https://virtualflybrain.org/reports/FlyLight2019LateralHorn2019) (131) |
 | Licence | CC BY 4.0 |
 
-The clip draws 240 of the images, each as points where the line's signal is.
+Images here are those registered to the JRC2018 Unisex brain or nerve cord template, so the count can be lower than
+the record count for the same dataset on [Expression datasets](/docs/data/lm/expression-datasets/), which includes
+records on other templates. The clip draws 240 of the images, each as points where the line's signal is.
 
 ## Keywords
 
@@ -44,12 +46,12 @@ The clip draws 240 of the images, each as points where the line's signal is.
 
 | Region | Template | Share of signal | Against the other publications |
 |---|---|---|---|
-| [lateral horn](https://virtualflybrain.org/reports/FBbt_00007053) | brain | 25% | 12.7 times |
-| [superior lateral protocerebrum](https://virtualflybrain.org/reports/FBbt_00007054) | brain | 9% | 3.0 times |
+| [lateral horn](https://virtualflybrain.org/reports/FBbt_00007053) | brain | 26% | 13.3 times |
+| [superior lateral protocerebrum](https://virtualflybrain.org/reports/FBbt_00007054) | brain | 10% | 3.5 times |
 | [posterior lateral protocerebrum](https://virtualflybrain.org/reports/FBbt_00040044) | brain | 5% | 2.0 times |
-| [anterior ventrolateral protocerebrum](https://virtualflybrain.org/reports/FBbt_00040043) | brain | 4% | 2.8 times |
+| [anterior ventrolateral protocerebrum](https://virtualflybrain.org/reports/FBbt_00040043) | brain | 3% | 2.5 times |
 
-These regions are computed from the images, not curated. For 239 brain and 60 nerve cord images picked at random, each
+These regions are computed from the images, not curated. For 236 brain and 64 nerve cord images picked at random, each
 image's signal was looked up in the regions painted on its template. The share is the average fraction of an
 image's signal inside the region. The last column compares that share with the same figure for all the other
 split-GAL4 publications together. A region is listed when it holds at least 3% of the signal and at least

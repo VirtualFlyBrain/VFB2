@@ -21,7 +21,7 @@ time, each has a pattern of its own.
 
 ## The publications
 
-VFB holds split-GAL4 images from 75 publications (86 datasets). The seven with most images, after the
+VFB holds split-GAL4 images from 77 publications (86 datasets). The seven with most images, after the
 largest collection, each have a page.
 
 | Publication | Lines made for | Driver lines | Images | Signal concentrated in |
@@ -30,10 +30,10 @@ largest collection, each have a page.
 | [Nern et al. 2025](/docs/data/lm/split-gal4/nern-2025/) | Cell types of the optic lobes | 319 | 7,317 | medulla, lobula, lobula plate |
 | [Namiki et al. 2018](/docs/data/lm/split-gal4/namiki-2018/) | Descending neurons | 185 | 6,034 | gnathal ganglion, superior posterior slope, inferior posterior slope |
 | [Wolff et al. 2025](/docs/data/lm/split-gal4/wolff-2025/) | Cell types of the central complex | 491 | 5,471 | fan-shaped body, ellipsoid body |
-| [Aso et al. 2014](/docs/data/lm/split-gal4/aso-2014/) | Neurons of the mushroom body | 97 | 5,247 | mushroom body gamma-lobe, crepine, mushroom body beta'-lobe |
+| [Aso et al. 2014](/docs/data/lm/split-gal4/aso-2014/) | Neurons of the mushroom body | 95 | 5,171 | mushroom body gamma-lobe, crepine, mushroom body beta'-lobe |
 | [Ehrhardt et al. 2023](/docs/data/lm/split-gal4/ehrhardt-2023/) | Wing circuits of the ventral nerve cord | 197 | 5,017 | wing neuropil, pedunculus of adult mushroom body |
-| [Dolan et al. 2019](/docs/data/lm/split-gal4/dolan-2019/) | Neurons of the lateral horn | 113 | 4,604 | lateral horn |
-| Meissner et al. 2025 and 67 smaller studies | Cell types across the whole nervous system | | 228,367 | |
+| [Dolan et al. 2019](/docs/data/lm/split-gal4/dolan-2019/) | Neurons of the lateral horn | 113 | 4,604 | lateral horn, superior lateral protocerebrum |
+| Meissner et al. 2025 and 69 smaller studies | Cell types across the whole nervous system | | 228,443 | |
 
 The largest collection is the FlyLight split-GAL4 resource ([Meissner et al., 2025](https://doi.org/10.7554/eLife.98405)),
 which covers cell types across the brain and nerve cord. It and the smaller studies are listed, dataset by

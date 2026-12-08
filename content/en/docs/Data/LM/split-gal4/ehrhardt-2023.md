@@ -36,7 +36,9 @@ neuron or region on the same template.
 | Datasets | [SplitEhrhardt2023](https://virtualflybrain.org/reports/SplitEhrhardt2023) (5,017) |
 | Licence | CC BY 4.0 |
 
-The clip draws 240 of the images, each as points where the line's signal is.
+Images here are those registered to the JRC2018 Unisex brain or nerve cord template, so the count can be lower than
+the record count for the same dataset on [Expression datasets](/docs/data/lm/expression-datasets/), which includes
+records on other templates. The clip draws 240 of the images, each as points where the line's signal is.
 
 ## Keywords
 
@@ -44,13 +46,13 @@ The clip draws 240 of the images, each as points where the line's signal is.
 
 | Region | Template | Share of signal | Against the other publications |
 |---|---|---|---|
-| [wing neuropil](https://virtualflybrain.org/reports/FBbt_00047137) | nerve cord | 13% | 4.0 times |
-| [haltere neuropil](https://virtualflybrain.org/reports/FBbt_00047138) | nerve cord | 9% | 2.4 times |
-| [calyx of adult mushroom body](https://virtualflybrain.org/reports/FBbt_00007385) | brain | 7% | 2.5 times |
-| [mushroom body alpha-lobe](https://virtualflybrain.org/reports/FBbt_00110657) | brain | 4% | 2.1 times |
-| [pedunculus of adult mushroom body](https://virtualflybrain.org/reports/FBbt_00007453) | brain | 3% | 3.6 times |
+| [wing neuropil](https://virtualflybrain.org/reports/FBbt_00047137) | nerve cord | 16% | 4.7 times |
+| [haltere neuropil](https://virtualflybrain.org/reports/FBbt_00047138) | nerve cord | 8% | 2.3 times |
+| [calyx of adult mushroom body](https://virtualflybrain.org/reports/FBbt_00007385) | brain | 7% | 2.9 times |
+| [mushroom body alpha-lobe](https://virtualflybrain.org/reports/FBbt_00110657) | brain | 3% | 2.1 times |
+| [pedunculus of adult mushroom body](https://virtualflybrain.org/reports/FBbt_00007453) | brain | 3% | 4.2 times |
 
-These regions are computed from the images, not curated. For 132 brain and 166 nerve cord images picked at random, each
+These regions are computed from the images, not curated. For 125 brain and 175 nerve cord images picked at random, each
 image's signal was looked up in the regions painted on its template. The share is the average fraction of an
 image's signal inside the region. The last column compares that share with the same figure for all the other
 split-GAL4 publications together. A region is listed when it holds at least 3% of the signal and at least

@@ -36,7 +36,9 @@ neuron or region on the same template.
 | Datasets | [SplitShuai2023](https://virtualflybrain.org/reports/SplitShuai2023) (9,659) |
 | Licence | CC BY 4.0 |
 
-The clip draws 240 of the images, each as points where the line's signal is.
+Images here are those registered to the JRC2018 Unisex brain or nerve cord template, so the count can be lower than
+the record count for the same dataset on [Expression datasets](/docs/data/lm/expression-datasets/), which includes
+records on other templates. The clip draws 240 of the images, each as points where the line's signal is.
 
 ## Keywords
 
@@ -44,8 +46,9 @@ The clip draws 240 of the images, each as points where the line's signal is.
 
 | Region | Template | Share of signal | Against the other publications |
 |---|---|---|---|
-| [superior medial protocerebrum](https://virtualflybrain.org/reports/FBbt_00007055) | brain | 8% | 2.3 times |
-| [antennal lobe](https://virtualflybrain.org/reports/FBbt_00007401) | brain | 5% | 23.8 times |
+| [abdominal neuromere](https://virtualflybrain.org/reports/FBbt_00110173) | nerve cord | 21% | 2.0 times |
+| [superior medial protocerebrum](https://virtualflybrain.org/reports/FBbt_00007055) | brain | 8% | 2.1 times |
+| [antennal lobe](https://virtualflybrain.org/reports/FBbt_00007401) | brain | 5% | 37.3 times |
 
 These regions are computed from the images, not curated. For 222 brain and 74 nerve cord images picked at random, each
 image's signal was looked up in the regions painted on its template. The share is the average fraction of an

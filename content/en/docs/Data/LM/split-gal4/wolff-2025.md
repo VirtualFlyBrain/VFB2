@@ -36,7 +36,9 @@ neuron or region on the same template.
 | Datasets | [SplitWolff2025](https://virtualflybrain.org/reports/SplitWolff2025) (5,471) |
 | Licence | CC BY 4.0 |
 
-The clip draws 240 of the images, each as points where the line's signal is.
+Images here are those registered to the JRC2018 Unisex brain or nerve cord template, so the count can be lower than
+the record count for the same dataset on [Expression datasets](/docs/data/lm/expression-datasets/), which includes
+records on other templates. The clip draws 240 of the images, each as points where the line's signal is.
 
 ## Keywords
 
@@ -44,8 +46,8 @@ The clip draws 240 of the images, each as points where the line's signal is.
 
 | Region | Template | Share of signal | Against the other publications |
 |---|---|---|---|
-| [fan-shaped body](https://virtualflybrain.org/reports/FBbt_00003679) | brain | 29% | 23.9 times |
-| [ellipsoid body](https://virtualflybrain.org/reports/FBbt_00003678) | brain | 11% | 19.4 times |
+| [fan-shaped body](https://virtualflybrain.org/reports/FBbt_00003679) | brain | 29% | 24.1 times |
+| [ellipsoid body](https://virtualflybrain.org/reports/FBbt_00003678) | brain | 11% | 29.2 times |
 
 These regions are computed from the images, not curated. For 222 brain and 72 nerve cord images picked at random, each
 image's signal was looked up in the regions painted on its template. The share is the average fraction of an

@@ -4,7 +4,7 @@ linkTitle: "Namiki et al. 2018"
 categories: ["overview","help"]
 tags: ["Split", "Expression_pattern", "transgene", "FlyLight", "Janelia", "gnathal ganglion", "superior posterior slope", "inferior posterior slope"]
 weight: 533
-keywords: ["Namiki et al. 2018", "split-GAL4", "driver lines", "gnathal ganglion", "superior posterior slope", "inferior posterior slope", "lower tectulum", "neck neuropil", "descending neuron of the gnathal ganglion DNg02", "descending neuron of the gnathal ganglion DNg07", "descending neuron of the posterior brain DNp04", "descending neuron of the posterior brain DNp03", "descending neuron of the posterior brain DNp20", "descending neuron of the posterior brain DNp02"]
+keywords: ["Namiki et al. 2018", "split-GAL4", "driver lines", "gnathal ganglion", "superior posterior slope", "inferior posterior slope", "descending neuron of the gnathal ganglion DNg02", "descending neuron of the gnathal ganglion DNg07", "descending neuron of the posterior brain DNp04", "descending neuron of the posterior brain DNp03", "descending neuron of the posterior brain DNp20", "descending neuron of the posterior brain DNp02"]
 date: 2026-12-08
 description: >
   The 185 split-GAL4 driver lines of Namiki et al. 2018 on Virtual Fly Brain: 6,034 registered images, where their signal lies, and what curators have recorded about what they label.
@@ -36,7 +36,9 @@ neuron or region on the same template.
 | Datasets | [Namiki2018](https://virtualflybrain.org/reports/Namiki2018) (5,906), [FlyLight2019Namiki2018](https://virtualflybrain.org/reports/FlyLight2019Namiki2018) (128) |
 | Licence | CC BY 4.0 |
 
-The clip draws 240 of the images, each as points where the line's signal is.
+Images here are those registered to the JRC2018 Unisex brain or nerve cord template, so the count can be lower than
+the record count for the same dataset on [Expression datasets](/docs/data/lm/expression-datasets/), which includes
+records on other templates. The clip draws 240 of the images, each as points where the line's signal is.
 
 ## Keywords
 
@@ -44,12 +46,12 @@ The clip draws 240 of the images, each as points where the line's signal is.
 
 | Region | Template | Share of signal | Against the other publications |
 |---|---|---|---|
-| [gnathal ganglion](https://virtualflybrain.org/reports/FBbt_00014013) | brain | 13% | 3.2 times |
-| [intermediate tectulum](https://virtualflybrain.org/reports/FBbt_00047519) | nerve cord | 10% | 2.8 times |
-| [superior posterior slope](https://virtualflybrain.org/reports/FBbt_00045040) | brain | 9% | 9.3 times |
-| [inferior posterior slope](https://virtualflybrain.org/reports/FBbt_00045046) | brain | 5% | 9.5 times |
-| [lower tectulum](https://virtualflybrain.org/reports/FBbt_00047174) | nerve cord | 4% | 3.3 times |
-| [neck neuropil](https://virtualflybrain.org/reports/FBbt_00047173) | nerve cord | 4% | 3.3 times |
+| [gnathal ganglion](https://virtualflybrain.org/reports/FBbt_00014013) | brain | 13% | 3.6 times |
+| [intermediate tectulum](https://virtualflybrain.org/reports/FBbt_00047519) | nerve cord | 10% | 2.6 times |
+| [superior posterior slope](https://virtualflybrain.org/reports/FBbt_00045040) | brain | 9% | 8.0 times |
+| [inferior posterior slope](https://virtualflybrain.org/reports/FBbt_00045046) | brain | 5% | 8.6 times |
+| [lower tectulum](https://virtualflybrain.org/reports/FBbt_00047174) | nerve cord | 4% | 2.8 times |
+| [neck neuropil](https://virtualflybrain.org/reports/FBbt_00047173) | nerve cord | 4% | 2.0 times |
 
 These regions are computed from the images, not curated. For 141 brain and 159 nerve cord images picked at random, each
 image's signal was looked up in the regions painted on its template. The share is the average fraction of an
