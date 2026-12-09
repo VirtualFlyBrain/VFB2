@@ -252,9 +252,11 @@
     canvas.width = Math.round(w * dpr);
     canvas.height = Math.round(h * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    cx = w * (VIEW.cx != null ? VIEW.cx : (w > 980 ? 0.80 : 0.5));
-    cy = h * (VIEW.cy != null ? VIEW.cy : (w > 980 ? 0.40 : 0.47));
-    scale = Math.min(w * 0.46, h * 0.95) * (VIEW.zoom != null ? VIEW.zoom : (w > 980 ? 0.74 : 0.62));
+    /* Wide: the whole fly, head to wing tip, in the right half that the hero
+       text leaves clear. Narrow: centred behind the text, and dimmed in CSS. */
+    cx = w * (VIEW.cx != null ? VIEW.cx : (w > 980 ? 0.74 : 0.5));
+    cy = h * (VIEW.cy != null ? VIEW.cy : (w > 980 ? 0.44 : 0.47));
+    scale = Math.min(w * 0.46, h * 0.95) * (VIEW.zoom != null ? VIEW.zoom : (w > 980 ? 0.46 : 0.62));
   }
 
   function frame(time) {

@@ -1,31 +1,61 @@
 {{ define "main" }}
-  {{/* The home page is content/en/_index.html verbatim — cover, lead and the
-       feature blocks — rendered through this theme's own block shortcodes. */}}
+  {{/* The home page is content/en/_index.html verbatim: the cover, the film and
+       the "what you can do here" list, rendered through this theme's shortcodes. */}}
   <div class="home-content">{{ .Content }}</div>
 
   {{/* Everything below is derived from the same content tree: section index
-       pages supply their own titles and descriptions, nothing is hard-coded. */}}
-  {{ with .Site.GetPage "/docs" }}
-  <section class="section" id="docs-map">
+       pages supply their own titles and descriptions, nothing is hard-coded.
+       These are indexes, so they are set as lists to scan and not as cards. */}}
+  {{ with .Site.GetPage "/blog/news" }}
+  {{ $latest := first 3 (sort .RegularPages "Date" "desc") }}
+  {{ with $latest }}
+  <section class="section home-news" id="news">
     <div class="wrap">
-      <div class="section__head reveal">
+      <div class="home-head">
+        <h2>Latest from VFB</h2>
+        <p class="home-head__links">
+          <a href="{{ "/blog/news/" | relURL }}">All news</a>
+          {{ range site.Params.links.user }}{{ if in .url "bsky" }}<a href="{{ .url }}" target="_blank" rel="noopener">Bluesky</a>{{ end }}{{ end }}
+          {{ range site.Params.links.developer }}{{ if in .url "github.com" }}<a href="{{ .url }}" target="_blank" rel="noopener">GitHub</a>{{ end }}{{ end }}
+        </p>
+      </div>
+      <ol class="news-row">
+        {{ range . }}
+          <li>
+            <a href="{{ .RelPermalink }}">
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+              <h3>{{ .LinkTitle }}</h3>
+              <p>{{ .Description | default (.Summary | plainify) | truncate 150 }}</p>
+            </a>
+          </li>
+        {{ end }}
+      </ol>
+    </div>
+  </section>
+  {{ end }}
+  {{ end }}
+
+  {{ with .Site.GetPage "/docs" }}
+  <section class="section band home-index" id="docs-map">
+    <div class="wrap">
+      <div class="home-head">
         <div>
-          <p class="eyebrow">Documentation</p>
           <h2>{{ .LinkTitle }}</h2>
           {{ with .Description }}<p>{{ . }}</p>{{ end }}
         </div>
-        <a class="btn btn--ghost" href="{{ .RelPermalink }}">Browse all docs <i class="fas fa-arrow-right"></i></a>
+        <p class="home-head__links"><a href="{{ .RelPermalink }}">Browse all docs</a></p>
       </div>
-      <div class="grid">
+      <ul class="index-list">
         {{ range .Sections.ByWeight }}
-          <a class="card reveal" href="{{ .RelPermalink }}">
-            <span class="card__icon"><i class="fas {{ partial "section-icon.html" . }}"></i></span>
-            <h3 class="card__title">{{ .LinkTitle }}</h3>
-            <p class="card__body">{{ .Description | default (.Summary | plainify) | truncate 128 }}</p>
-            {{ $n := len .RegularPagesRecursive }}{{ if $n }}<span class="card__meta">{{ $n }} page{{ if ne $n 1 }}s{{ end }}</span>{{ end }}
-          </a>
+          <li>
+            <a href="{{ .RelPermalink }}">
+              <span class="index-list__title">{{ .LinkTitle }}</span>
+              {{ $n := len .RegularPagesRecursive }}{{ if $n }}<span class="index-list__n">{{ $n }} page{{ if ne $n 1 }}s{{ end }}</span>{{ end }}
+              <span class="index-list__body">{{ .Description | default (.Summary | plainify) | truncate 128 }}</span>
+            </a>
+          </li>
         {{ end }}
-      </div>
+      </ul>
     </div>
   </section>
   {{ end }}
@@ -33,22 +63,41 @@
   {{ with .Site.GetPage "/hosted" }}
   {{ $pages := .RegularPages }}
   {{ if $pages }}
-  <section class="section band">
+  {{/* Most hosted services are CATMAID instances whose descriptions open with the
+       same sentence, so they are listed by name under one line that says what a
+       CATMAID viewer is; the rest keep their own descriptions. */}}
+  {{ $catmaid := slice }}{{ $other := slice }}
+  {{ range $pages }}{{ if in .LinkTitle "CATMAID" }}{{ $catmaid = $catmaid | append . }}{{ else }}{{ $other = $other | append . }}{{ end }}{{ end }}
+  <section class="section home-index" id="hosted">
     <div class="wrap">
-      <div class="section__head reveal">
+      <div class="home-head">
         <div>
-          <p class="eyebrow">Hosted for the community</p>
           <h2>{{ .LinkTitle }}</h2>
           {{ with .Description }}<p>{{ . }}</p>{{ end }}
         </div>
-        <a class="btn btn--ghost" href="{{ .RelPermalink }}">All hosted services <i class="fas fa-arrow-right"></i></a>
+        <p class="home-head__links"><a href="{{ .RelPermalink }}">All hosted services</a></p>
       </div>
-      <div class="grid grid--4">
-        {{ range $pages }}
-          <a class="card reveal" href="{{ .RelPermalink }}">
-            <h3 class="card__title" style="font-size:1.02rem">{{ .LinkTitle }}</h3>
-            <p class="card__body" style="font-size:.86rem">{{ .Description | default (.Summary | plainify) | truncate 92 }}</p>
-          </a>
+      <div class="hosted">
+        {{ with $catmaid }}
+        <div class="hosted__group">
+          <h3>CATMAID data viewers</h3>
+          <p>Electron microscopy volumes with the neurons traced in them, each in its own CATMAID instance.</p>
+          <ul class="hosted__names">
+            {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle | replaceRE `\s*CATMAID Data Viewer\s*$` "" }}</a></li>{{ end }}
+          </ul>
+        </div>
+        {{ end }}
+        {{ with $other }}
+        <ul class="index-list index-list--2">
+          {{ range . }}
+            <li>
+              <a href="{{ .RelPermalink }}">
+                <span class="index-list__title">{{ .LinkTitle }}</span>
+                <span class="index-list__body">{{ .Description | default (.Summary | plainify) | truncate 128 }}</span>
+              </a>
+            </li>
+          {{ end }}
+        </ul>
         {{ end }}
       </div>
     </div>
