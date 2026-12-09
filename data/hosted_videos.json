@@ -401,5 +401,48 @@
       "From image to neuron. 239,961 of these images are linked to neurons of matching shape, so a neuron leads to its driver lines.",
       "Explore Split-GAL4 at virtualflybrain.org. Search for Split-GAL4. Meissner et al. (2025) eLife 86 datasets, each cited on its images. Data: CC BY 4.0."
     ]
+  },
+  "vfb-data-timeline": {
+    "name": "Virtual Fly Brain's data, year by year",
+    "description": "A four-minute film of every dataset in Virtual Fly Brain, laid out by the year it was published, stopping at each large collection to show its neurons or images in 3D.",
+    "contentUrl": "https://www.virtualflybrain.org/data/VFB/videos/timeline/vfb-data-timeline.mp4",
+    "thumbnailUrl": "https://www.virtualflybrain.org/images/timeline/vfb-data-timeline.jpg",
+    "uploadDate": "2026-12-08T22:00:00Z",
+    "duration": "PT4M22S",
+    "seconds": 262,
+    "length": "4 min 22 s",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 69130300,
+    "page": "/",
+    "transcript": [
+      "Every dataset in Virtual Fly Brain, by the year it was published: 218 datasets from 2008 to 2026, each a mark on a year axis coloured by kind (electron microscopy, single neurons by light microscopy, expression, transcriptomics, anatomy).",
+      "2010. BrainTrap: protein-trap expression, Knowles-Barley et al. 2010. 501 images.",
+      "2011. FlyCircuit: single neurons, light microscopy, Chiang et al. 2011. 26,546 neurons.",
+      "2012. FlyLight Gen1 GAL4: driver line expression, Jenett et al. 2012. 17,055 images.",
+      "2013. Lineage clones: neurons by parent stem cell, Ito et al. and Yu et al. 2013. 772 images.",
+      "2014. Larval flip-outs: single larval neurons, Li et al. 2014. 12,238 images.",
+      "2015. L1 larva (CATMAID): electron microscopy, traced by hand, Ohyama et al. 2015. 5,013 neurons.",
+      "2017. Transcriptomics: 1 dataset added.",
+      "2017. VT lines: driver line expression, Tirian and Dickson 2017. 23,348 images.",
+      "2018. Transcriptomics: 2 datasets added.",
+      "2018. FAFB (CATMAID): electron microscopy, traced by hand, Zheng et al. 2018. 5,599 neurons.",
+      "2019. Transcriptomics: 5 datasets added.",
+      "2020. Transcriptomics: 5 datasets added.",
+      "2020. Hemibrain: connectome, Scheffer et al. 2020. 22,705 neurons.",
+      "2021. FANC (CATMAID): electron microscopy, traced by hand, Phelps et al. 2021. 2,029 neurons.",
+      "2021. Transcriptomics: 6 datasets added.",
+      "2022. Transcriptomics: 4 datasets added.",
+      "2023. Gen1 MCFO: a few cells per image, Meissner et al. 2023. 116,117 images.",
+      "2023. MANC: connectome, Takemura et al. 2023. 23,665 neurons.",
+      "2023. Transcriptomics: 2 datasets added.",
+      "2024. FANC v1816: connectome, Azevedo et al. 2024. 20,036 neurons.",
+      "2024. FAFB (FlyWire): connectome, Dorkenwald et al. 2024. 139,255 neurons.",
+      "2025. Split-GAL4: cell-type driver lines, Meissner et al. 2025. 271,716 images.",
+      "2025. Optic lobe: connectome, Nern et al. 2025. 53,402 neurons.",
+      "2025. Transcriptomics: 2 datasets added.",
+      "2026. BANC: connectome, Bates et al. 2026. 145,943 neurons.",
+      "2026. Male CNS: connectome, Berg et al. 2026. 166,678 neurons."
+    ]
   }
 }

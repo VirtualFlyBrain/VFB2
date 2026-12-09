@@ -1,0 +1,1679 @@
+{
+ "intro": 6.0,
+ "end0": 253.6,
+ "total": 262.2,
+ "start_date": 2007.6,
+ "end_date": 2027.2,
+ "kinds": {
+  "em": [
+   "Electron microscopy",
+   "#35e7e0"
+  ],
+  "lm": [
+   "Single neurons, light",
+   "#a46bff"
+  ],
+  "expr": [
+   "Expression",
+   "#ffb347"
+  ],
+  "tx": [
+   "Transcriptomics",
+   "#ff6b9d"
+  ],
+  "other": [
+   "Anatomy",
+   "#7f8db0"
+  ]
+ },
+ "stops": [
+  {
+   "key": "braintrap",
+   "type": "card",
+   "date": 2010.25,
+   "travel0": 6.0,
+   "t0": 7.6,
+   "t1": 11.6,
+   "name": "BrainTrap",
+   "sub": "protein-trap expression · Knowles-Barley et al. 2010",
+   "count": "501 images",
+   "kind": "expr",
+   "page": "docs/Data/LM/braintrap"
+  },
+  {
+   "key": "flycircuit",
+   "type": "film",
+   "date": 2011.03,
+   "travel0": 11.6,
+   "t0": 13.2,
+   "t1": 23.2,
+   "name": "FlyCircuit",
+   "sub": "single neurons, light microscopy · Chiang et al. 2011",
+   "count": "26,546 neurons",
+   "kind": "lm",
+   "page": "docs/Data/LM/flycircuit"
+  },
+  {
+   "key": "gen1",
+   "type": "film",
+   "date": 2012.8,
+   "travel0": 23.2,
+   "t0": 24.8,
+   "t1": 34.8,
+   "name": "FlyLight Gen1 GAL4",
+   "sub": "driver line expression · Jenett et al. 2012",
+   "count": "17,055 images",
+   "kind": "expr",
+   "page": "docs/Data/LM/flylight"
+  },
+  {
+   "key": "clones",
+   "type": "film",
+   "date": 2013.3,
+   "travel0": 34.8,
+   "t0": 36.4,
+   "t1": 46.4,
+   "name": "Lineage clones",
+   "sub": "neurons by parent stem cell · Ito et al. and Yu et al. 2013",
+   "count": "772 images",
+   "kind": "lm",
+   "page": "docs/Data/LM/labs"
+  },
+  {
+   "key": "larval",
+   "type": "film",
+   "date": 2014.6,
+   "travel0": 46.4,
+   "t0": 48.0,
+   "t1": 58.0,
+   "name": "Larval flip-outs",
+   "sub": "single larval neurons · Li et al. 2014",
+   "count": "12,238 images",
+   "kind": "lm",
+   "page": "docs/Data/LM/flylight"
+  },
+  {
+   "key": "l1em",
+   "type": "film",
+   "date": 2015.3,
+   "travel0": 58.0,
+   "t0": 59.6,
+   "t1": 69.6,
+   "name": "L1 larva (CATMAID)",
+   "sub": "electron microscopy, traced by hand · Ohyama et al. 2015",
+   "count": "5,013 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/l1em"
+  },
+  {
+   "key": "tx2017",
+   "type": "card",
+   "date": 2017.5,
+   "travel0": 69.6,
+   "t0": 71.2,
+   "t1": 75.2,
+   "name": "Transcriptomics",
+   "sub": "1 dataset",
+   "count": "22 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "vt",
+   "type": "film",
+   "date": 2017.8,
+   "travel0": 75.2,
+   "t0": 76.8,
+   "t1": 86.8,
+   "name": "VT lines",
+   "sub": "driver line expression · Tirian and Dickson 2017",
+   "count": "23,348 images",
+   "kind": "expr",
+   "page": "docs/Data/LM/vdrc"
+  },
+  {
+   "key": "tx2018",
+   "type": "card",
+   "date": 2018.5,
+   "travel0": 86.8,
+   "t0": 88.4,
+   "t1": 92.4,
+   "name": "Transcriptomics",
+   "sub": "2 datasets",
+   "count": "82 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "fafb_catmaid",
+   "type": "film",
+   "date": 2018.55,
+   "travel0": 92.4,
+   "t0": 94.0,
+   "t1": 104.0,
+   "name": "FAFB (CATMAID)",
+   "sub": "electron microscopy, traced by hand · Zheng et al. 2018",
+   "count": "5,599 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/fafb"
+  },
+  {
+   "key": "tx2019",
+   "type": "card",
+   "date": 2019.5,
+   "travel0": 104.0,
+   "t0": 105.6,
+   "t1": 109.6,
+   "name": "Transcriptomics",
+   "sub": "5 datasets",
+   "count": "28 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "tx2020",
+   "type": "card",
+   "date": 2020.5,
+   "travel0": 109.6,
+   "t0": 111.2,
+   "t1": 115.2,
+   "name": "Transcriptomics",
+   "sub": "5 datasets",
+   "count": "106 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "hemibrain",
+   "type": "film",
+   "date": 2020.7,
+   "travel0": 115.2,
+   "t0": 116.8,
+   "t1": 126.8,
+   "name": "Hemibrain",
+   "sub": "connectome · Scheffer et al. 2020",
+   "count": "22,705 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/hemibrain"
+  },
+  {
+   "key": "fanc_catmaid",
+   "type": "film",
+   "date": 2021.05,
+   "travel0": 126.8,
+   "t0": 128.4,
+   "t1": 138.4,
+   "name": "FANC (CATMAID)",
+   "sub": "electron microscopy, traced by hand · Phelps et al. 2021",
+   "count": "2,029 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/fanc"
+  },
+  {
+   "key": "tx2021",
+   "type": "card",
+   "date": 2021.5,
+   "travel0": 138.4,
+   "t0": 140.0,
+   "t1": 144.0,
+   "name": "Transcriptomics",
+   "sub": "6 datasets",
+   "count": "22 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "tx2022",
+   "type": "card",
+   "date": 2022.5,
+   "travel0": 144.0,
+   "t0": 145.6,
+   "t1": 149.6,
+   "name": "Transcriptomics",
+   "sub": "4 datasets",
+   "count": "223 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "mcfo",
+   "type": "film",
+   "date": 2023.15,
+   "travel0": 149.6,
+   "t0": 151.2,
+   "t1": 161.2,
+   "name": "Gen1 MCFO",
+   "sub": "a few cells per image · Meissner et al. 2023",
+   "count": "116,117 images",
+   "kind": "expr",
+   "page": "docs/Data/LM/flylight"
+  },
+  {
+   "key": "manc",
+   "type": "film",
+   "date": 2023.45,
+   "travel0": 161.2,
+   "t0": 162.8,
+   "t1": 172.8,
+   "name": "MANC",
+   "sub": "connectome · Takemura et al. 2023",
+   "count": "23,665 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/manc"
+  },
+  {
+   "key": "tx2023",
+   "type": "card",
+   "date": 2023.5,
+   "travel0": 172.8,
+   "t0": 174.4,
+   "t1": 178.4,
+   "name": "Transcriptomics",
+   "sub": "2 datasets",
+   "count": "143 clusters",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "fanc",
+   "type": "film",
+   "date": 2024.48,
+   "travel0": 178.4,
+   "t0": 180.0,
+   "t1": 190.0,
+   "name": "FANC v1816",
+   "sub": "connectome · Azevedo et al. 2024",
+   "count": "20,036 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/fanc"
+  },
+  {
+   "key": "flywire",
+   "type": "film",
+   "date": 2024.76,
+   "travel0": 190.0,
+   "t0": 191.6,
+   "t1": 201.6,
+   "name": "FAFB (FlyWire)",
+   "sub": "connectome · Dorkenwald et al. 2024",
+   "count": "139,255 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/flywire"
+  },
+  {
+   "key": "split",
+   "type": "film",
+   "date": 2025.1,
+   "travel0": 201.6,
+   "t0": 203.2,
+   "t1": 213.2,
+   "name": "Split-GAL4",
+   "sub": "cell-type driver lines · Meissner et al. 2025",
+   "count": "271,716 images",
+   "kind": "expr",
+   "page": "docs/Data/LM/split-gal4"
+  },
+  {
+   "key": "opticlobe",
+   "type": "film",
+   "date": 2025.25,
+   "travel0": 213.2,
+   "t0": 214.8,
+   "t1": 224.8,
+   "name": "Optic lobe",
+   "sub": "connectome · Nern et al. 2025",
+   "count": "53,402 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/optic-lobe"
+  },
+  {
+   "key": "tx2025",
+   "type": "card",
+   "date": 2025.5,
+   "travel0": 224.8,
+   "t0": 226.4,
+   "t1": 230.4,
+   "name": "Transcriptomics",
+   "sub": "2 datasets",
+   "count": "6 samples",
+   "kind": "tx",
+   "page": "docs/Data/scRNAseq"
+  },
+  {
+   "key": "banc",
+   "type": "film",
+   "date": 2026.3,
+   "travel0": 230.4,
+   "t0": 232.0,
+   "t1": 242.0,
+   "name": "BANC",
+   "sub": "connectome · Bates et al. 2026",
+   "count": "145,943 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/banc"
+  },
+  {
+   "key": "malecns",
+   "type": "film",
+   "date": 2026.6,
+   "travel0": 242.0,
+   "t0": 243.6,
+   "t1": 253.6,
+   "name": "Male CNS",
+   "sub": "connectome · Berg et al. 2026",
+   "count": "166,678 neurons",
+   "kind": "em",
+   "page": "docs/Data/EM/male-cns"
+  }
+ ],
+ "ticks": [
+  {
+   "label": "Split-GAL4 lines from Tanaka et al., 2008",
+   "date": 2008.5,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Adult Brain fru clones (Cachero2010)",
+   "date": 2010.167,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "MCFO images of GMR-GAL4 lines from Pfeiffer et al., 2010",
+   "date": 2010.5,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "BrainTrap lines (Knowles-Barley2010)",
+   "date": 2010.833,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "FlyCircuit 1.0 - single neurons (Chiang2010)",
+   "date": 2011.5,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "FlyLight - Gen1 GAL4/LexA collection (exported 2019)",
+   "date": 2012.167,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "MCFO images of GMR-GAL4 lines from Jenett et al., 2012",
+   "date": 2012.5,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "FlyLight - GMR GAL4 collection (Jenett2012)",
+   "date": 2012.833,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Third order olfactory neurons involved in pheromone response - backfills (Kohl2013)",
+   "date": 2013.125,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "Ito lab adult brain lineage clone image set",
+   "date": 2013.375,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Tuthill et al., 2013",
+   "date": 2013.625,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Lee lab adult brain lineage clone image set",
+   "date": 2013.875,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "BrainName neuropils and tracts - Ito half-brain",
+   "date": 2014.056,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "Truman Larval Flip-Out Collection",
+   "date": 2014.167,
+   "kind": "lm",
+   "row": 1
+  },
+  {
+   "label": "Truman Larval Flip-Out Collection",
+   "date": 2014.278,
+   "kind": "lm",
+   "row": 2
+  },
+  {
+   "label": "MBONs and split-GAL4 lines that target them (Aso2014)",
+   "date": 2014.389,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Aso et al., 2014b",
+   "date": 2014.5,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Bidaye et al., 2014",
+   "date": 2014.611,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Feng et al., 2014",
+   "date": 2014.722,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Vogt et al., 2014",
+   "date": 2014.833,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "BrainName neuropils on adult brain JFRC2 (Jenett, Shinomya)",
+   "date": 2014.944,
+   "kind": "other",
+   "row": 2
+  },
+  {
+   "label": "Eve+ neurons, sensorimotor circuit - EM (Heckscher2015)",
+   "date": 2015.071,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Neurons involved in larval fast escape response - EM (Ohyama2016)",
+   "date": 2015.214,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "Grooming neurons and drivers (Hampel 2015)",
+   "date": 2015.357,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Masek et al., 2015",
+   "date": 2015.5,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Sitaraman et al., 2015",
+   "date": 2015.643,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Yamagata et al., 2015",
+   "date": 2015.786,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "L1 larval CNS painted domains",
+   "date": 2015.929,
+   "kind": "other",
+   "row": 0
+  },
+  {
+   "label": "Larval olfactory system neurons - EM (Berk2016)",
+   "date": 2016.036,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Larval peristaltic locomotor system neurons - EM (Fushiki2016)",
+   "date": 2016.107,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "larval sensorimotor decision pathways (Jovanic2016)",
+   "date": 2016.179,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "larval hugin neurons - EM (Schlegel2016)",
+   "date": 2016.25,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Larval motor circuit neurons (Zwart2016)",
+   "date": 2016.321,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "AMMC local and projection neurons (Matsuo2016)",
+   "date": 2016.393,
+   "kind": "lm",
+   "row": 2
+  },
+  {
+   "label": "split-GAL4 lines for dopaminergic neurons (AsoRubin2016)",
+   "date": 2016.464,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "split-GAL4 lines for dopaminergic neurons (AsoRubin2016)",
+   "date": 2016.536,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "split-GAL4 lines for LC VPNs (Wu2016)",
+   "date": 2016.607,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Montague et al., 2019",
+   "date": 2016.679,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Triphan et al., 2016",
+   "date": 2016.75,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Vogt et al., 2016",
+   "date": 2016.821,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "split-GAL4 lines for LC VPNs (Wu2016)",
+   "date": 2016.893,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "L3 Larval CNS Template (Truman2016)",
+   "date": 2016.964,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "Larval MB neurons - EM (Eichler2017)",
+   "date": 2017.022,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Nociceptive circuit neurons - EM (Gerhard2017)",
+   "date": 2017.065,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "larval visual circuit neurons (Larderet2017)",
+   "date": 2017.109,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "Larval wave neurons and circuit partners - EM  (Takagi2017)",
+   "date": 2017.152,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Dickson lab VT lines - FlyLight/Janelia images (2017)",
+   "date": 2017.196,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Dickson lab VT line collection - VDRC images",
+   "date": 2017.239,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Klapoetke et al. 2017",
+   "date": 2017.283,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "split-GAL4 lines for EB neurons (Robie2017)",
+   "date": 2017.326,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Splits targetting the visual motion pathway, Strother2017",
+   "date": 2017.37,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "MCFO images of VT-GAL4 lines from Tirian et al., 2017",
+   "date": 2017.413,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "LexA driver targetting mechanosensory eye bristles (Hampel2017)",
+   "date": 2017.457,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Klapoetke et al. 2017",
+   "date": 2017.5,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "split-GAL4 lines for  EB neurons (Robie2017)",
+   "date": 2017.543,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Hattori et al., 2017",
+   "date": 2017.587,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Liang et al., 2017",
+   "date": 2017.63,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Reyn et al., 2017",
+   "date": 2017.674,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Shao et al., 2017",
+   "date": 2017.717,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Sun et al., 2017",
+   "date": 2017.761,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Takagi et al., 2017",
+   "date": 2017.804,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Takemura et al., 2017",
+   "date": 2017.848,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Turner-Evans et al., 2017",
+   "date": 2017.891,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Splits targetting the visual motion pathway, Strother2017",
+   "date": 2017.935,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "scRNAseq data from Li (2017)",
+   "date": 2017.978,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "Nociceptive system neurons - EM (Burgos2017)",
+   "date": 2018.026,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Carreira-Rosario, Arzan Zarin, Clark et al. 2018",
+   "date": 2018.079,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Dolan and Belliart-Guerin et al. 2018",
+   "date": 2018.132,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Felsenberg et al. 2018",
+   "date": 2018.184,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Miroschnikow et al. 2018",
+   "date": 2018.237,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM L1 Tastekin et al 2018",
+   "date": 2018.29,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Zheng et al 2018",
+   "date": 2018.342,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "split-GAL4 lines for descending neurons (Namiki2018)",
+   "date": 2018.395,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Splits targetting CX neurons, Wolff2018",
+   "date": 2018.447,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "MCFO images of GMR-GAL4 lines from Dionne et al., 2018",
+   "date": 2018.5,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "split-GAL4 lines for descending neurons (Namiki2018)",
+   "date": 2018.553,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Giraldo et al., 2018",
+   "date": 2018.605,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Meissner et al., 2018",
+   "date": 2018.658,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Ribeiro et al., 2018",
+   "date": 2018.71,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Splits targetting CX neurons, Wolff2018",
+   "date": 2018.763,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split GAL4 lines for dopaminergic neurons, Xie2018",
+   "date": 2018.816,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "scRNAseq data from Davie (2018)",
+   "date": 2018.868,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "Bulk RNA-seq data from Konstantinides (2018)",
+   "date": 2018.921,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "L3 neuropils (WoodHartenstein2018)",
+   "date": 2018.974,
+   "kind": "other",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Andrade et al. 2019",
+   "date": 2019.025,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Dolan et al. 2019",
+   "date": 2019.075,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM L1 Jovanic et al. 2019",
+   "date": 2019.125,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Sayin et al 2019",
+   "date": 2019.175,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Zarin, Mark et al. 2019",
+   "date": 2019.225,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "Neurons involved in courtship and song (Lillvis2018)",
+   "date": 2019.275,
+   "kind": "lm",
+   "row": 2
+  },
+  {
+   "label": "GAL4 Split expression patterns from Dolan et al. 2019",
+   "date": 2019.325,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "FlyLight split-GAL4 lines for Lateral Horn",
+   "date": 2019.375,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "MCFO images of GMR-GAL4 lines from Jovanic et al., 2019",
+   "date": 2019.425,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Dag et al., 2019",
+   "date": 2019.475,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Gao et al., 2019",
+   "date": 2019.525,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Jovanic et al., 2019",
+   "date": 2019.575,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Liu et al., 2019",
+   "date": 2019.625,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Schlichting et al., 2019",
+   "date": 2019.675,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Brunet Avalos (2019)",
+   "date": 2019.725,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "Bulk RNA-seq data from Aso (2019)",
+   "date": 2019.775,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "Bulk RNA-seq data from Sapiro (2019)",
+   "date": 2019.825,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Kurmangaliyev (2019)",
+   "date": 2019.875,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "Bulk RNA-seq data from Shih (2019)",
+   "date": 2019.925,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "Images of aSP22 descending neuron from McKellar et al., 2019",
+   "date": 2019.975,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Bates and Schlegel et al 2020",
+   "date": 2020.014,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Coates et al 2020",
+   "date": 2020.043,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM L1 Eschbach et al 2020",
+   "date": 2020.071,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Hampel and Eichler et al 2020",
+   "date": 2020.1,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Kim et al 2020",
+   "date": 2020.129,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Marin et al 2020",
+   "date": 2020.157,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Morimoto et al 2020",
+   "date": 2020.186,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Otto et al 2020",
+   "date": 2020.214,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Turner-Evans et al 2020",
+   "date": 2020.243,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Wang et al 2020a",
+   "date": 2020.271,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Wang et al 2020b",
+   "date": 2020.3,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "JRC_FlyEM_Hemibrain neurons Version 1.2.1",
+   "date": 2020.329,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "Millimeter-scale imaging of a Drosophila leg at single-neuron resolution",
+   "date": 2020.357,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "central brain neurons by lineage, Lee2020",
+   "date": 2020.386,
+   "kind": "lm",
+   "row": 1
+  },
+  {
+   "label": "GAL4 lines from McKellar et al., 2020",
+   "date": 2020.414,
+   "kind": "lm",
+   "row": 2
+  },
+  {
+   "label": "FlyCircuit 1.2 neurons",
+   "date": 2020.443,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "JRC_FlyEM_Hemibrain painted domains",
+   "date": 2020.471,
+   "kind": "lm",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Bidaye et al., 2020",
+   "date": 2020.5,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Bogovic et al., 2020",
+   "date": 2020.529,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Davis et al., 2020",
+   "date": 2020.557,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Feng et al., 2020",
+   "date": 2020.586,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Morimoto et al., 2020",
+   "date": 2020.614,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Schretter et al., 2020",
+   "date": 2020.643,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Turner-Evans et al., 2020",
+   "date": 2020.671,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Wang et al., 2020a",
+   "date": 2020.7,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Wang et al., 2020b",
+   "date": 2020.729,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Kurmangaliyev (2020)",
+   "date": 2020.757,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "scRNAseq data from Hörmann (2020)",
+   "date": 2020.786,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "scRNAseq data from Allen (2020)",
+   "date": 2020.814,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "Bulk RNA-seq data from Davis (2020)",
+   "date": 2020.843,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "Bulk RNA-seq data from Schretter (2020)",
+   "date": 2020.871,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "Adult VNS neuropils (Court2017)",
+   "date": 2020.9,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "Adult VNC neuropils (Court2020)",
+   "date": 2020.929,
+   "kind": "other",
+   "row": 2
+  },
+  {
+   "label": "Images of proboscis muscles from McKellar et al., 2020",
+   "date": 2020.957,
+   "kind": "other",
+   "row": 0
+  },
+  {
+   "label": "JRC 2018 templates & ROIs",
+   "date": 2020.986,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Baltruschat et al 2021",
+   "date": 2021.023,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Eschbach et al 2020b",
+   "date": 2021.068,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "Female Adult Nerve Cord (FANC) version 1816 connectome neurons from Azevedo et al. (2024).",
+   "date": 2021.114,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "Unveiling the sensory and interneuronal pathways of the neuroendocrine connectome in Drosophila (Hueckesfeld et al. 2020)",
+   "date": 2021.159,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Kind et al. 2021",
+   "date": 2021.205,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "FANC manual tracing (CATMAID), Phelps et al. (2021)",
+   "date": 2021.25,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM L1 Mark et al. 2019",
+   "date": 2021.295,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila (Valdes-Aleman et al. 2021)",
+   "date": 2021.341,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Wang et al 2020c",
+   "date": 2021.386,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Nojima et al., 2021",
+   "date": 2021.432,
+   "kind": "lm",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Hulse et al., 2021",
+   "date": 2021.477,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Kind et al., 2021",
+   "date": 2021.523,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Mais et al., 2021",
+   "date": 2021.568,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Sterne et al., 2021",
+   "date": 2021.614,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Wang et al., 2020c",
+   "date": 2021.659,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Xie et al., 2021",
+   "date": 2021.705,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "scRNAseq data from Özel (2021)",
+   "date": 2021.75,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Xie (2021)",
+   "date": 2021.795,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "scRNAseq data from Ing-Simmons (2021)",
+   "date": 2021.841,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "scRNAseq data from Mokashi (2021)",
+   "date": 2021.886,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Baker (2021)",
+   "date": 2021.932,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "Bulk RNA-seq data from Özel (2021)",
+   "date": 2021.977,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Barnes et al., 2022",
+   "date": 2022.039,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Engert et al. 2022",
+   "date": 2022.115,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM L1 Imambocus et al., 2022",
+   "date": 2022.192,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Shiu et al. 2022",
+   "date": 2022.269,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Zheng et al 2020 (published 2022)",
+   "date": 2022.346,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Baker et al., 2022",
+   "date": 2022.423,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Klapoetke et al., 2022",
+   "date": 2022.5,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Lillvis et al., 2022",
+   "date": 2022.577,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Namiki et al., 2022",
+   "date": 2022.654,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "scRNAseq data from Li (2022), 10x",
+   "date": 2022.731,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "scRNAseq data from Li (2022), Smart-seq2",
+   "date": 2022.808,
+   "kind": "tx",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Konstantinides (2022)",
+   "date": 2022.885,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "scRNAseq data from Calderon (2022)",
+   "date": 2022.961,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Dombrovski et al 2023",
+   "date": 2023.036,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Taisz and Galili et al., 2022",
+   "date": 2023.107,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM L1 Winding, Pedigo et al., 2023",
+   "date": 2023.179,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Cheong et al., 2023",
+   "date": 2023.25,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Ehrhardt et al., 2023",
+   "date": 2023.321,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Isaacson et al., 2023",
+   "date": 2023.393,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Longden et al., 2023",
+   "date": 2023.464,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Minegishi et al., 2023",
+   "date": 2023.536,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Vijayan et al., 2023",
+   "date": 2023.607,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Yoo et al., 2023",
+   "date": 2023.679,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Zhao et al., 2023",
+   "date": 2023.75,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "scRNAseq data from Lu (2023)",
+   "date": 2023.821,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "scRNAseq data from Saavedra (2023)",
+   "date": 2023.893,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "Biomechanical origins of proprioceptive maps in the Drosophila leg",
+   "date": 2023.964,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "FlyWire connectome neurons",
+   "date": 2024.045,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "FANC neuropil and tract ROIs",
+   "date": 2024.136,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "EM FAFB Gorko et al 2024",
+   "date": 2024.227,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "Male Adult Nerve Cord (MANC) version 1.2.3 connectome neurons",
+   "date": 2024.318,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Cheong et al., 2024",
+   "date": 2024.409,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Garner et al., 2023",
+   "date": 2024.5,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Gorko et al., 2024",
+   "date": 2024.591,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Lillvis et al., 2024",
+   "date": 2024.682,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Rubin et al., 2024",
+   "date": 2024.773,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "FlyWire FAFB neuropil ROIs",
+   "date": 2024.864,
+   "kind": "other",
+   "row": 0
+  },
+  {
+   "label": "MANC neuropil and tract ROIs",
+   "date": 2024.955,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "Male CNS version 1.0 connectome neurons from Berg et al. (2025).",
+   "date": 2025.033,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM FAFB Erginkaya et al 2025",
+   "date": 2025.1,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "Optic Lobe connectome neurons from optic_lobe:v1.0.1, Nern et al., 2024",
+   "date": 2025.167,
+   "kind": "em",
+   "row": 2
+  },
+  {
+   "label": "EM FAFB Zhao et al., 2023",
+   "date": 2025.233,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Meissner et al., 2024",
+   "date": 2025.3,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Nern et al., 2025",
+   "date": 2025.367,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Schretter et al., 2024",
+   "date": 2025.433,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Shuai et al., 2023",
+   "date": 2025.5,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Wolff et al., 2025",
+   "date": 2025.567,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "Split-GAL4 lines from Zhao et al., 2025",
+   "date": 2025.633,
+   "kind": "expr",
+   "row": 0
+  },
+  {
+   "label": "Split-GAL4 lines from Zung et al., 2025",
+   "date": 2025.7,
+   "kind": "expr",
+   "row": 1
+  },
+  {
+   "label": "Bulk RNA-seq data from Cypranowska (2025), GSE301255",
+   "date": 2025.767,
+   "kind": "tx",
+   "row": 2
+  },
+  {
+   "label": "Bulk RNA-seq data from Cypranowska (2025), GSE250462",
+   "date": 2025.833,
+   "kind": "tx",
+   "row": 0
+  },
+  {
+   "label": "Male CNS neuropil ROIs",
+   "date": 2025.9,
+   "kind": "other",
+   "row": 1
+  },
+  {
+   "label": "Optic lobe neuropil ROIs",
+   "date": 2025.967,
+   "kind": "other",
+   "row": 2
+  },
+  {
+   "label": "Brain and Nerve Cord (BANC) version 888 connectome neurons from Bates et al. (2026).",
+   "date": 2026.125,
+   "kind": "em",
+   "row": 0
+  },
+  {
+   "label": "EM L1 Randel et al., 2026 (Larva1099)",
+   "date": 2026.375,
+   "kind": "em",
+   "row": 1
+  },
+  {
+   "label": "Split-GAL4 lines from Nallasivan et al 2025",
+   "date": 2026.625,
+   "kind": "expr",
+   "row": 2
+  },
+  {
+   "label": "BANC neuropil, tract and nerve ROIs",
+   "date": 2026.875,
+   "kind": "other",
+   "row": 0
+  }
+ ]
+}

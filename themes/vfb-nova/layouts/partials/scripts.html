@@ -1,2 +1,2 @@
 {{ partialCached "script-app.html" . }}
-{{ if .IsHome }}{{ partialCached "script-connectome.html" . }}{{ end }}
+{{ if .IsHome }}{{ partialCached "script-connectome.html" . }}{{ partialCached "script-timeline.html" . }}{{ end }}

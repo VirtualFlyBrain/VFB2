@@ -1,0 +1,134 @@
+{{- /*
+  The home page's data timeline: the four-minute film of every dataset in VFB,
+  with a year rail under it that is both the film's map and its scrubber.
+
+  Usage: {{< data-timeline >}}          (once, on the home page)
+
+  Where the content comes from
+  ---------------------------------------------------------------------
+  data/hosted_videos.json  "vfb-data-timeline"   the film itself (as vfb-video)
+  data/timeline_film.json                        the film's schedule: every
+      dataset as a tick (label, date, kind) and every stop of the film (when
+      it is on screen, its name, count and the content page that describes it).
+      Written by connectome-videos/prep from the same schedule the film was
+      rendered from, so the rail and the film cannot disagree.
+
+  What it renders without JavaScript
+  ---------------------------------------------------------------------
+  A <video controls preload="none" poster> with its caption, a text version
+  and VideoObject markup: the same as the vfb-video shortcode. Nothing about
+  the film depends on the script.
+
+  What the script adds (assets/js/timeline-film.js, loaded on the home page)
+  ---------------------------------------------------------------------
+  * the year rail: 218 ticks coloured by kind, the film's stops as rings, a
+    playhead that follows the film; pointing at a tick names the dataset,
+    clicking a year or a stop sends the film there;
+  * a "now showing" panel that names the dataset on screen, links to its page
+    and counts the datasets published up to the year under the playhead;
+  * a silent nine-second time-lapse of the whole film (0.8 MB, kept beside the
+    poster in static/images/timeline/) that plays once in place of the poster
+    each time the section comes into view, with the rail and the counter
+    running in step, then rests on the poster. It does not play for visitors
+    who ask for reduced motion or reduced data. The 69 MB film itself loads
+    only on play.
+
+  The schedule reaches the script as a fingerprinted JSON resource, fetched
+  when the section comes near the viewport, so the home page's HTML does not
+  carry it.
+*/ -}}
+{{- $v := index (site.Data.hosted_videos | default dict) "vfb-data-timeline" -}}
+{{- $d := site.Data.timeline_film -}}
+{{- if or (not $v) (not $d) -}}
+  {{- errorf "data-timeline: needs data/hosted_videos.json[vfb-data-timeline] and data/timeline_film.json (%s)" .Position -}}
+{{- else -}}
+{{- $stops := slice -}}
+{{- range $d.stops -}}
+  {{- $p := site.GetPage .page -}}
+  {{- if not $p }}{{ errorf "data-timeline: stop %q points at %q, which is not a page" .key .page }}{{ end -}}
+  {{- $stops = $stops | append (merge . (dict "url" $p.RelPermalink)) -}}
+{{- end -}}
+{{- $first := 9999 }}{{ $last := 0 -}}
+{{- range $d.ticks }}{{ $y := int .date }}{{ if lt $y $first }}{{ $first = $y }}{{ end }}{{ if gt $y $last }}{{ $last = $y }}{{ end }}{{ end -}}
+{{- $films := len (where $d.stops "type" "film") -}}
+{{- $teaser := "images/timeline/vfb-data-timeline-teaser.mp4" | relURL -}}
+{{- $payload := merge $d (dict "stops" $stops "first" $first "last" $last "teaser" $teaser "teaserSpeed" 30 "posterAt" 236) -}}
+{{- $res := resources.FromString "data/timeline-film.json" ($payload | jsonify) | fingerprint -}}
+{{- $mb := div (float $v.bytes) 1048576.0 -}}
+<section class="tlf" id="data-timeline" data-schedule="{{ $res.RelPermalink }}" aria-labelledby="tlf-title">
+  <div class="wrap">
+    <header class="tlf__head">
+      <p class="eyebrow">{{ $first }} – {{ $last }}</p>
+      <h2 id="tlf-title">Every dataset in VFB, year by year</h2>
+      <p>{{ len $d.ticks }} datasets, from the first protein-trap images to whole-nervous-system connectomes, laid out by the year they were published. The film stops at {{ $films }} of them to show the neurons in 3D.</p>
+    </header>
+
+    <div class="tlf__stage">
+      <figure class="tlf__screen">
+        <video class="tlf__film" controls playsinline preload="none" poster="{{ replace $v.thumbnailUrl "https://www.virtualflybrain.org" "" | relURL }}" width="{{ $v.width }}" height="{{ $v.height }}" aria-label="{{ $v.name }}">
+          <source src="{{ $v.contentUrl }}" type="video/mp4">
+          <p>This browser cannot play the video. <a href="{{ $v.contentUrl }}">Download it as an MP4</a>.</p>
+        </video>
+        <button class="tlf__play" type="button" hidden>
+          <span class="tlf__play-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
+          <span class="tlf__play-text">Play the film <small>{{ $v.length }} · silent</small></span>
+        </button>
+      </figure>
+
+      {{/* Not a live region: the year and the count change many times a second
+           while the film runs. The text version below is the accessible account. */}}
+      <aside class="tlf__now" aria-label="Now showing">
+        <p class="tlf__year" data-tlf="year">{{ $last }}</p>
+        <p class="tlf__sofar"><strong data-tlf="sofar">{{ len $d.ticks }}</strong> <span>of {{ len $d.ticks }} datasets so far</span></p>
+        <p class="tlf__kind" data-tlf="kind"><span class="tlf__dot"></span><span>{{ len $d.ticks }} datasets</span></p>
+        <h3 class="tlf__name" data-tlf="name">{{ $first }} to {{ $last }} in four minutes</h3>
+        <p class="tlf__sub" data-tlf="sub">Electron microscopy, single neurons, expression patterns and transcriptomics, each at the year it was published.</p>
+        <p class="tlf__count" data-tlf="count"></p>
+        <a class="btn btn--ghost btn--sm tlf__link" data-tlf="link" href="{{ "docs/data/" | relURL }}">About the data <i class="fas fa-arrow-right"></i></a>
+      </aside>
+    </div>
+
+    <div class="tlf__rail" hidden>
+      <div class="tlf__track" role="img" aria-label="Year axis from {{ $first }} to {{ $last }} with one mark per dataset. The buttons below jump the film to each stop.">
+        <svg class="tlf__svg" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="tlf__tip" hidden></div>
+      </div>
+      <ul class="tlf__legend" data-tlf="legend"></ul>
+      <ol class="tlf__stops" data-tlf="stops" aria-label="Jump to a stop in the film"></ol>
+    </div>
+
+    <p class="tlf__caption">
+      <strong>{{ $v.name }}.</strong> {{ $v.description }}
+      <span class="video-meta">{{ $v.length }}, silent · <a href="{{ $v.contentUrl }}" download>Download MP4 ({{ printf "%.0f" $mb }} MB)</a></span>
+    </p>
+    {{- with $v.transcript }}
+    <details class="video-transcript tlf__transcript">
+      <summary>What the film shows (text version)</summary>
+      <ol>
+        {{- range . }}
+        <li>{{ . }}</li>
+        {{- end }}
+      </ol>
+    </details>
+    {{- end }}
+  </div>
+</section>
+{{- $ld := dict
+      "@context" "https://schema.org"
+      "@type" "VideoObject"
+      "name" $v.name
+      "description" $v.description
+      "thumbnailUrl" (slice $v.thumbnailUrl)
+      "uploadDate" $v.uploadDate
+      "duration" $v.duration
+      "contentUrl" $v.contentUrl
+      "encodingFormat" "video/mp4"
+      "width" $v.width
+      "height" $v.height
+      "inLanguage" "en"
+      "isFamilyFriendly" true
+      "publisher" (dict "@type" "Organization" "name" "Virtual Fly Brain" "url" site.BaseURL)
+-}}
+{{- with $v.transcript }}{{ $ld = merge $ld (dict "transcript" (delimit . " ")) }}{{ end }}
+<script type="application/ld+json">{{ $ld | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- end -}}
