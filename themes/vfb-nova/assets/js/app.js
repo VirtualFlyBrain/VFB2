@@ -406,13 +406,21 @@
     sel = 0;
   }
 
-  async function open() {
+  /* A trigger may carry data-q: the palette then opens on that query, which is
+     how the home page's example terms work. A trigger that is a link (it goes
+     to /search/ or to the term itself when this script has not run) is stopped
+     from navigating. */
+  async function open(e) {
+    const from = e && e.currentTarget;
+    const preset = (from && from.dataset && from.dataset.q) || '';
+    if (from && from.tagName === 'A') e.preventDefault();
     pal.hidden = false;
     document.body.style.overflow = 'hidden';
     await load();
     recent();
-    input.value = '';
+    input.value = preset;
     input.focus();
+    if (preset) input.dispatchEvent(new Event('input'));
   }
   function close() {
     pal.hidden = true;

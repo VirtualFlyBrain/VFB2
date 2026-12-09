@@ -9,10 +9,7 @@
      single site-wide filter is a scan of the whole page set.
      --------------------------------------------------------------------------- */ -}}
 {{ $title := .Get "title" | default .Site.Title }}
-{{ $title = replace $title "Virtual Fly Brain" "<em>Virtual Fly Brain</em>" }}
 
-{{ $latest := slice }}
-{{ with .Site.GetPage "/blog/news" }}{{ $latest = first 3 (sort .RegularPages "Date" "desc") }}{{ end }}
 {{ $docs := 0 }}{{ with .Site.GetPage "/docs" }}{{ $docs = len .RegularPagesRecursive }}{{ end }}
 {{ $hosted := 0 }}{{ with .Site.GetPage "/hosted" }}{{ $hosted = len .RegularPages }}{{ end }}
 {{ $onto := 0 }}
@@ -43,70 +40,56 @@
         <div class="hero__inner">
           {{ .Inner }}
         </div>
-
-        <div class="stats">
-          {{/* Every figure here is a count of data in the knowledge base, taken from
-               the content report. The previous version counted pages in this site:
-               the largest tile read "indexed anatomy terms" but was the size of the
-               generated term corpus across all 22 integrated ontologies, most of
-               which is NCBITaxon and none of which is a count of anatomy.
-
-               A checkout without the report built into the tree gets the site-shape
-               tiles instead — fewer figures, but none of them wrong. */}}
-          {{ if $c }}
-            {{ with $c.images }}
-              <div class="stat">
-                <div class="stat__num">{{ lang.FormatNumberCustom 0 . }}</div>
-                <div class="stat__label">registered 3D images{{ with $c.datasets }} from {{ . }} datasets{{ end }}</div>
-              </div>
-            {{ end }}
-            {{ with $c.connected_neurons }}
-              <div class="stat">
-                <div class="stat__num">{{ lang.FormatNumberCustom 0 . }}</div>
-                <div class="stat__label">neurons with connectomics</div>
-              </div>
-            {{ end }}
-            {{ with $c.connections }}
-              <div class="stat">
-                <div class="stat__num">{{ if ge . 1000000 }}{{ lang.FormatNumberCustom 1 (div (float .) 1000000) }} M{{ else }}{{ lang.FormatNumberCustom 0 . }}{{ end }}</div>
-                <div class="stat__label">synaptic connections</div>
-              </div>
-            {{ end }}
-            {{ with $c.anatomy_terms }}
-              <div class="stat">
-                <div class="stat__num">{{ lang.FormatNumberCustom 0 . }}</div>
-                <div class="stat__label">anatomy ontology terms</div>
-              </div>
-            {{ end }}
-            {{ with $c.sc_clusters }}
-              <div class="stat">
-                <div class="stat__num">{{ lang.FormatNumberCustom 0 . }}</div>
-                <div class="stat__label">single-cell clusters{{ with $c.sc_datasets }} from {{ . }} datasets{{ end }}</div>
-              </div>
-            {{ end }}
-          {{ else }}
-            {{ with $onto }}<div class="stat"><div class="stat__num">{{ . }}</div><div class="stat__label">ontologies integrated</div></div>{{ end }}
-            {{ with $hosted }}<div class="stat"><div class="stat__num">{{ . }}</div><div class="stat__label">community services hosted</div></div>{{ end }}
-            {{ with $docs }}<div class="stat"><div class="stat__num">{{ . }}</div><div class="stat__label">documentation &amp; tutorial pages</div></div>{{ end }}
-          {{ end }}
-        </div>
       </div>
-
-      {{ with $latest }}
-      <aside class="hero__aside reveal">
-        <h3>Latest from VFB</h3>
-        {{ range . }}
-          <a class="hero__news" href="{{ .RelPermalink }}">
-            <span class="hero__news-date">{{ with .Date }}{{ .Format "02 Jan 2006" }}{{ end }}</span>
-            <span class="hero__news-title">{{ .LinkTitle }}</span>
-            <span class="hero__news-desc">{{ .Description | default (.Summary | plainify) | truncate 96 }}</span>
-          </a>
-        {{ end }}
-        <a class="btn btn--ghost btn--sm" href="{{ "/blog/news/" | relURL }}">All news <i class="fas fa-arrow-right"></i></a>
-      </aside>
-      {{ end }}
+      {{/* What the figure behind the text is: the two VFB templates inside the body model. */}}
+      <p class="hero__plate" aria-hidden="true">adult <i>D. melanogaster</i><br>brain <b>JRC2018Unisex</b><br>ventral nerve cord <b>JRC2018UnisexVNC</b></p>
     </div>
-  </div>
 
-  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    {{/* Every figure here is a count of data in the knowledge base, taken from
+         the content report. The previous version counted pages in this site:
+         the largest tile read "indexed anatomy terms" but was the size of the
+         generated term corpus across all 22 integrated ontologies, most of
+         which is NCBITaxon and none of which is a count of anatomy.
+
+         A checkout without the report built into the tree gets the site-shape
+         figures instead: fewer of them, but none of them wrong. */}}
+    <dl class="ledger" aria-label="What is in VFB">
+      {{ if $c }}
+        {{ with $c.images }}
+          <div class="ledger__item">
+            <dt>registered 3D images{{ with $c.datasets }} from {{ . }} datasets{{ end }}</dt>
+            <dd>{{ lang.FormatNumberCustom 0 . }}</dd>
+          </div>
+        {{ end }}
+        {{ with $c.connected_neurons }}
+          <div class="ledger__item">
+            <dt>neurons with connectomics</dt>
+            <dd>{{ lang.FormatNumberCustom 0 . }}</dd>
+          </div>
+        {{ end }}
+        {{ with $c.connections }}
+          <div class="ledger__item">
+            <dt>synaptic connections</dt>
+            <dd>{{ if ge . 1000000 }}{{ lang.FormatNumberCustom 1 (div (float .) 1000000) }} M{{ else }}{{ lang.FormatNumberCustom 0 . }}{{ end }}</dd>
+          </div>
+        {{ end }}
+        {{ with $c.anatomy_terms }}
+          <div class="ledger__item">
+            <dt>anatomy ontology terms</dt>
+            <dd>{{ lang.FormatNumberCustom 0 . }}</dd>
+          </div>
+        {{ end }}
+        {{ with $c.sc_clusters }}
+          <div class="ledger__item">
+            <dt>single-cell clusters{{ with $c.sc_datasets }} from {{ . }} datasets{{ end }}</dt>
+            <dd>{{ lang.FormatNumberCustom 0 . }}</dd>
+          </div>
+        {{ end }}
+      {{ else }}
+        {{ with $onto }}<div class="ledger__item"><dt>ontologies integrated</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{ with $hosted }}<div class="ledger__item"><dt>community services hosted</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{ with $docs }}<div class="ledger__item"><dt>documentation &amp; tutorial pages</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ end }}
+    </dl>
+  </div>
 </section>

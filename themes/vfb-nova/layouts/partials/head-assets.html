@@ -19,7 +19,8 @@
   "css/prose.css"
   "css/compat.css"
   "css/palette.css"
-  "css/content-hooks.css" -}}
+  "css/content-hooks.css"
+  "css/timeline.css" "css/home.css" -}}
 {{- $sheets := slice -}}
 {{- range $order -}}
   {{- with resources.Get . }}{{ $sheets = $sheets | append . }}{{ end -}}

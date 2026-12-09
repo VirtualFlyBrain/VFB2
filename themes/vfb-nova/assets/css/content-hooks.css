@@ -62,26 +62,6 @@ a.btn { text-decoration: none; }
 }
 .link-down:hover { color: var(--text); border-color: var(--brand); text-decoration: none; }
 
-/* --- home: derived news list in the hero aside -------------------------- */
-.hero__news {
-  display: grid;
-  gap: .18rem;
-  padding: .7rem 0;
-  border-bottom: 1px solid var(--line-soft);
-  color: inherit;
-}
-.hero__news:last-of-type { border-bottom: 0; }
-.hero__news:hover { text-decoration: none; }
-.hero__news-date {
-  font-family: var(--font-mono);
-  font-size: .68rem;
-  letter-spacing: .1em;
-  color: var(--muted);
-}
-.hero__news-title { font-weight: 600; color: var(--text); font-size: .96rem; line-height: 1.35; }
-.hero__news:hover .hero__news-title { color: var(--brand); }
-.hero__news-desc { font-size: .82rem; color: var(--muted); line-height: 1.45; }
-
 /* --- the quickstart list in blocks/section ------------------------------ */
 .grid > .col { grid-column: 1 / -1; }
 .grid > .col h1 {

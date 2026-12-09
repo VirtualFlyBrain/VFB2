@@ -6,28 +6,38 @@ images = ["vfb-featured-background.jpg"]
 description = "Welcome to Virtual Fly Brain (VFB) - an interactive tool for neurobiologists to explore the detailed neuroanatomy, neuron connectivity and gene expression of Drosophila melanogaster. Our goal is to make it easier for researchers to find relevant anatomical information and reagents. We integrate the neuroanatomical and expression data from the published literature, as well as image datasets onto the same brain template, making it possible to run cross searches, find similar neurons and compare image data on our 3D Viewer."
 +++
 
-{{< blocks/cover title="Welcome to Virtual Fly Brain" image_anchor="top" height="full" color="orange" >}}
-<div class="mx-auto">
-	<a class="btn btn-lg btn-primary mr-3 mb-4" href="{{< relref "docs" >}}">
-		Learn More <i class="fas fa-arrow-alt-circle-right ml-2"></i>
-	</a>
-	<a class="btn btn-lg btn-secondary mr-3 mb-4" href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=VFB_00101567&i=VFB_00101567">
-		Launch VFB <i class="fas fa-desktop ml-2 "></i>
-	</a>
-	<p class="lead mt-5">A hub for Drosophila melanogaster neural anatomy, imaging data & connectomics.</p>
+{{< blocks/cover title="Virtual Fly Brain" image_anchor="top" height="full" color="orange" >}}
+<p class="hero-lead">Neurons, gene expression and connectomes of <em>Drosophila melanogaster</em>, registered to shared template brains so you can search, compare and query them in one place.</p>
 
-			<div id="contributeBox" class="notice">
-				<i class="fas fa-graduation-cap" aria-hidden="true"></i>
-				<div>
-					<p>
-						<strong>Our self-led workshop is live:
-						<a href="https://workshop.virtualflybrain.org" target="_blank" rel="noopener">workshop.virtualflybrain.org</a>.</strong>
-						Seven hands-on sessions on finding, bridging and analysing neurons across every connectome on VFB, plus
-						imaging and transcriptomic data — in Python, R, VFB Chat, our MCP tool, or the 3D browser. Most routes
-						need no installation, and you can work through it at your own pace.
-					</p>
-				</div>
-			</div>
+<a class="hero-search js-search" href="/search/">
+	<i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+	<span>Search neurons, brain regions, drivers and datasets</span>
+	<kbd>⌘K</kbd>
+</a>
+<p class="hero-try">
+	<span>Try</span>
+	<a class="js-search" data-q="DA1 lPN" href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=FBbt_00067363">DA1 lPN</a>
+	<a class="js-search" data-q="mushroom body" href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=FBbt_00005801">mushroom body</a>
+	<a class="js-search" data-q="fan-shaped body" href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=FBbt_00003679">fan-shaped body</a>
+</p>
+
+<div class="hero-cta">
+	<a class="btn btn-lg btn-primary" href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=VFB_00101567&i=VFB_00101567">
+		Launch VFB <i class="fas fa-desktop" aria-hidden="true"></i>
+	</a>
+	<a class="btn btn-lg btn-secondary" href="{{< relref "docs" >}}">
+		Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i>
+	</a>
+	<a class="hero-film" href="#data-timeline"><i class="fas fa-play" aria-hidden="true"></i> Watch the data arrive, 2008 to 2026</a>
+</div>
+
+			<p class="hero-note">
+				<b>Workshop</b>
+				<span>Seven self-led, hands-on sessions on finding, bridging and analysing neurons across every connectome on VFB,
+				plus imaging and transcriptomic data. Work in Python, R, VFB Chat, our MCP tool or the 3D browser, at your own pace;
+				most routes need no installation.
+				<a href="https://workshop.virtualflybrain.org" target="_blank" rel="noopener">workshop.virtualflybrain.org</a></span>
+			</p>
 
 			<!-- FlyBase funding appeal — parked during NeuroFly 2026; restore after the conference.
 			<div id="contributeBox" class="notice">
@@ -51,78 +61,62 @@ description = "Welcome to Virtual Fly Brain (VFB) - an interactive tool for neur
 				</div>
 			</div>
 			-->
-
-
-	{{< blocks/link-down color="info" >}}
-</div>
 {{< /blocks/cover >}}
 
 
-{{% blocks/lead color="primary" %}}
-Welcome to **Virtual Fly Brain (VFB)** - an interactive tool for neurobiologists to explore the detailed neuroanatomy, neuron connectivity and gene expression of _Drosophila melanogaster_.
-Our goal is to make it easier for researchers to find relevant anatomical information and reagents.
-
-We integrate the neuroanatomical and expression data from the published literature, as well as image datasets onto the same brain template, making it possible to run cross searches, find similar neurons and compare image data on our [3D Viewer](https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto).
-
-{{% /blocks/lead %}}
-
-{{< blocks/section color="dark" >}}
-{{% blocks/feature icon="fa-lightbulb" title="Explore Connectomes!" %}}
-New Circuit Browser Tool has been made available for user testing.
-
-We always welcome user feedback
-{{% /blocks/feature %}}
+{{< data-timeline >}}
 
 
-{{% blocks/feature icon="fas fa-comments" title="Ask VFB a question" url="/docs/tutorials/vfb-mcp-guide/" %}}
-Use **Claude** or another AI assistant to explore neurons, brain regions and connections just by asking. No sign-up, no key.
-{{% /blocks/feature %}}
+<section class="section ways" id="ways-in">
+<div class="wrap ways__grid">
+	<div class="ways__intro">
+		<h2>What you can do here</h2>
+		<p><strong>Virtual Fly Brain (VFB)</strong> is an interactive tool for neurobiologists to explore the detailed neuroanatomy, neuron connectivity and gene expression of <em>Drosophila melanogaster</em>. Our goal is to make it easier for researchers to find relevant anatomical information and reagents.</p>
+		<p>We integrate the neuroanatomical and expression data from the published literature, as well as image datasets, onto the same brain templates, making it possible to run cross searches, find similar neurons and compare image data in our <a href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto">3D Viewer</a>.</p>
+	</div>
 
+	<ul class="ways__list">
+		<li>
+			<h3><a href="{{< relref "docs/Website Features/search_query.md" >}}">Search by any name</a></h3>
+			<p>Find neurons and neuroanatomical structures using almost any name found in the literature. Results combine referenced descriptions with 3D images and links to the originating data sources.</p>
+			<p class="ways__eg"><a class="js-search" data-q="DA1 lPN" href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=FBbt_00067363">DA1 lPN <span>FBbt_00067363</span></a></p>
+		</li>
+		<li>
+			<h3><a href="{{< relref "docs/Website Features/queries.md" >}}">Query by anatomy</a></h3>
+			<p>List the neurons that innervate a neuropil or fasciculate with a tract, and the genes, transgenes and phenotypes expressed in any brain region or neuron.</p>
+			<p class="ways__eg"><a href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=FBbt_00005801" target="_blank" rel="noopener">mushroom body <span>FBbt_00005801</span></a></p>
+		</li>
+		<li>
+			<h3><a href="{{< relref "docs/Website Features/3dviewer.md" >}}">View images together</a></h3>
+			<p>3D images of neurons, clones and expression patterns are registered to standard template brains. Any combination can be viewed together, and you can hover over the stack to name the brain region under the pointer.</p>
+			<p class="ways__eg"><a href="https://v3.virtualflybrain.org/org.geppetto.frontend/geppetto?id=VFB_00101567&i=VFB_00101567" target="_blank" rel="noopener">JRC2018Unisex <span>VFB_00101567</span></a></p>
+		</li>
+		<li>
+			<h3><a href="{{< relref "docs/Concepts/nblast.md" >}}">Find similar neurons</a></h3>
+			<p>NBLAST is a BLAST-type query for morphology. Start from a registered neuron to find similar neurons, and the drivers that may label them.</p>
+		</li>
+		<li>
+			<h3><a href="{{< relref "docs/Website Features/circuitbrowser.md" >}}">Trace paths through a connectome</a></h3>
+			<p>The Circuit Browser finds the strongest paths between two neurons or two neuron types in the connectome datasets. We always welcome feedback on it.</p>
+		</li>
+		<li>
+			<h3><a href="{{< relref "docs/Tutorials/vfb-mcp-guide.md" >}}">Ask VFB a question</a></h3>
+			<p>Use Claude or another AI assistant to explore neurons, brain regions and connections just by asking. No sign-up, no key.</p>
+		</li>
+		<li class="ways__code">
+			<div>
+				<h3><a href="{{< relref "docs/Tools/vfb-connect.md" >}}">Work in code</a></h3>
+				<p>VFB_connect gives the same data to Python, and the <a href="{{< relref "docs/Tools/natverse.md" >}}">natverse</a> to R. Every query the site runs is also open through our <a href="{{< relref "docs/APIs" >}}">APIs</a>.</p>
+			</div>
+<pre><code><span class="c"># pip install vfb_connect</span>
+from vfb_connect import vfb
 
-{{% blocks/feature icon="fas fa-newspaper" title="See the latest VFB news" url="https://virtualflybrain.org/blog/news/" %}}
-For announcement of latest features etc.
-{{% /blocks/feature %}}
+<span class="c"># Metadata for a class: here, Kenyon cell</span>
+vfb.term(<span class="s">'FBbt_00003686'</span>)
 
-
-{{< /blocks/section >}}
-
-
-{{< blocks/section >}}
-<div class="col">
-<h1 class="text-center">Quickstart guide for VFB</h1>
-
-
-<ul style="margin: 0; padding: 0; text-align: center; list-style: none;">
-	<li>VFB integrates data curated from the literature with image data from many bulk sources.</li>
-	<li>The search system (<i class="fas fa-search"></i>) allows you to search for neurons and neuroanatomical structures using almost any name found in the literature.</li>
-	<li>The query system (<i class="fab fa-quora"></i>) can identify neurons innervating any specified neuropil or fasciculating with any specified tract.</li>
-	<li>It also allows queries for genes, transgenes and phenotypes expressed in any brain region or neuron.</li>
-	<li>Search and query results combine referenced textual descriptions with 3D images and links to originating data sources.</li>
-	<li>VFB features tens of thousands of 3D images of neurons, clones and expression patterns, registered to standard template brains.</li>
-	<li>Any combination of these images can be viewed together.</li>
-	<li>You can hover (<i class="fas fa-mouse-pointer"></i>) to explore brain regions in the Stack Viewer.</li>
-	<li>A BLAST-type query system (NBLAST) allows you to find similar neurons and drivers starting from a registered neuron.</li>
-</ul>
+<span class="c"># Everything VFB knows in a named region</span>
+vfb.get_terms_by_region(<span class="s">'fan-shaped body'</span>)</code></pre>
+		</li>
+	</ul>
 </div>
-{{< /blocks/section >}}
-
-
-
-{{< blocks/section >}}
-{{% blocks/feature icon="fab fa-python" title="Code with **VFBconnect**" url="https://pypi.org/project/vfb-connect/" %}}
-Interact with VFB via Python!
-{{% /blocks/feature %}}
-
-
-{{% blocks/feature icon="fab fa-github" title="Contributions welcome!" url="https://github.com/VirtualFlyBrain" %}}
-We do a [Pull Request](https://github.com/VirtualFlyBrain/geppetto-vfb/pulls) contributions workflow on **GitHub**. New users are always welcome!
-{{% /blocks/feature %}}
-
-
-{{% blocks/feature icon="fab fa-bluesky fa-flip" title="Follow us on Bsky!" url="https://virtualflybrain.bsky.social/" %}}
-For announcement of latest features etc.
-{{% /blocks/feature %}}
-
-
-{{< /blocks/section >}}
-
+</section>
