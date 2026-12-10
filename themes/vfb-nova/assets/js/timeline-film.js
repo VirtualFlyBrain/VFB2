@@ -8,11 +8,13 @@
        dataset, click a year or a stop to send the film there;
      - a "now showing" panel naming the dataset on screen, linking to its page
        and counting the datasets published up to the year under the playhead;
-     - a silent nine-second time-lapse of the whole film in place of the poster,
-       played once each time the section comes into view (not with reduced
-       motion or Save-Data).
+     - the film itself, muted, playing and looping from the moment any part of
+       its screen is visible and pausing when none is; it stays paused if the
+       visitor pauses it. Not started automatically with reduced motion or
+       Save-Data.
    The schedule (data/timeline_film.json, resolved by the shortcode) is fetched
-   only when the section comes near the viewport; the film loads only on play.
+   when the section comes within a screen or so of the viewport, and the film
+   starts buffering then; with reduced motion or Save-Data it loads on play.
    ========================================================================== */
 (function () {
   'use strict';
@@ -32,7 +34,8 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var saveData = navigator.connection && navigator.connection.saveData;
 
-  var S = null, dates = [], teaser = null, mode = 'idle', raf = 0, shown = null, geom = null, chips = {};
+  var S = null, dates = [], mode = 'idle', raf = 0, shown = null, geom = null, chips = {};
+  var inView = false, autoPause = false, userPaused = false;
 
   var clamp01 = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
   var inOut = function (x) { return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
@@ -146,23 +149,27 @@
   function loop() {
     cancelAnimationFrame(raf);
     var step = function () {
-      if (mode === 'film') { show(film.currentTime); if (film.paused || film.ended) return; }
-      else if (mode === 'teaser' && teaser) { show(Math.min(S.end0 - 0.05, teaser.currentTime * S.teaserSpeed)); if (teaser.paused || teaser.ended) return; }
-      else return;
+      if (mode !== 'film') return;
+      show(film.currentTime); if (film.paused || film.ended) return;
       raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
   }
-  function startFilm(t) {
-    if (teaser) { teaser.pause(); teaser.remove(); teaser = null; }
-    root.classList.remove('is-lapse');
+  /* t: where to play from (omit to carry on from where the film is). auto: started by scrolling into view,
+     not by a click, so the page is not scrolled and a refusal to autoplay just leaves the play button. */
+  function startFilm(t, auto) {
     mode = 'film'; playBtn.hidden = true; film.controls = true; screen.classList.add('is-playing');
-    /* a click on the rail or a stop below the film should bring the film back into view */
-    var r = screen.getBoundingClientRect();
-    if (r.top < 72 || r.bottom > window.innerHeight) screen.scrollIntoView({ block: r.height > window.innerHeight - 160 ? 'start' : 'center', behavior: reduce ? 'auto' : 'smooth' });
-    var seek = function () { try { film.currentTime = t; } catch (e) { /* not seekable yet */ } };
-    if (film.readyState >= 1) seek(); else film.addEventListener('loadedmetadata', seek, { once: true });
-    var p = film.play(); if (p && p.catch) p.catch(function () { playBtn.hidden = false; });
+    if (!auto) {
+      userPaused = false;
+      /* a click on the rail or a stop below the film should bring the film back into view */
+      var r = screen.getBoundingClientRect();
+      if (r.top < 72 || r.bottom > window.innerHeight) screen.scrollIntoView({ block: r.height > window.innerHeight - 160 ? 'start' : 'center', behavior: reduce ? 'auto' : 'smooth' });
+    }
+    if (t != null) {
+      var seek = function () { try { film.currentTime = t; } catch (e) { /* not seekable yet */ } };
+      if (film.readyState >= 1) seek(); else film.addEventListener('loadedmetadata', seek, { once: true });
+    }
+    var p = film.play(); if (p && p.catch) p.catch(function () { playBtn.hidden = false; screen.classList.remove('is-playing'); });
     loop();
   }
   function nearestStop(d) { var best = S.stops[0]; S.stops.forEach(function (s) { if (Math.abs(s.date - d) < Math.abs(best.date - d)) best = s; }); return best; }
@@ -214,32 +221,24 @@
       startFilm(s.t0 + 0.05);
     });
 
-    playBtn.addEventListener('click', function () { startFilm(film.ended || film.currentTime > S.total - 1 ? 0 : film.currentTime); });
+    playBtn.addEventListener('click', function () { startFilm(); });
     film.addEventListener('play', function () { mode = 'film'; playBtn.hidden = true; loop(); });
     film.addEventListener('seeked', function () { if (mode === 'film') show(film.currentTime); });
-    film.addEventListener('ended', function () { playBtn.hidden = false; playBtn.querySelector('.tlf__play-text').firstChild.textContent = 'Play again '; });
+    /* A pause the visitor makes (the player's own control) is kept: scrolling away and back does not restart it. */
+    film.addEventListener('pause', function () { if (autoPause) autoPause = false; else if (inView && !film.seeking) userPaused = true; });
+    film.addEventListener('playing', function () { userPaused = false; });
 
-    /* The time-lapse: runs through once each time the screen comes into view,
-       then rests on its last frame, until the film itself is started. */
-    if (!reduce && !saveData && S.teaser) {
-      teaser = document.createElement('video');
-      teaser.className = 'tlf__teaser'; teaser.muted = true; teaser.playsInline = true; teaser.preload = 'none';
-      teaser.setAttribute('muted', ''); teaser.setAttribute('playsinline', ''); teaser.setAttribute('aria-hidden', 'true'); teaser.tabIndex = -1;
-      teaser.src = S.teaser;
-      screen.insertBefore(teaser, playBtn);
-      teaser.addEventListener('playing', function () {
-        if (mode === 'film') return;
-        mode = 'teaser'; screen.classList.add('is-teasing'); root.classList.add('is-lapse'); loop();
-      });
-      teaser.addEventListener('ended', function () { root.classList.remove('is-lapse'); screen.classList.remove('is-teasing'); shown = null; show(S.posterAt); });
-      new IntersectionObserver(function (es) {
-        if (!teaser) return;
-        if (es[0].isIntersecting) {
-          if (teaser.ended) teaser.currentTime = 0;
-          var p = teaser.play(); if (p && p.catch) p.catch(function () {});
-        } else if (!teaser.ended) teaser.pause();
-      }, { threshold: 0.45 }).observe(screen);
-    }
+    /* Plays, muted and looping, from the moment any part of the screen is visible; pauses when none of it is.
+       The schedule arrives while the section is still a screen or so away, so the film is told to start
+       buffering then, and is ready to play when it scrolls in. */
+    film.muted = true; film.loop = true;
+    var auto = !reduce && !saveData;
+    if (auto && film.readyState === 0) { film.preload = 'auto'; try { film.load(); } catch (e) { /* plays on demand instead */ } }
+    new IntersectionObserver(function (es) {
+      inView = es[0].isIntersecting;
+      if (inView) { if (auto && !userPaused && film.paused) startFilm(null, true); }
+      else if (!film.paused) { autoPause = true; film.pause(); }
+    }, { threshold: 0 }).observe(screen);
   }
 
   var once = new IntersectionObserver(function (es) {
