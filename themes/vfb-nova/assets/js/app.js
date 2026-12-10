@@ -80,6 +80,43 @@
     (next || document.body).scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
 
+  /* --- hosted films: play while visible, on a loop ------------------------
+     Every film placed by the vfb-video shortcode (they are silent) starts,
+     muted, the moment any part of it is visible, loops, and pauses when it is
+     scrolled out of sight. It begins buffering when it is within a screen or
+     so, so that it is ready by then. A pause the visitor makes is kept. With
+     reduced motion or Save-Data nothing loads or starts until play is pressed:
+     the markup alone is a click-to-play looping player. The home page film has
+     its own script (timeline-film.js) and is not matched here. */
+  (function () {
+    const films = $$('.video-hosted video');
+    if (!films.length || !('IntersectionObserver' in window)) return;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+      (navigator.connection && navigator.connection.saveData);
+    if (calm) return;
+    const state = new WeakMap();
+    films.forEach((v) => {
+      v.muted = true; v.loop = true;
+      const st = { inView: false, autoPause: false, userPaused: false };
+      state.set(v, st);
+      v.addEventListener('pause', () => { if (st.autoPause) st.autoPause = false; else if (st.inView && !v.seeking) st.userPaused = true; });
+      v.addEventListener('playing', () => { st.userPaused = false; });
+    });
+    const near = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      near.unobserve(e.target);
+      if (e.target.readyState === 0) { e.target.preload = 'auto'; try { e.target.load(); } catch (err) { /* plays on demand */ } }
+    }), { rootMargin: '700px 0px' });
+    const seen = new IntersectionObserver((es) => es.forEach((e) => {
+      const v = e.target, st = state.get(v);
+      st.inView = e.isIntersecting;
+      if (st.inView) {
+        if (!st.userPaused && v.paused) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+      } else if (!v.paused) { st.autoPause = true; v.pause(); }
+    }), { threshold: 0 });
+    films.forEach((v) => { near.observe(v); seen.observe(v); });
+  })();
+
   /* --- pointer sheen on cards --------------------------------------------- */
   $$('.card').forEach((c) => {
     c.addEventListener('pointermove', (e) => {

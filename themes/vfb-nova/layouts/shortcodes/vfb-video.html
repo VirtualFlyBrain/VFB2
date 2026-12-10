@@ -14,11 +14,14 @@
 
   What it renders, and why
   ---------------------------------------------------------------------
-  <video preload="none" poster=...>
+  <video loop muted preload="none" poster=...>
       A 27 MB file must not start downloading because a page was opened.
-      The poster is the first paint; bytes move when the visitor presses
-      play. Width and height are set so the box holds its shape before
-      anything loads.
+      The poster is the first paint. The film starts by itself, muted and
+      looping, when it scrolls into view (assets/js/app.js, "hosted films"),
+      and starts buffering only when it is within a screen or so of the
+      viewport; for visitors who ask for reduced motion or reduced data, and
+      without scripts, bytes move only when play is pressed. Width and height
+      are set so the box holds its shape before anything loads.
 
   aria-label on the <video>
       <video> has no alt attribute. The label is what a screen reader
@@ -59,7 +62,7 @@
 {{- $anchor := printf "video-%s" (anchorize $id) -}}
 {{- $mb := div (float $v.bytes) 1048576.0 -}}
 <figure class="video-embed video-hosted" id="{{ $anchor }}">
-  <video controls playsinline preload="none" poster="{{ $v.thumbnailUrl }}" width="{{ $v.width }}" height="{{ $v.height }}" aria-label="{{ $v.name }}">
+  <video controls loop muted playsinline preload="none" poster="{{ $v.thumbnailUrl }}" width="{{ $v.width }}" height="{{ $v.height }}" aria-label="{{ $v.name }}">
     <source src="{{ $v.contentUrl }}" type="video/mp4">
     <p>This browser cannot play the video. <a href="{{ $v.contentUrl }}">Download it as an MP4</a>.</p>
   </video>
