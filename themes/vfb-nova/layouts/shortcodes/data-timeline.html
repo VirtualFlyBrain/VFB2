@@ -15,7 +15,7 @@
 
   What it renders without JavaScript
   ---------------------------------------------------------------------
-  A <video controls preload="none" poster> with its caption, a text version
+  A <video controls loop muted preload="none" poster> with its caption, a text version
   and VideoObject markup: the same as the vfb-video shortcode. Nothing about
   the film depends on the script.
 
@@ -26,12 +26,11 @@
     clicking a year or a stop sends the film there;
   * a "now showing" panel that names the dataset on screen, links to its page
     and counts the datasets published up to the year under the playhead;
-  * a silent nine-second time-lapse of the whole film (0.8 MB, kept beside the
-    poster in static/images/timeline/) that plays once in place of the poster
-    each time the section comes into view, with the rail and the counter
-    running in step, then rests on the poster. It does not play for visitors
-    who ask for reduced motion or reduced data. The 69 MB film itself loads
-    only on play.
+  * the film plays by itself, muted and looping, from the moment any part of its
+    screen is visible, and pauses when it is scrolled out of sight; a pause the
+    visitor makes is kept. It starts buffering when the section is within a
+    screen or so of the viewport. For visitors who ask for reduced motion or
+    reduced data it neither starts nor loads until they press play.
 
   The schedule reaches the script as a fingerprinted JSON resource, fetched
   when the section comes near the viewport, so the home page's HTML does not
@@ -51,9 +50,11 @@
 {{- $first := 9999 }}{{ $last := 0 -}}
 {{- range $d.ticks }}{{ $y := int .date }}{{ if lt $y $first }}{{ $first = $y }}{{ end }}{{ if gt $y $last }}{{ $last = $y }}{{ end }}{{ end -}}
 {{- $films := len (where $d.stops "type" "film") -}}
-{{- $teaser := "images/timeline/vfb-data-timeline-teaser.mp4" | relURL -}}
-{{- $payload := merge $d (dict "stops" $stops "first" $first "last" $last "teaser" $teaser "teaserSpeed" 30 "posterAt" 242) -}}
-{{- $res := resources.FromString "data/timeline-film.json" ($payload | jsonify) | fingerprint -}}
+{{- $payload := merge $d (dict "stops" $stops "first" $first "last" $last "posterAt" 242) -}}
+{{- /* Published under /timeline/, never under /data/: the production load balancer sends every /data/ path to the
+       IRI router, which answers with a redirect into the 3D browser, so the script's fetch fails and the page
+       silently stays a plain player (the same trap as the hero geometry; see blocks/cover.html). */ -}}
+{{- $res := resources.FromString "timeline/timeline-film.json" ($payload | jsonify) | fingerprint -}}
 {{- $mb := div (float $v.bytes) 1048576.0 -}}
 <section class="tlf" id="data-timeline" data-schedule="{{ $res.RelPermalink }}" aria-labelledby="tlf-title">
   <div class="wrap">
@@ -65,7 +66,7 @@
 
     <div class="tlf__stage">
       <figure class="tlf__screen">
-        <video class="tlf__film" controls playsinline preload="none" poster="{{ replace $v.thumbnailUrl "https://www.virtualflybrain.org" "" | relURL }}" width="{{ $v.width }}" height="{{ $v.height }}" aria-label="{{ $v.name }}">
+        <video class="tlf__film" controls loop muted playsinline preload="none" poster="{{ replace $v.thumbnailUrl "https://www.virtualflybrain.org" "" | relURL }}" width="{{ $v.width }}" height="{{ $v.height }}" aria-label="{{ $v.name }}">
           <source src="{{ $v.contentUrl }}" type="video/mp4">
           <p>This browser cannot play the video. <a href="{{ $v.contentUrl }}">Download it as an MP4</a>.</p>
         </video>
