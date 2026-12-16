@@ -1,6 +1,6 @@
 ---
 title: "VFB Latest"
-linkTitle: "Latest (Release: v26.12.10)"
+linkTitle: "Latest (Release: v26.12.16)"
 menu:
   main:
     weight: 30
