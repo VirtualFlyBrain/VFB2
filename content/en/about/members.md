@@ -10,7 +10,6 @@ weight: 400
 
 - [Robert Court](https://www.research.ed.ac.uk/en/persons/robert-court) (Lead DevOps) [1]
 - [Clare Pilgrim](https://orcid.org/0000-0002-1373-1705) (Ontology Editor/Curator) [2]
-- [Alex McLachlan](https://orcid.org/0000-0002-5214-8125) (Curator/UX Tester) [2]
 - [Gillian Millburn](https://orcid.org/0000-0002-1139-1145) (Senior Curator) [2]
 
 - [Douglas Armstrong](https://www.research.ed.ac.uk/en/persons/douglas-armstrong) (Current Project PI) [1]
@@ -21,6 +20,7 @@ weight: 400
 
 
 ## Past Team Members
+- [Alex McLachlan](https://orcid.org/0000-0002-5214-8125) (2020-2026) [2] - Now at [BioImage Archive](https://www.ebi.ac.uk/bioimage-archive/)
 - Nestor Milyaev (2009-2012) [1]
 - Alex Holmes (2017-2019) [2]
 - [Aoife Larkin](https://orcid.org/0000-0003-4970-5901) (2017-2019) [2]
@@ -35,7 +35,7 @@ weight: 400
 
 ### Affiliations
 1. Institute for Adaptive and Neural Computation, School of Informatics, University of Edinburgh
-2. Department of Physiology, Development and Neuroscience
+2. Department of Physiology, Development and Neuroscience, University of Cambridge
 3. Wellcome Sanger Institute, Cambridge
 4. Department of Zoology, University of Cambridge
 5. MRC Laboratory of Molecular Biology, Cambridge
